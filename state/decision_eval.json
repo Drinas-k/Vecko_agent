@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T16:52:28.505Z",
+ "generatedAt": "2026-11-30T19:00:13.330Z",
  "horizons": [
   5,
   20
@@ -274,7 +274,7 @@
      "n": 268,
      "meanAlphaPct": 1.64,
      "medianAlphaPct": 0.88,
-     "meanPct": 0.57,
+     "meanPct": 0.58,
      "beatIndexPct": 53.36
     },
     "macro": {
@@ -23297,9 +23297,9 @@
      "toDate": "2026-11-06"
     },
     "20": {
-     "pct": -4.13,
-     "benchPct": -3.4,
-     "alphaPct": -0.73,
+     "pct": -4.29,
+     "benchPct": -3.09,
+     "alphaPct": -1.2,
      "toDate": "2026-11-30"
     }
    }
@@ -23320,9 +23320,9 @@
      "toDate": "2026-11-06"
     },
     "20": {
-     "pct": 6.41,
-     "benchPct": -3.4,
-     "alphaPct": 9.81,
+     "pct": 7.26,
+     "benchPct": -3.09,
+     "alphaPct": 10.35,
      "toDate": "2026-11-30"
     }
    }
@@ -26803,9 +26803,9 @@
    "reconstructed": false,
    "fwd": {
     "5": {
-     "pct": -0.03,
-     "benchPct": 5.96,
-     "alphaPct": -5.99,
+     "pct": 0.29,
+     "benchPct": 6.31,
+     "alphaPct": -6.02,
      "toDate": "2026-11-30"
     }
    }
@@ -26820,9 +26820,9 @@
    "reconstructed": false,
    "fwd": {
     "5": {
-     "pct": 0.77,
-     "benchPct": 5.96,
-     "alphaPct": -5.19,
+     "pct": 1.17,
+     "benchPct": 6.31,
+     "alphaPct": -5.13,
      "toDate": "2026-11-30"
     }
    }
