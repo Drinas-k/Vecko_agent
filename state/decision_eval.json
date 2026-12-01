@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T09:35:04.404Z",
+ "generatedAt": "2026-12-01T09:55:57.199Z",
  "horizons": [
   5,
   20
@@ -40,7 +40,7 @@
      "n": 76,
      "meanAlphaPct": 0.25,
      "medianAlphaPct": -0.21,
-     "meanPct": 0.09,
+     "meanPct": 0.08,
      "beatIndexPct": 48.68
     },
     "AVVAKTA": {
@@ -240,7 +240,7 @@
     },
     "BEHÅLL": {
      "n": 38,
-     "meanAlphaPct": -1.46,
+     "meanAlphaPct": -1.45,
      "medianAlphaPct": -0.9,
      "meanPct": -1.81,
      "beatIndexPct": 39.47
@@ -394,8 +394,8 @@
      "n": 38,
      "nDates": 30,
      "effectiveN": 3,
-     "meanAlphaPct": -1.46,
-     "clusterMeanAlphaPct": -1.68,
+     "meanAlphaPct": -1.45,
+     "clusterMeanAlphaPct": -1.67,
      "medianAlphaPct": -0.9,
      "beatIndexPct": 39.47,
      "insufficient": true,
@@ -24199,8 +24199,8 @@
     },
     "20": {
      "pct": 1.22,
-     "benchPct": 0.93,
-     "alphaPct": 0.29,
+     "benchPct": 0.6,
+     "alphaPct": 0.62,
      "toDate": "2026-12-01"
     }
    }
@@ -27302,9 +27302,9 @@
    "reconstructed": false,
    "fwd": {
     "5": {
-     "pct": 5.18,
-     "benchPct": 3.14,
-     "alphaPct": 2.05,
+     "pct": 5.12,
+     "benchPct": 2.8,
+     "alphaPct": 2.33,
      "toDate": "2026-12-01"
     }
    }
@@ -27319,9 +27319,9 @@
    "reconstructed": false,
    "fwd": {
     "5": {
-     "pct": 6.57,
-     "benchPct": 3.14,
-     "alphaPct": 3.43,
+     "pct": 6.02,
+     "benchPct": 2.8,
+     "alphaPct": 3.22,
      "toDate": "2026-12-01"
     }
    }
@@ -27336,9 +27336,9 @@
    "reconstructed": false,
    "fwd": {
     "5": {
-     "pct": -1.12,
-     "benchPct": 3.14,
-     "alphaPct": -4.26,
+     "pct": -1.25,
+     "benchPct": 2.8,
+     "alphaPct": -4.05,
      "toDate": "2026-12-01"
     }
    }
