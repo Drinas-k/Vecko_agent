@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:45:13.316Z",
+ "generatedAt": "2026-12-02T14:10:10.067Z",
  "horizons": [
   5,
   20
@@ -9,17 +9,17 @@
   "decisions": 1250,
   "measurable": 1250,
   "missing": 0,
-  "pending": 20
+  "pending": 17
  },
  "missingSymbols": [],
  "byHorizon": {
   "5": {
    "all": {
-    "n": 1230,
+    "n": 1233,
     "meanAlphaPct": 0.5,
     "medianAlphaPct": 0.28,
-    "meanPct": 0.37,
-    "beatIndexPct": 52.93
+    "meanPct": 0.39,
+    "beatIndexPct": 52.96
    },
    "byAction": {
     "KÖP": {
@@ -37,11 +37,11 @@
      "beatIndexPct": 61.54
     },
     "BEHÅLL": {
-     "n": 77,
-     "meanAlphaPct": 0.26,
-     "medianAlphaPct": -0.14,
-     "meanPct": 0.13,
-     "beatIndexPct": 49.35
+     "n": 80,
+     "meanAlphaPct": 0.33,
+     "medianAlphaPct": -0.03,
+     "meanPct": 0.38,
+     "beatIndexPct": 50
     },
     "AVVAKTA": {
      "n": 1116,
@@ -53,11 +53,11 @@
    },
    "byBook": {
     "nordic": {
-     "n": 638,
-     "meanAlphaPct": 0.33,
+     "n": 641,
+     "meanAlphaPct": 0.34,
      "medianAlphaPct": 0.22,
-     "meanPct": 0.39,
-     "beatIndexPct": 52.19
+     "meanPct": 0.42,
+     "beatIndexPct": 52.26
     },
     "us": {
      "n": 592,
@@ -69,11 +69,11 @@
    },
    "byCatalyst": {
     "earnings": {
-     "n": 403,
-     "meanAlphaPct": 0.85,
-     "medianAlphaPct": 0.88,
-     "meanPct": 0.56,
-     "beatIndexPct": 57.07
+     "n": 406,
+     "meanAlphaPct": 0.86,
+     "medianAlphaPct": 0.9,
+     "meanPct": 0.61,
+     "beatIndexPct": 57.14
     },
     "macro": {
      "n": 63,
@@ -160,35 +160,35 @@
     "effectiveN": 12
    },
    "clustered": {
-    "n": 1230,
-    "nDates": 85,
+    "n": 1233,
+    "nDates": 86,
     "effectiveN": 19,
     "meanAlphaPct": 0.5,
-    "clusterMeanAlphaPct": 0.95,
+    "clusterMeanAlphaPct": 0.97,
     "medianAlphaPct": 0.28,
-    "beatIndexPct": 52.93
+    "beatIndexPct": 52.96
    },
    "poolAlpha": {
     "horizon": 5,
-    "n": 1230,
-    "nDates": 85,
+    "n": 1233,
+    "nDates": 86,
     "effectiveN": 19,
     "meanAlphaPct": 0.5,
-    "clusterMeanAlphaPct": 0.95,
+    "clusterMeanAlphaPct": 0.97,
     "medianAlphaPct": 0.28,
-    "beatIndexPct": 52.93,
+    "beatIndexPct": 52.96,
     "verdict": "kandidatflödet skiljer sig inte från index"
    },
    "holdRule": {
     "horizon": 5,
     "held": {
-     "n": 77,
-     "nDates": 45,
+     "n": 80,
+     "nDates": 46,
      "effectiveN": 12,
-     "meanAlphaPct": 0.26,
-     "clusterMeanAlphaPct": 0.17,
-     "medianAlphaPct": -0.14,
-     "beatIndexPct": 49.35
+     "meanAlphaPct": 0.33,
+     "clusterMeanAlphaPct": 0.21,
+     "medianAlphaPct": -0.03,
+     "beatIndexPct": 50
     },
     "pool": {
      "n": 1116,
@@ -199,7 +199,7 @@
      "medianAlphaPct": 0.29,
      "beatIndexPct": 53.05
     },
-    "gapPct": -0.23,
+    "gapPct": -0.16,
     "verdict": "ingen skillnad utöver brus mellan innehav och kandidatpool"
    },
    "convergence": {
@@ -217,11 +217,11 @@
   },
   "20": {
    "all": {
-    "n": 1037,
+    "n": 1038,
     "meanAlphaPct": 0.72,
-    "medianAlphaPct": 0.59,
+    "medianAlphaPct": 0.61,
     "meanPct": 0.24,
-    "beatIndexPct": 52.56
+    "beatIndexPct": 52.6
    },
    "byAction": {
     "KÖP": {
@@ -239,11 +239,11 @@
      "beatIndexPct": 72.73
     },
     "BEHÅLL": {
-     "n": 38,
-     "meanAlphaPct": -1.44,
-     "medianAlphaPct": -0.9,
-     "meanPct": -1.79,
-     "beatIndexPct": 39.47
+     "n": 39,
+     "meanAlphaPct": -1.26,
+     "medianAlphaPct": -0.84,
+     "meanPct": -1.59,
+     "beatIndexPct": 41.03
     },
     "AVVAKTA": {
      "n": 969,
@@ -255,11 +255,11 @@
    },
    "byBook": {
     "nordic": {
-     "n": 549,
-     "meanAlphaPct": 1,
-     "medianAlphaPct": 0.79,
-     "meanPct": 0.97,
-     "beatIndexPct": 54.1
+     "n": 550,
+     "meanAlphaPct": 1.01,
+     "medianAlphaPct": 0.8,
+     "meanPct": 0.98,
+     "beatIndexPct": 54.18
     },
     "us": {
      "n": 488,
@@ -271,11 +271,11 @@
    },
    "byCatalyst": {
     "earnings": {
-     "n": 283,
-     "meanAlphaPct": 1.43,
-     "medianAlphaPct": 0.87,
-     "meanPct": 0.33,
-     "beatIndexPct": 53
+     "n": 284,
+     "meanAlphaPct": 1.44,
+     "medianAlphaPct": 0.88,
+     "meanPct": 0.36,
+     "beatIndexPct": 53.17
     },
     "macro": {
      "n": 63,
@@ -363,44 +363,44 @@
     "clusterCaveat": "vilar på 4 oberoende mätfönster av 8 — behandla som riktning, inte som svar"
    },
    "clustered": {
-    "n": 1037,
-    "nDates": 70,
+    "n": 1038,
+    "nDates": 71,
     "effectiveN": 5,
     "meanAlphaPct": 0.72,
-    "clusterMeanAlphaPct": 1.36,
-    "medianAlphaPct": 0.59,
-    "beatIndexPct": 52.56,
+    "clusterMeanAlphaPct": 1.42,
+    "medianAlphaPct": 0.61,
+    "beatIndexPct": 52.6,
     "insufficient": true,
     "need": 3,
-    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1037 är inte oberoende observationer"
+    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1038 är inte oberoende observationer"
    },
    "poolAlpha": {
     "horizon": 20,
-    "n": 1037,
-    "nDates": 70,
+    "n": 1038,
+    "nDates": 71,
     "effectiveN": 5,
     "meanAlphaPct": 0.72,
-    "clusterMeanAlphaPct": 1.36,
-    "medianAlphaPct": 0.59,
-    "beatIndexPct": 52.56,
+    "clusterMeanAlphaPct": 1.42,
+    "medianAlphaPct": 0.61,
+    "beatIndexPct": 52.6,
     "insufficient": true,
     "need": 3,
-    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1037 är inte oberoende observationer",
+    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1038 är inte oberoende observationer",
     "verdict": "för tidigt att uttala sig"
    },
    "holdRule": {
     "horizon": 20,
     "held": {
-     "n": 38,
-     "nDates": 30,
+     "n": 39,
+     "nDates": 31,
      "effectiveN": 3,
-     "meanAlphaPct": -1.44,
-     "clusterMeanAlphaPct": -1.66,
-     "medianAlphaPct": -0.9,
-     "beatIndexPct": 39.47,
+     "meanAlphaPct": -1.26,
+     "clusterMeanAlphaPct": -1.43,
+     "medianAlphaPct": -0.84,
+     "beatIndexPct": 41.03,
      "insufficient": true,
      "need": 5,
-     "reason": "för få oberoende mätfönster (3 av 8); radantalet 38 är inte oberoende observationer"
+     "reason": "för få oberoende mätfönster (3 av 8); radantalet 39 är inte oberoende observationer"
     },
     "pool": {
      "n": 969,
@@ -24431,6 +24431,12 @@
      "benchPct": 1.46,
      "alphaPct": -1.66,
      "toDate": "2026-11-11"
+    },
+    "20": {
+     "pct": 6.35,
+     "benchPct": 0.83,
+     "alphaPct": 5.53,
+     "toDate": "2026-12-02"
     }
    }
   },
@@ -27647,7 +27653,14 @@
    "catalystType": "earnings",
    "sector": "E-handel",
    "reconstructed": false,
-   "fwd": {}
+   "fwd": {
+    "5": {
+     "pct": 8.38,
+     "benchPct": 4.73,
+     "alphaPct": 3.65,
+     "toDate": "2026-12-02"
+    }
+   }
   },
   {
    "date": "2026-11-25",
@@ -27657,7 +27670,14 @@
    "catalystType": "earnings",
    "sector": "Offshore/energitjanster",
    "reconstructed": false,
-   "fwd": {}
+   "fwd": {
+    "5": {
+     "pct": 3.58,
+     "benchPct": 4.73,
+     "alphaPct": -1.16,
+     "toDate": "2026-12-02"
+    }
+   }
   },
   {
    "date": "2026-11-25",
@@ -27667,7 +27687,14 @@
    "catalystType": "earnings",
    "sector": "Bioteknik",
    "reconstructed": false,
-   "fwd": {}
+   "fwd": {
+    "5": {
+     "pct": 8.47,
+     "benchPct": 4.73,
+     "alphaPct": 3.74,
+     "toDate": "2026-12-02"
+    }
+   }
   },
   {
    "date": "2026-11-25",
