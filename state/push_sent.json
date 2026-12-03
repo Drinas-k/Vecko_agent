@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-24T18:39:57.250Z",
+  "updatedAt": "2026-12-03T09:51:07.268Z",
   "keys": [
     "beslut|2026-08-03|nordic|XACT-OMXS30.ST|KÖP",
     "beslut|2026-08-03|us|AMZN|KÖP",
@@ -59,7 +59,8 @@
     "beslut|2026-11-16|nordic|HNSA.ST|KÖP",
     "alert|NORBT.OL|KÖP|entry-villkor uppfyllt|174",
     "alert|CBOE|SÄLJ|stop-loss träffad|351.5",
-    "beslut|2026-11-24|us|CBOE|SÄLJ"
+    "beslut|2026-11-24|us|CBOE|SÄLJ",
+    "alert|HNSA.ST|SÄLJ|målkurs nådd|52.5"
   ],
   "deliveries": {}
 }

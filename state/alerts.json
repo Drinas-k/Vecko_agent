@@ -1,13 +1,25 @@
 {
-  "generatedAt": "2026-11-24T18:39:56.936Z",
-  "checkedAt": "2026-12-02T07:34:27.783Z",
+  "generatedAt": "2026-12-03T09:51:06.852Z",
+  "checkedAt": "2026-12-03T09:51:06.852Z",
   "watched": [
     "BOOZT.ST",
     "MORLD.OL",
     "HNSA.ST",
     "SPY"
   ],
-  "active": [],
+  "active": [
+    {
+      "ticker": "HNSA.ST",
+      "type": "SÄLJ",
+      "reason": "målkurs nådd",
+      "level": 52.5,
+      "price": 51.6,
+      "currency": "SEK",
+      "marketTime": "2026-12-03T09:50:35.000Z",
+      "basis": "intraday",
+      "hitPrice": 53.7
+    }
+  ],
   "history": [
     {
       "ticker": "CBOE",
