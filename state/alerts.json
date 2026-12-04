@@ -1,13 +1,14 @@
 {
-  "generatedAt": "2026-12-03T09:51:06.852Z",
-  "checkedAt": "2026-12-04T07:04:05.009Z",
+  "generatedAt": "2026-12-04T16:39:41.933Z",
+  "checkedAt": "2026-12-04T16:39:41.933Z",
   "watched": [
     "BOOZT.ST",
     "MORLD.OL",
     "HNSA.ST",
     "SPY"
   ],
-  "active": [
+  "active": [],
+  "history": [
     {
       "ticker": "HNSA.ST",
       "type": "SÄLJ",
@@ -17,10 +18,9 @@
       "currency": "SEK",
       "marketTime": "2026-12-03T16:29:58.000Z",
       "basis": "intraday",
-      "hitPrice": 53.7
-    }
-  ],
-  "history": [
+      "hitPrice": 53.7,
+      "expiredAt": "2026-12-04T16:39:41.933Z"
+    },
     {
       "ticker": "CBOE",
       "type": "SÄLJ",
