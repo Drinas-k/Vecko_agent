@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-03T09:51:06.852Z",
-  "checkedAt": "2026-12-03T09:51:06.852Z",
+  "checkedAt": "2026-12-04T07:04:05.009Z",
   "watched": [
     "BOOZT.ST",
     "MORLD.OL",
@@ -13,9 +13,9 @@
       "type": "SÄLJ",
       "reason": "målkurs nådd",
       "level": 52.5,
-      "price": 51.6,
+      "price": 51.4,
       "currency": "SEK",
-      "marketTime": "2026-12-03T09:50:35.000Z",
+      "marketTime": "2026-12-03T16:29:58.000Z",
       "basis": "intraday",
       "hitPrice": 53.7
     }
