@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T05:41:58.500Z",
+ "generatedAt": "2026-12-08T19:35:19.505Z",
  "feeds": {
   "globenewswire": "HTTP 403 – båda försöken (0.0 s)",
   "globenewswire-earnings": "HTTP 403 – båda försöken (0.0 s)",
@@ -8,7 +8,7 @@
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 785,
+ "count": 854,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-11-24",
@@ -17,7 +17,7 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2026-12-08": 21,
+   "2026-12-08": 90,
    "2026-12-07": 80,
    "2026-12-04": 91,
    "2026-12-03": 80,
@@ -30,15 +30,495 @@
    "2026-11-24": 4
   },
   "perSource": {
-   "prnewswire": 241,
-   "mfn": 271,
-   "sec-8k": 245,
+   "prnewswire": 251,
+   "sec-8k": 275,
+   "mfn": 300,
    "fed-press": 4,
    "globenewswire": 20,
    "globenewswire-earnings": 4
   }
  },
  "items": [
+  {
+   "t": "Home Generator Expert Jim Cleary Outlines What to Expect During a Whole-Home Generator Installation",
+   "u": "https://www.prnewswire.com/news-releases/home-generator-expert-jim-cleary-outlines-what-to-expect-during-a-whole-home-generator-installation-302961005.html",
+   "d": "2026-12-08T19:32:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Modern Healthcare Names HaloMD's Alla LaRoque Among 100 Most Influential People in Healthcare",
+   "u": "https://www.prnewswire.com/news-releases/modern-healthcare-names-halomds-alla-laroque-among-100-most-influential-people-in-healthcare-302961000.html",
+   "d": "2026-12-08T19:29:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "AI Transformation of Medical Diagnostics Accelerates as FDA-Authorized Devices Surpass 1,500: Wissen Research",
+   "u": "https://www.prnewswire.com/news-releases/ai-transformation-of-medical-diagnostics-accelerates-as-fda-authorized-devices-surpass-1-500-wissen-research-302960999.html",
+   "d": "2026-12-08T19:27:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Leading Global Investors Gather at Asset Abu Dhabi as AI and Private Markets Reshape Allocation",
+   "u": "https://www.prnewswire.com/news-releases/leading-global-investors-gather-at-asset-abu-dhabi-as-ai-and-private-markets-reshape-allocation-302960994.html",
+   "d": "2026-12-08T19:25:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Bread Head Opens in Woodland Hills December 12",
+   "u": "https://www.prnewswire.com/news-releases/bread-head-opens-in-woodland-hills-december-12-302960995.html",
+   "d": "2026-12-08T19:25:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "National PTA Awards Over $400K to Local PTAs Nationwide",
+   "u": "https://www.prnewswire.com/news-releases/national-pta-awards-over-400k-to-local-ptas-nationwide-302960996.html",
+   "d": "2026-12-08T19:25:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "8-K - Ionic Digital Inc. (0002007691) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/2007691/000200769126000030/0002007691-26-000030-index.htm",
+   "d": "2026-12-08T19:22:18.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "MCKIM & CREED NAMES SAM HALL NATIONAL SUE DIRECTOR",
+   "u": "https://www.prnewswire.com/news-releases/mckim--creed-names-sam-hall-national-sue-director-302960991.html",
+   "d": "2026-12-08T19:22:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Zum Named to Inc.'s 2026 Best in Business List for Innovation in Student Mobility",
+   "u": "https://www.prnewswire.com/news-releases/zum-named-to-incs-2026-best-in-business-list-for-innovation-in-student-mobility-302960992.html",
+   "d": "2026-12-08T19:20:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "ROMTech® Named to Inc.'s 2026 Best in Business List for Transforming the Future of Rehabilitation",
+   "u": "https://www.prnewswire.com/news-releases/romtech-named-to-incs-2026-best-in-business-list-for-transforming-the-future-of-rehabilitation-302960990.html",
+   "d": "2026-12-08T19:18:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Allstate Announces Preferred Dividends Payable Jan. 15, 2027",
+   "u": "https://www.prnewswire.com/news-releases/allstate-announces-preferred-dividends-payable-jan-15-2027-302960968.html",
+   "d": "2026-12-08T19:15:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Celebrate The Season at Four Seasons Resort Palm Beach",
+   "u": "https://www.prnewswire.com/news-releases/celebrate-the-season-at-four-seasons-resort-palm-beach-302960987.html",
+   "d": "2026-12-08T19:14:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Cyient Semiconductors et CG Semi s'associent pour propulser le silicium indien à l'échelle mondiale",
+   "u": "https://www.prnewswire.com/news-releases/cyient-semiconductors-et-cg-semi-sassocient-pour-propulser-le-silicium-indien-a-lechelle-mondiale-302960981.html",
+   "d": "2026-12-08T19:11:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Circle K celebra su premio europeo de café",
+   "u": "https://www.prnewswire.com/news-releases/circle-k-celebra-su-premio-europeo-de-cafe-302960983.html",
+   "d": "2026-12-08T19:11:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Beacon Education and Hawaii Pacific University Bring Partnership to Vietnam as Part of International Expansion",
+   "u": "https://www.prnewswire.com/news-releases/beacon-education-and-hawaii-pacific-university-bring-partnership-to-vietnam-as-part-of-international-expansion-302960984.html",
+   "d": "2026-12-08T19:11:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "SUMMIT 7 NAMES GINA YACONE CHIEF INFORMATION SECURITY OFFICER",
+   "u": "https://www.prnewswire.com/news-releases/summit-7-names-gina-yacone-chief-information-security-officer-302960980.html",
+   "d": "2026-12-08T19:09:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Saab signs contract for continued live training support with U.S. Marine Corps",
+   "u": "https://www.prnewswire.com/news-releases/saab-signs-contract-for-continued-live-training-support-with-us-marine-corps-302960979.html",
+   "d": "2026-12-08T19:09:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "SOCCER 5 KICKS OFF IN FORT WORTH - EVERMAN, TEXAS",
+   "u": "https://www.prnewswire.com/news-releases/soccer-5-kicks-off-in-fort-worth--everman-texas-302960977.html",
+   "d": "2026-12-08T19:08:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Cyient Semiconductors und CG Semi übernehmen die globale Marktführerschaft für in Indien hergestelltes Silizium",
+   "u": "https://www.prnewswire.com/news-releases/cyient-semiconductors-und-cg-semi-ubernehmen-die-globale-marktfuhrerschaft-fur-in-indien-hergestelltes-silizium-302960978.html",
+   "d": "2026-12-08T19:08:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Carestream Healthcare International presenta innovaciones en diagnóstico por imagen inteligente en RSNA 2026",
+   "u": "https://www.prnewswire.com/news-releases/carestream-healthcare-international-presenta-innovaciones-en-diagnostico-por-imagen-inteligente-en-rsna-2026-302960975.html",
+   "d": "2026-12-08T19:07:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Aqualis ASA: Transactions made under share buyback program",
+   "u": "https://mfn.se/ob/a/aqualis/aqualis-asa-transactions-made-under-share-buyback-program-092caf58",
+   "d": "2026-12-08T19:03:36.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Aragon Research Unveils the 2027 Globe™ for the Intelligent Contact Center: The Cognitive Orchestration Era",
+   "u": "https://www.prnewswire.com/news-releases/aragon-research-unveils-the-2027-globe-for-the-intelligent-contact-center-the-cognitive-orchestration-era-302960892.html",
+   "d": "2026-12-08T19:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Modulight hyväksytty tuotantotoimittajaksi yhdelle maailman kolmesta suurimmasta puolijohdelaitteiden valmistajasta",
+   "u": "https://mfn.se/a/modulight/modulight-hyvaksytty-tuotantotoimittajaksi-yhdelle-maailman-kolmesta-suurimmasta-puolijohdelaitteiden-valmistajasta",
+   "d": "2026-12-08T18:56:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Modulight qualifies as production supplier to one of the world's three largest semiconductor equipment manufacturers",
+   "u": "https://mfn.se/a/modulight/modulight-qualifies-as-production-supplier-to-one-of-the-worlds-three-largest-semiconductor-equipment-manufacturers",
+   "d": "2026-12-08T18:56:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Expectations for profit before tax in the year 2027",
+   "u": "https://mfn.se/one/a/gronlandsbanken/expectations-for-profit-before-tax-in-the-year-2027-0fc9021a",
+   "d": "2026-12-08T18:51:26.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Forventninger til årets resultat 2027",
+   "u": "https://mfn.se/one/a/gronlandsbanken/forventninger-til-arets-resultat-2027-20259a9f",
+   "d": "2026-12-08T18:51:26.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "SpareBank 1 Østlandet (SPOL): Viderefører spareprogram for ansatte",
+   "u": "https://mfn.se/ob/a/sparebank-1-ostlandet/sparebank-1-ostlandet-spol-videreforer-spareprogram-for-ansatte-1122d382",
+   "d": "2026-12-08T18:47:16.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "SpareBank 1 Østlandet (SPOL): Continues savings program for employees",
+   "u": "https://mfn.se/ob/a/sparebank-1-ostlandet/sparebank-1-ostlandet-spol-continues-savings-program-for-employees-f97d437f",
+   "d": "2026-12-08T18:47:16.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "BUREAU VERITAS - Number of shares and voting rights as of November 30, 2026",
+   "u": "https://mfn.se/one/a/bureau-veritas/bureau-veritas-number-of-shares-and-voting-rights-as-of-november-30-2026-5366ceed",
+   "d": "2026-12-08T18:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "BUREAU VERITAS - Nombre d'actions et de droits de vote au 30 novembre 2026",
+   "u": "https://mfn.se/one/a/bureau-veritas/bureau-veritas-nombre-dactions-et-de-droits-de-vote-au-30-novembre-2026-11e91f52",
+   "d": "2026-12-08T18:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Saab tecknar avtal med USA:s marinkår om fortsatt support för träningssystem",
+   "u": "https://mfn.se/cis/a/saab/saab-tecknar-avtal-med-usa-s-marinkar-om-fortsatt-support-for-traningssystem-d4425b13",
+   "d": "2026-12-08T18:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Saab signs contract for continued live training support with U.S. Marine Corps",
+   "u": "https://mfn.se/cis/a/saab/saab-signs-contract-for-continued-live-training-support-with-u-s-marine-corps-45971014",
+   "d": "2026-12-08T18:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of New York (0001329842) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1329842/000165495426010431/0001654954-26-010431-index.htm",
+   "d": "2026-12-08T18:17:11.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1331451/000133145126000229/0001331451-26-000229-index.htm",
+   "d": "2026-12-08T18:07:22.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "AIK Fotboll: Jennie Nordin förlänger över 2027",
+   "u": "https://mfn.se/cis/a/aik-fotboll/aik-fotboll-jennie-nordin-forlanger-over-2027-33619091",
+   "d": "2026-12-08T18:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - DAVEY TREE EXPERT CO (0000277638) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/277638/000162828026077884/0001628280-26-077884-index.htm",
+   "d": "2026-12-08T17:54:02.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Audax Private Credit Fund, LLC (0002033362) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/2033362/000119312526490649/0001193125-26-490649-index.htm",
+   "d": "2026-12-08T17:36:53.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "Sanofi: Informations relatives au nombre de droits de vote et d'actions - Novembre 2026",
+   "u": "https://mfn.se/one/a/sanofi/sanofi-informations-relatives-au-nombre-de-droits-de-vote-et-dactions-novembre-2026-dcc963da",
+   "d": "2026-12-08T17:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Sanofi: Information concerning the total number of voting rights and shares - November 2026",
+   "u": "https://mfn.se/one/a/sanofi/sanofi-information-concerning-the-total-number-of-voting-rights-and-shares-november-2026-2900cb0f",
+   "d": "2026-12-08T17:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/one/a/hargreave-hale-aim-vct/net-asset-value-s-85d146fd",
+   "d": "2026-12-08T17:28:58.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Danone: Information on the total number of voting rights and shares",
+   "u": "https://mfn.se/one/a/danone/danone-information-on-the-total-number-of-voting-rights-and-shares-bffdd39b",
+   "d": "2026-12-08T17:20:48.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "DANONE : Informations relatives au nombre total de droits de vote et d’actions",
+   "u": "https://mfn.se/one/a/danone/danone-informations-relatives-au-nombre-total-de-droits-de-vote-et-dactions-bef08d20",
+   "d": "2026-12-08T17:20:48.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Inwido updates its financial targets",
+   "u": "https://mfn.se/a/inwido/inwido-updates-its-financial-targets",
+   "d": "2026-12-08T17:16:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Inwido uppdaterar sina finansiella mål",
+   "u": "https://mfn.se/a/inwido/inwido-uppdaterar-sina-finansiella-mal",
+   "d": "2026-12-08T17:16:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "INFORMATION RELATIVE AU NOMBRE TOTAL DE DROITS DE VOTE ET D’ACTIONS COMPOSANT LE CAPITAL DE KLÉPIERRE SA AU 30 NOVEMBRE 2026",
+   "u": "https://mfn.se/one/a/klepierre/information-relative-au-nombre-total-de-droits-de-vote-et-dactions-composant-le-capital-de-klepierre-sa-au-30-novembre-2026-8ffdf123",
+   "d": "2026-12-08T17:15:43.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "INFORMATION REGARDING THE TOTAL VOTING RIGHTS AND SHARES OF KLÉPIERRE SA AS OF NOVEMBER 30, 2026",
+   "u": "https://mfn.se/one/a/klepierre/information-regarding-the-total-voting-rights-and-shares-of-klepierre-sa-as-of-november-30-2026-46f2b05c",
+   "d": "2026-12-08T17:15:43.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Roche SABCS 2026 data reinforce the role of Wilserdly as a potential new standard of care in early-stage ER-positive breast cancer",
+   "u": "https://mfn.se/one/a/roche-holding/roche-sabcs-2026-data-reinforce-the-role-of-wilserdly-as-a-potential-new-standard-of-care-in-early-stage-er-positive-breast-cancer-9742a8d8",
+   "d": "2026-12-08T17:15:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Proximar Seafood AS: Minutes from extraordinary general meeting",
+   "u": "https://mfn.se/ob/a/proximar-seafood/proximar-seafood-as-minutes-from-extraordinary-general-meeting-1a6560bc",
+   "d": "2026-12-08T17:10:26.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "ARVERNE GROUP: Nombre total de droits de vote et d’actions composant le capital social au 30 novembre 2026",
+   "u": "https://mfn.se/eqs/a/arverne-group-sa/arverne-group-nombre-total-de-droits-de-vote-et-dactions-composant-le-capital-social-au-30-novembre-2026-96c7dc03",
+   "d": "2026-12-08T17:00:09.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "ARVERNE GROUP: Total number of shares and voting rights in the share capital as of November 30, 2026",
+   "u": "https://mfn.se/eqs/a/arverne-group-sa/arverne-group-total-number-of-shares-and-voting-rights-in-the-share-capital-as-of-november-30-2026-4e546600",
+   "d": "2026-12-08T17:00:09.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "GROUPE PARTOUCHE: Sustained dynamics for fiscal year 2026 - Annual turnover up by +4.6% at € 481.2 M - Success of Paris Partouche Pasino Club and good performance of the Cannes casinos",
+   "u": "https://mfn.se/one/a/groupe-partouche/groupe-partouche-sustained-dynamics-for-fiscal-year-2026-annual-turnover-up-by-4-6-at-eu-481-2-m-success-of-paris-partouche-pasino-club-and-good-performance-of-the-cannes-casinos-ed5d30fc",
+   "d": "2026-12-08T17:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Sodexo - Monthly disclosure on share capital and voting rights on November 30, 2026",
+   "u": "https://mfn.se/one/a/sodexo-s-a/sodexo-monthly-disclosure-on-share-capital-and-voting-rights-on-november-30-2026-d0e4b118",
+   "d": "2026-12-08T17:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "EssilorLuxottica: Nombre total de droits de vote et d’actions composant le capital social au 30 novembre 2026",
+   "u": "https://mfn.se/one/a/essilorluxottica/essilorluxottica-nombre-total-de-droits-de-vote-et-dactions-composant-le-capital-social-au-30-novembre-2026-ec6d67b6",
+   "d": "2026-12-08T17:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Update statement on 2026 Annual General Meeting Voting Results",
+   "u": "https://mfn.se/one/a/octopus-titan-vct/update-statement-on-2026-annual-general-meeting-voting-results-55b4515b",
+   "d": "2026-12-08T17:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "GROUPE PARTOUCHE : Dynamique soutenue sur l’exercice 2026 - Chiffre d’affaires annuel en hausse de +4,6% à 481,2 M€ - Succès du Partouche Pasino Club à Paris et belle performance des casinos cannois",
+   "u": "https://mfn.se/one/a/groupe-partouche/groupe-partouche-dynamique-soutenue-sur-lexercice-2026-chiffre-daffaires-annuel-en-hausse-de-4-6-a-481-2-meu-succes-du-partouche-pasino-club-a-paris-et-belle-performance-des-casinos-cannois-ea900797",
+   "d": "2026-12-08T17:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - C2 Blockchain, Inc. (0001882781) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1882781/000188278126000049/0001882781-26-000049-index.htm",
+   "d": "2026-12-08T16:48:31.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of Atlanta (0001331465) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1331465/000133146526000222/0001331465-26-000222-index.htm",
+   "d": "2026-12-08T16:39:54.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of Cincinnati (0001326771) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1326771/000132677126000197/0001326771-26-000197-index.htm",
+   "d": "2026-12-08T16:12:48.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - J.P. Morgan Real Estate Income Trust, Inc. (0001893262) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1893262/000162828026077853/0001628280-26-077853-index.htm",
+   "d": "2026-12-08T16:01:10.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - GALECTIN THERAPEUTICS INC (0001133416) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1133416/000114036126047368/0001140361-26-047368-index.htm",
+   "d": "2026-12-08T16:00:26.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Fidelity Core Real Estate Fund (0001953520) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1953520/000119312526490458/0001193125-26-490458-index.htm",
+   "d": "2026-12-08T15:53:11.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of Dallas (0001331757) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1331757/000133175726000217/0001331757-26-000217-index.htm",
+   "d": "2026-12-08T15:51:44.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - JLL Income Property Trust, Inc. (0001314152) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000251/0001314152-26-000251-index.htm",
+   "d": "2026-12-08T15:38:45.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - TREELINE BIOSCIENCES, INC. (0001162194) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1162194/000119312526490415/0001193125-26-490415-index.htm",
+   "d": "2026-12-08T15:26:23.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Dermata Therapeutics, Inc. (0001853816) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1853816/000149315226055796/0001493152-26-055796-index.htm",
+   "d": "2026-12-08T15:11:35.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - AAON, INC. (0000824142) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000094/0000824142-26-000094-index.htm",
+   "d": "2026-12-08T14:58:57.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - NextTrip, Inc. (0000788611) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/788611/000149315226055794/0001493152-26-055794-index.htm",
+   "d": "2026-12-08T14:53:11.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of Topeka (0001325878) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1325878/000132587826000250/0001325878-26-000250-index.htm",
+   "d": "2026-12-08T14:41:30.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Trilogy Metals Inc. (0001543418) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1543418/000127956926001133/0001279569-26-001133-index.htm",
+   "d": "2026-12-08T14:40:08.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - One World Products, Inc. (0001622244) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1622244/000149315226055792/0001493152-26-055792-index.htm",
+   "d": "2026-12-08T14:38:15.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - INVO Fertility, Inc. (0001417926) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226055791/0001493152-26-055791-index.htm",
+   "d": "2026-12-08T14:30:42.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Merlin, Inc. (0002028707) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/2028707/000162828026077833/0001628280-26-077833-index.htm",
+   "d": "2026-12-08T14:24:09.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - JOHN WILEY & SONS, INC. (0000107140) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/107140/000162828026077832/0001628280-26-077832-index.htm",
+   "d": "2026-12-08T14:23:37.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Alset Inc. (0001750106) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226055784/0001493152-26-055784-index.htm",
+   "d": "2026-12-08T14:19:52.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - EnerSyn Global Inc. (0001897245) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226055783/0001493152-26-055783-index.htm",
+   "d": "2026-12-08T14:18:55.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Dave & Buster's Entertainment, Inc. (0001525769) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1525769/000152576926000045/0001525769-26-000045-index.htm",
+   "d": "2026-12-08T14:17:49.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Wheeler Real Estate Investment Trust, Inc. (0001527541) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1527541/000152754126000485/0001527541-26-000485-index.htm",
+   "d": "2026-12-08T14:17:02.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Federal Home Loan Bank of Indianapolis (0001331754) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1331754/000133175426000240/0001331754-26-000240-index.htm",
+   "d": "2026-12-08T14:06:45.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - WSFS FINANCIAL CORP (0000828944) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/828944/000082894426000040/0000828944-26-000040-index.htm",
+   "d": "2026-12-08T14:06:25.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Airship AI Holdings, Inc. (0001842566) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1842566/000165495426010423/0001654954-26-010423-index.htm",
+   "d": "2026-12-08T14:03:02.000Z",
+   "src": "sec-8k"
+  },
   {
    "t": "Snow, Not Slopes: Travellers Are Chasing Winter Scenery Over Ski Runs",
    "u": "https://www.prnewswire.com/news-releases/snow-not-slopes-travellers-are-chasing-winter-scenery-over-ski-runs-302959988.html",
@@ -70,12 +550,6 @@
    "src": "prnewswire"
   },
   {
-   "t": "Paratus Energy: Contract Award for Jade",
-   "u": "https://mfn.se/cis/a/paratus-energy-services/paratus-energy-contract-award-for-jade-c03f8c78",
-   "d": "2026-12-08T05:19:32.000Z",
-   "src": "mfn"
-  },
-  {
    "t": "Attackers Have Found a New Target: Organizations' Own AI",
    "u": "https://www.prnewswire.com/news-releases/attackers-have-found-a-new-target-organizations-own-ai-302959748.html",
    "d": "2026-12-08T05:01:00.000Z",
@@ -103,66 +577,6 @@
    "t": "Narita Airport Acquires 5-Star Airport Rating for 4th Consecutive Year",
    "u": "https://www.prnewswire.com/news-releases/narita-airport-acquires-5-star-airport-rating-for-4th-consecutive-year-302959758.html",
    "d": "2026-12-08T05:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Программа развития талантов Huawei признана лучшей практикой NEA для международного энергетического сотрудничества",
-   "u": "https://www.prnewswire.com/news-releases/---huawei----nea-----302959896.html",
-   "d": "2026-12-08T04:32:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "David Protein Crosses Over Into Fashion With Diet & Exercise",
-   "u": "https://www.prnewswire.com/news-releases/david-protein-crosses-over-into-fashion-with-diet--exercise-302959895.html",
-   "d": "2026-12-08T04:32:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "KuCoin Takes Its Australian Event Series to Melbourne, Bringing \"Built To Last\" to Life",
-   "u": "https://www.prnewswire.com/news-releases/kucoin-takes-its-australian-event-series-to-melbourne-bringing-built-to-last-to-life-302959894.html",
-   "d": "2026-12-08T04:31:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Anduin and Steward partner to bring AI-powered AML compliance into the investor lifecycle",
-   "u": "https://www.prnewswire.com/news-releases/anduin-and-steward-partner-to-bring-ai-powered-aml-compliance-into-the-investor-lifecycle-302959877.html",
-   "d": "2026-12-08T04:15:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Tahaluf Names Context Labs Preferred Partner for Sovereign AI Data Infrastructure in the UAE",
-   "u": "https://www.prnewswire.com/news-releases/tahaluf-names-context-labs-preferred-partner-for-sovereign-ai-data-infrastructure-in-the-uae-302959365.html",
-   "d": "2026-12-08T04:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Tahaluf Names Context Labs Preferred Partner for Sovereign AI Data Infrastructure in the UAE",
-   "u": "https://www.prnewswire.com/news-releases/tahaluf-names-context-labs-preferred-partner-for-sovereign-ai-data-infrastructure-in-the-uae-302959378.html",
-   "d": "2026-12-08T04:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Tahaluf désigne Context Labs comme partenaire privilégié pour l'infrastructure de données d'IA souveraine aux Émirats arabes unis",
-   "u": "https://www.prnewswire.com/news-releases/tahaluf-designe-context-labs-comme-partenaire-privilegie-pour-linfrastructure-de-donnees-dia-souveraine-aux-emirats-arabes-unis-302959561.html",
-   "d": "2026-12-08T04:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Tahaluf ernennt Context Labs zum bevorzugten Partner für souveräne KI-Dateninfrastruktur in den VAE",
-   "u": "https://www.prnewswire.com/news-releases/tahaluf-ernennt-context-labs-zum-bevorzugten-partner-fur-souverane-ki-dateninfrastruktur-in-den-vae-302959412.html",
-   "d": "2026-12-08T04:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
-   "u": "https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html",
-   "d": "2026-12-08T03:52:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Super Bowl LXI Pregame Entertainment Lineup Revealed",
-   "u": "https://www.prnewswire.com/news-releases/super-bowl-lxi-pregame-entertainment-lineup-revealed-302959847.html",
-   "d": "2026-12-08T03:45:00.000Z",
    "src": "prnewswire"
   },
   {
