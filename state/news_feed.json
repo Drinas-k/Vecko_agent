@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-07T17:08:25.933Z",
+ "generatedAt": "2026-12-08T05:41:58.500Z",
  "feeds": {
   "globenewswire": "HTTP 403 – båda försöken (0.0 s)",
   "globenewswire-earnings": "HTTP 403 – båda försöken (0.0 s)",
@@ -8,15 +8,16 @@
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 861,
+ "count": 785,
  "window": {
   "tradingDays": 10,
-  "oldest": "2026-11-23",
-  "newest": "2026-12-07",
+  "oldest": "2026-11-24",
+  "newest": "2026-12-08",
   "distinctDays": 11,
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
+   "2026-12-08": 21,
    "2026-12-07": 80,
    "2026-12-04": 91,
    "2026-12-03": 80,
@@ -26,23 +27,502 @@
    "2026-11-27": 90,
    "2026-11-26": 64,
    "2026-11-25": 114,
-   "2026-11-24": 97,
-   "2026-11-23": 4
+   "2026-11-24": 4
   },
   "perSource": {
-   "mfn": 303,
-   "prnewswire": 251,
-   "sec-8k": 272,
-   "fed-press": 5,
+   "prnewswire": 241,
+   "mfn": 271,
+   "sec-8k": 245,
+   "fed-press": 4,
    "globenewswire": 20,
-   "globenewswire-earnings": 10
+   "globenewswire-earnings": 4
   }
  },
  "items": [
   {
-   "t": "Transaction in Own Shares",
-   "u": "https://mfn.se/a/invesco-asia-dragon-trust/transaction-in-own-shares-62",
-   "d": "2026-12-07T17:08:09.000Z",
+   "t": "Snow, Not Slopes: Travellers Are Chasing Winter Scenery Over Ski Runs",
+   "u": "https://www.prnewswire.com/news-releases/snow-not-slopes-travellers-are-chasing-winter-scenery-over-ski-runs-302959988.html",
+   "d": "2026-12-08T05:36:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Paratus Energy: Contract Award for Jade",
+   "u": "https://www.prnewswire.com/news-releases/paratus-energy-contract-award-for-jade-302959986.html",
+   "d": "2026-12-08T05:34:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Lexar diventa Partner globale dell'FC Barcelona",
+   "u": "https://www.prnewswire.com/news-releases/lexar-diventa-partner-globale-dellfc-barcelona-302959977.html",
+   "d": "2026-12-08T05:31:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "GoDaddy Prices Upsized $2.2 Billion Convertible Senior Notes Offering",
+   "u": "https://www.prnewswire.com/news-releases/godaddy-prices-upsized-2-2-billion-convertible-senior-notes-offering-302959976.html",
+   "d": "2026-12-08T05:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Former NASA Administrator Dan Goldin Named Chairman of Sophia Space",
+   "u": "https://www.prnewswire.com/news-releases/former-nasa-administrator-dan-goldin-named-chairman-of-sophia-space-302959964.html",
+   "d": "2026-12-08T05:26:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Paratus Energy: Contract Award for Jade",
+   "u": "https://mfn.se/cis/a/paratus-energy-services/paratus-energy-contract-award-for-jade-c03f8c78",
+   "d": "2026-12-08T05:19:32.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Attackers Have Found a New Target: Organizations' Own AI",
+   "u": "https://www.prnewswire.com/news-releases/attackers-have-found-a-new-target-organizations-own-ai-302959748.html",
+   "d": "2026-12-08T05:01:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "NetAlly Brings AI-Guided Troubleshooting to Wi-Fi, Helping IT Teams Resolve Network Issues Faster",
+   "u": "https://www.prnewswire.com/news-releases/netally-brings-ai-guided-troubleshooting-to-wi-fi-helping-it-teams-resolve-network-issues-faster-302959800.html",
+   "d": "2026-12-08T05:01:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Silicon Labs launches Find Ecosystem solutions with certification for Apple Find My and planned support for Google's Find Hub",
+   "u": "https://www.prnewswire.com/news-releases/silicon-labs-launches-find-ecosystem-solutions-with-certification-for-apple-find-my-and-planned-support-for-googles-find-hub-302959866.html",
+   "d": "2026-12-08T05:01:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "U.S. News & World Report Announces the 2027 Best Hospitals for Maternity Care, 2027 Maternity Care Access Hospitals",
+   "u": "https://www.prnewswire.com/news-releases/us-news--world-report-announces-the-2027-best-hospitals-for-maternity-care-2027-maternity-care-access-hospitals-302959488.html",
+   "d": "2026-12-08T05:01:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Narita Airport Acquires 5-Star Airport Rating for 4th Consecutive Year",
+   "u": "https://www.prnewswire.com/news-releases/narita-airport-acquires-5-star-airport-rating-for-4th-consecutive-year-302959758.html",
+   "d": "2026-12-08T05:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Программа развития талантов Huawei признана лучшей практикой NEA для международного энергетического сотрудничества",
+   "u": "https://www.prnewswire.com/news-releases/---huawei----nea-----302959896.html",
+   "d": "2026-12-08T04:32:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "David Protein Crosses Over Into Fashion With Diet & Exercise",
+   "u": "https://www.prnewswire.com/news-releases/david-protein-crosses-over-into-fashion-with-diet--exercise-302959895.html",
+   "d": "2026-12-08T04:32:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "KuCoin Takes Its Australian Event Series to Melbourne, Bringing \"Built To Last\" to Life",
+   "u": "https://www.prnewswire.com/news-releases/kucoin-takes-its-australian-event-series-to-melbourne-bringing-built-to-last-to-life-302959894.html",
+   "d": "2026-12-08T04:31:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Anduin and Steward partner to bring AI-powered AML compliance into the investor lifecycle",
+   "u": "https://www.prnewswire.com/news-releases/anduin-and-steward-partner-to-bring-ai-powered-aml-compliance-into-the-investor-lifecycle-302959877.html",
+   "d": "2026-12-08T04:15:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Tahaluf Names Context Labs Preferred Partner for Sovereign AI Data Infrastructure in the UAE",
+   "u": "https://www.prnewswire.com/news-releases/tahaluf-names-context-labs-preferred-partner-for-sovereign-ai-data-infrastructure-in-the-uae-302959365.html",
+   "d": "2026-12-08T04:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Tahaluf Names Context Labs Preferred Partner for Sovereign AI Data Infrastructure in the UAE",
+   "u": "https://www.prnewswire.com/news-releases/tahaluf-names-context-labs-preferred-partner-for-sovereign-ai-data-infrastructure-in-the-uae-302959378.html",
+   "d": "2026-12-08T04:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Tahaluf désigne Context Labs comme partenaire privilégié pour l'infrastructure de données d'IA souveraine aux Émirats arabes unis",
+   "u": "https://www.prnewswire.com/news-releases/tahaluf-designe-context-labs-comme-partenaire-privilegie-pour-linfrastructure-de-donnees-dia-souveraine-aux-emirats-arabes-unis-302959561.html",
+   "d": "2026-12-08T04:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Tahaluf ernennt Context Labs zum bevorzugten Partner für souveräne KI-Dateninfrastruktur in den VAE",
+   "u": "https://www.prnewswire.com/news-releases/tahaluf-ernennt-context-labs-zum-bevorzugten-partner-fur-souverane-ki-dateninfrastruktur-in-den-vae-302959412.html",
+   "d": "2026-12-08T04:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Spirit AI Launches Spirit v1.8 to Make Every Hour of Robot Training Data Count",
+   "u": "https://www.prnewswire.com/news-releases/spirit-ai-launches-spirit-v1-8-to-make-every-hour-of-robot-training-data-count-302959854.html",
+   "d": "2026-12-08T03:52:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Super Bowl LXI Pregame Entertainment Lineup Revealed",
+   "u": "https://www.prnewswire.com/news-releases/super-bowl-lxi-pregame-entertainment-lineup-revealed-302959847.html",
+   "d": "2026-12-08T03:45:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "IDEX Biometrics ASA: Mandatory Notification of Trade and Disclosure of Shareholding",
+   "u": "https://mfn.se/a/idex-biometrics/idex-biometrics-asa-mandatory-notification-of-trade-and-disclosure-of-shareholding",
+   "d": "2026-12-07T23:40:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Finansinspektionen: Korrigering flaggningsmeddelande i Vicore Pharma Holding AB",
+   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-korrigering-flaggningsmeddelande-i-vicore-pharma-holding-ab-b02d8d0d",
+   "d": "2026-12-07T23:14:07.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "IDEX Biometrics ASA: Private placement and retail offering successfully placed",
+   "u": "https://mfn.se/a/idex-biometrics/idex-biometrics-asa-private-placement-and-retail-offering-successfully-placed",
+   "d": "2026-12-07T22:50:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Finansinspektionen: Flaggningsmeddelande i Vicore Pharma Holding AB",
+   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-vicore-pharma-holding-ab-9b02e8ad",
+   "d": "2026-12-07T22:39:28.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - AgEagle Aerial Systems Inc. (0000008504) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/8504/000149315226055711/0001493152-26-055711-index.htm",
+   "d": "2026-12-07T22:30:38.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - LOWES COMPANIES INC (0000060667) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134-index.htm",
+   "d": "2026-12-07T22:30:15.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - ACE GREEN HOLDINGS, INC. (0001882198) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1882198/000175392626002347/0001753926-26-002347-index.htm",
+   "d": "2026-12-07T22:27:46.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - HOOKER FURNISHINGS Corp (0001077688) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1077688/000117184326007945/0001171843-26-007945-index.htm",
+   "d": "2026-12-07T22:25:18.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Microbot Medical Inc. (0000883975) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/883975/000149315226055704/0001493152-26-055704-index.htm",
+   "d": "2026-12-07T22:25:18.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - RESEARCH FRONTIERS INC (0000793524) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/793524/000149315226055703/0001493152-26-055703-index.htm",
+   "d": "2026-12-07T22:25:17.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - BIOLARGO, INC. (0000880242) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/880242/000143774926039074/0001437749-26-039074-index.htm",
+   "d": "2026-12-07T22:25:02.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Ready Capital Corp (0001527590) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1527590/000162828026077752/0001628280-26-077752-index.htm",
+   "d": "2026-12-07T22:23:35.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - TripAdvisor, Inc. (0001526520) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1526520/000119312526489916/0001193125-26-489916-index.htm",
+   "d": "2026-12-07T22:21:43.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Jackson Acquisition Co II (0002039058) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/2039058/000121390026127371/0001213900-26-127371-index.htm",
+   "d": "2026-12-07T22:20:53.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - RBB Bancorp (0001499422) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1499422/000162828026077748/0001628280-26-077748-index.htm",
+   "d": "2026-12-07T22:16:21.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - ALBEMARLE CORP (0000915913) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/915913/000091591326000136/0000915913-26-000136-index.htm",
+   "d": "2026-12-07T22:15:22.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Eightco Holdings Inc. (0001892492) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055692/0001493152-26-055692-index.htm",
+   "d": "2026-12-07T22:15:15.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "Aktietilbagekøb i Djurslands Bank – transaktioner i uge 49",
+   "u": "https://mfn.se/one/a/djurslands-bank/aktietilbagekob-i-djurslands-bank-transaktioner-i-uge-49-13fe837d",
+   "d": "2026-12-07T22:13:32.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - Onar Holding Corp (0001682265) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1682265/000147793226007445/0001477932-26-007445-index.htm",
+   "d": "2026-12-07T22:09:04.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - VS Trust (0001793497) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1793497/000121390026127340/0001213900-26-127340-index.htm",
+   "d": "2026-12-07T22:05:43.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - MATTEL INC /DE/ (0000063276) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/63276/000006327626000016/0000063276-26-000016-index.htm",
+   "d": "2026-12-07T22:05:37.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Guerrilla RF, Inc. (0001832487) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1832487/000143774926039071/0001437749-26-039071-index.htm",
+   "d": "2026-12-07T22:05:31.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - American Fusion, Inc. (0000096664) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/0001079973-26-001594-index.htm",
+   "d": "2026-12-07T22:04:31.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Aspire-Lakewood Holdings, Inc. (0001847345) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1847345/000149315226055685/0001493152-26-055685-index.htm",
+   "d": "2026-12-07T22:03:42.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - PodcastOne, Inc. (0001940177) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1940177/000121390026127330/0001213900-26-127330-index.htm",
+   "d": "2026-12-07T22:01:11.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Allegion plc (0001579241) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1579241/000110465926135275/0001104659-26-135275-index.htm",
+   "d": "2026-12-07T22:00:41.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - NewHydrogen, Inc. (0001371128) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1371128/000149315226055682/0001493152-26-055682-index.htm",
+   "d": "2026-12-07T22:00:41.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - LiveOne, Inc. (0001491419) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026127328/0001213900-26-127328-index.htm",
+   "d": "2026-12-07T22:00:37.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Hudson Pacific Properties, L.P. (0001496264) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1496264/000148251226000095/0001482512-26-000095-index.htm",
+   "d": "2026-12-07T22:00:24.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Hudson Pacific Properties, Inc. (0001482512) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1482512/000148251226000095/0001482512-26-000095-index.htm",
+   "d": "2026-12-07T22:00:24.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "Sisäpiiritieto: IQM Quantum Computers Oyj toteuttaa onnistuneesti suunnatun osakeannin keräten sen tuloksena noin 82,5 miljoonaa euroa",
+   "u": "https://mfn.se/one/a/iqm-quantum-computers/sisapiiritieto-iqm-quantum-computers-oyj-toteuttaa-onnistuneesti-suunnatun-osakeannin-keraten-sen-tuloksena-noin-82-5-miljoonaa-euroa-9224b5b5",
+   "d": "2026-12-07T21:59:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Inside information: IQM Quantum Computers Plc successfully completes a directed share issue raising approximately EUR 82.5 million",
+   "u": "https://mfn.se/one/a/iqm-quantum-computers/inside-information-iqm-quantum-computers-plc-successfully-completes-a-directed-share-issue-raising-approximately-eur-82-5-million-52dad139",
+   "d": "2026-12-07T21:59:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - KORN FERRY (0000056679) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/56679/000005667926000039/0000056679-26-000039-index.htm",
+   "d": "2026-12-07T21:53:30.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - ESSENTIAL PROPERTIES REALTY TRUST, INC. (0001728951) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1728951/000172895126000083/0001728951-26-000083-index.htm",
+   "d": "2026-12-07T21:52:18.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Construction Partners, Inc. (0001718227) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1718227/000162828026077737/0001628280-26-077737-index.htm",
+   "d": "2026-12-07T21:47:11.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - BRC Group Holdings, Inc. (0001464790) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1464790/000121390026127308/0001213900-26-127308-index.htm",
+   "d": "2026-12-07T21:46:59.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - AIAI Holdings Corp (0002096362) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055665/0001493152-26-055665-index.htm",
+   "d": "2026-12-07T21:45:45.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "FRO – 2026 Annual General Meeting",
+   "u": "https://mfn.se/one/a/frontline/fro-2026-annual-general-meeting-2bfdc622",
+   "d": "2026-12-07T21:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Toll Brothers Reports FY 2026 Fourth Quarter Results",
+   "u": "https://mfn.se/one/a/toll-brothers/toll-brothers-reports-fy-2026-fourth-quarter-results-d6b599e3",
+   "d": "2026-12-07T21:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "PacBio Announces Appointments of Brian Donnelly as Chief Business Officer and Neil Ward as Senior Vice President, Global Sales & Support",
+   "u": "https://mfn.se/one/a/pacific-biosciences-of-california-inc/pacbio-announces-appointments-of-brian-donnelly-as-chief-business-officer-and-neil-ward-as-senior-vice-president-global-sales-and-support-7888827a",
+   "d": "2026-12-07T21:05:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "ALX Oncology to Host KOL Webinar Highlighting Initial Data from Phase 1 Dose-Escalation Study of ALX2004 in EGFR-Expressing Solid Tumors on December 8, 2026",
+   "u": "https://mfn.se/one/a/alx-oncology-holdings/alx-oncology-to-host-kol-webinar-highlighting-initial-data-from-phase-1-dose-escalation-study-of-alx2004-in-egfr-expressing-solid-tumors-on-december-8-2026-891766ef",
+   "d": "2026-12-07T21:05:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Finanskalender 2027",
+   "u": "https://mfn.se/one/a/investeringsselskabet-af-3-november-2025-a-s/finanskalender-2027-f95143a3",
+   "d": "2026-12-07T20:35:58.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "LIFE: Financial calendar",
+   "u": "https://mfn.se/ob/a/lifecare/life-financial-calendar-ed4f8a5e",
+   "d": "2026-12-07T20:00:31.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Indberetning af ledende medarbejdere og disses nærtståendes transaktioner med Bavarian Nordic aktier og tilknyttede værdipapirer",
+   "u": "https://mfn.se/one/a/bavarian-nordic/indberetning-af-ledende-medarbejdere-og-disses-naertstaendes-transaktioner-med-bavarian-nordic-aktier-og-tilknyttede-vaerdipapirer-57df15d0",
+   "d": "2026-12-07T20:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Report of transactions of shares and related securities of Bavarian Nordic by persons holding managerial responsibilities and/or persons/companies closely associated with such",
+   "u": "https://mfn.se/one/a/bavarian-nordic/report-of-transactions-of-shares-and-related-securities-of-bavarian-nordic-by-persons-holding-managerial-responsibilities-and-or-persons-companies-closely-associated-with-such-54c6d8b8",
+   "d": "2026-12-07T20:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "PYRUM: Pyrum Completes Capital Increase with Subscription Rights and Attracts Renowned New Investors",
+   "u": "https://mfn.se/ob/a/pyrum-innovations/pyrum-pyrum-completes-capital-increase-with-subscription-rights-and-attracts-renowned-new-investors-5f8c893e",
+   "d": "2026-12-07T19:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Gentoo Media - Notification of trade",
+   "u": "https://mfn.se/cis/a/gentoo-media/gentoo-media-notification-of-trade-d26d609b",
+   "d": "2026-12-07T19:28:01.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Gentoo Media - Notification of trade",
+   "u": "https://mfn.se/cis/a/gentoo-media/gentoo-media-notification-of-trade-79ffd214",
+   "d": "2026-12-07T19:03:11.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "BUREAU VERITAS - Déclaration de rachat d'actions propres du 30 novembre au 4 décembre 2026",
+   "u": "https://mfn.se/one/a/bureau-veritas/bureau-veritas-declaration-de-rachat-dactions-propres-du-30-novembre-au-4-decembre-2026-25f05939",
+   "d": "2026-12-07T18:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "BUREAU VERITAS - Disclosure of treasury shares transactions carried out from November 30 to December 4, 2026",
+   "u": "https://mfn.se/one/a/bureau-veritas/bureau-veritas-disclosure-of-treasury-shares-transactions-carried-out-from-november-30-to-december-4-2026-6621c1ec",
+   "d": "2026-12-07T18:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "SEHED Byggmästargruppen AB: Ny vd och ny styrelseordförande i SEHED Byggmästargruppen",
+   "u": "https://mfn.se/cis/a/sehed-byggmastargruppen/sehed-byggmastargruppen-ab-ny-vd-och-ny-styrelseordforande-i-sehed-byggmastargruppen-0e2ef903",
+   "d": "2026-12-07T18:27:37.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "PYRUM: Pyrum Innovations AG completes capital increase with subscription rights against cash contributions from authorized capital",
+   "u": "https://mfn.se/ob/a/pyrum-innovations/pyrum-pyrum-innovations-ag-completes-capital-increase-with-subscription-rights-against-cash-contributions-from-authorized-capital-f1f20929",
+   "d": "2026-12-07T18:07:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Nel ASA: Confirmed start date for CEO Morten Holum",
+   "u": "https://mfn.se/ob/a/nel/nel-asa-confirmed-start-date-for-ceo-morten-holum-6c0501af",
+   "d": "2026-12-07T18:03:08.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Nel ASA: Confirmed start date for CEO Morten Holum",
+   "u": "https://mfn.se/cis/a/nel/nel-asa-confirmed-start-date-for-ceo-morten-holum-a5ab7305",
+   "d": "2026-12-07T18:02:55.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "BEWI - Mandatory notification of trade",
+   "u": "https://mfn.se/ob/a/bewi/bewi-mandatory-notification-of-trade-548c201a",
+   "d": "2026-12-07T18:01:55.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "BEWI - Mandatory notification of trade",
+   "u": "https://mfn.se/cis/a/bewi/bewi-mandatory-notification-of-trade-57f27947",
+   "d": "2026-12-07T18:01:36.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "PATRIMOINE ET COMMERCE: Déclaration des transactions sur actions propres (Hors contrat de liquidité) réalisées du 30 novembre 2026 au 4 décembre 2026",
+   "u": "https://mfn.se/eqs/a/patrimoine-et-commerce/patrimoine-et-commerce-declaration-des-transactions-sur-actions-propres-hors-contrat-de-liquidite-realisees-du-30-novembre-2026-au-4-decembre-2026-d5a30adc",
+   "d": "2026-12-07T18:00:03.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Banijay Group: weekly share transactions",
+   "u": "https://mfn.se/one/a/banijay-group/banijay-group-weekly-share-transactions-d8c3b8f4",
+   "d": "2026-12-07T18:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "DBP: Double Bond Pharmaceutical offentliggör utfall i bolagets företrädesemission av aktier",
+   "u": "https://mfn.se/cis/a/double-bond-pharmaceutical-international/dbp-double-bond-pharmaceutical-offentliggor-utfall-i-bolagets-foretradesemission-av-aktier-d48fae0a",
+   "d": "2026-12-07T17:50:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Saga Pure ASA: Status share buyback offer",
+   "u": "https://mfn.se/cis/a/saga-pure/saga-pure-asa-status-share-buyback-offer-14186b2f",
+   "d": "2026-12-07T17:49:24.000Z",
    "src": "mfn"
   },
   {
@@ -50,18 +530,6 @@
    "u": "https://www.prnewswire.com/news-releases/polaris-teams-up-with-world-champion-bareback-rider-rocker-steiner-302958866.html",
    "d": "2026-12-07T17:03:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "La Dalton-Whitfield Solid Waste Authority et Waga Energy vont produire du biométhane en Géorgie",
-   "u": "https://mfn.se/eqs/a/waga-energy/la-dalton-whitfield-solid-waste-authority-et-waga-energy-vont-produire-du-biomethane-en-georgie-c1186e1a",
-   "d": "2026-12-07T17:00:06.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Dalton-Whitfield Solid Waste Authority and Waga Energy to Produce RNG at Old Dixie Landfill in Dalton, Georgia",
-   "u": "https://mfn.se/eqs/a/waga-energy/dalton-whitfield-solid-waste-authority-and-waga-energy-to-produce-rng-at-old-dixie-landfill-in-dalton-georgia-c5e04ab2",
-   "d": "2026-12-07T17:00:06.000Z",
-   "src": "mfn"
   },
   {
    "t": "Earnest Appoints Brent Dann as Chief Accounting Officer to Strengthen Financial Infrastructure and Support Growth Strategy",
@@ -100,132 +568,6 @@
    "src": "prnewswire"
   },
   {
-   "t": "S&P Global Ratings assigned Oma Savings Bank Plc a new RXG credit rating",
-   "u": "https://mfn.se/one/a/oma-saastopankki/sandp-global-ratings-assigned-oma-savings-bank-plc-a-new-rxg-credit-rating-a122aeb5",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "S&P Global Ratings antoi Oma Säästöpankki Oyj:lle uuden RXG-luottoluokituksen",
-   "u": "https://mfn.se/one/a/oma-saastopankki/sandp-global-ratings-antoi-oma-saastopankki-oyj-lle-uuden-rxg-luottoluokituksen-1db6fad0",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Rexel: Déclaration des transactions sur actions propres du 30 novembre au 4 décembre 2026",
-   "u": "https://mfn.se/one/a/rexel/rexel-declaration-des-transactions-sur-actions-propres-du-30-novembre-au-4-decembre-2026-807badc3",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Rexel: Disclosure of trading in own shares from November 30 to December 4, 2026",
-   "u": "https://mfn.se/one/a/rexel/rexel-disclosure-of-trading-in-own-shares-from-november-30-to-december-4-2026-cabedcf5",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Rexel: Déclaration relative au nombre total d'actions et de droits de vote au 30 novembre 2026",
-   "u": "https://mfn.se/one/a/rexel/rexel-declaration-relative-au-nombre-total-dactions-et-de-droits-de-vote-au-30-novembre-2026-f2f56801",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Rexel: Statement relating to the total number of shares and voting rights as of November 30, 2026",
-   "u": "https://mfn.se/one/a/rexel/rexel-statement-relating-to-the-total-number-of-shares-and-voting-rights-as-of-november-30-2026-4b29c3c7",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Solutions30 accélère son développement dans la recharge de véhicules électriques en Espagne et en Pologne",
-   "u": "https://mfn.se/one/a/solutions-30/solutions30-accelere-son-developpement-dans-la-recharge-de-vehicules-electriques-en-espagne-et-en-pologne-9dfa9d3c",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Solutions30 accelerates its development in electric vehicle charging in Spain and Poland",
-   "u": "https://mfn.se/one/a/solutions-30/solutions30-accelerates-its-development-in-electric-vehicle-charging-in-spain-and-poland-6f8870d4",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "LECTRA : Programme de rachat d’actions - Déclaration agrégée des transactions sur actions propres réalisées du 30 novembre au 4 décembre 2026",
-   "u": "https://mfn.se/one/a/lectra/lectra-programme-de-rachat-dactions-declaration-agregee-des-transactions-sur-actions-propres-realisees-du-30-novembre-au-4-decembre-2026-a1a5d0c5",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "LECTRA: Share buyback program - Aggregated disclosure of transactions in own shares carried out from November 30 to December 4, 2026",
-   "u": "https://mfn.se/one/a/lectra/lectra-share-buyback-program-aggregated-disclosure-of-transactions-in-own-shares-carried-out-from-november-30-to-december-4-2026-d90a9d33",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "BNP Paribas : Déclaration des transactions sur actions propres du 30 novembre au 4 décembre 2026",
-   "u": "https://mfn.se/one/a/bnp-paribas/bnp-paribas-declaration-des-transactions-sur-actions-propres-du-30-novembre-au-4-decembre-2026-604105b3",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "BNP Paribas : Declaration of transactions in own shares from 30 November to 4 December 2026",
-   "u": "https://mfn.se/one/a/bnp-paribas/bnp-paribas-declaration-of-transactions-in-own-shares-from-30-november-to-4-december-2026-23672f55",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Buybacks of Shares in Enea During the Period November 30 – December 4, 2026",
-   "u": "https://mfn.se/a/enea/buybacks-of-shares-in-enea-during-the-period-november-30-december-4-2026",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Återköp av aktier i Enea under perioden 30 november – 4 december 2026",
-   "u": "https://mfn.se/a/enea/aterkop-av-aktier-i-enea-under-perioden-30-november-4-december-2026",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Återköp av aktier i Linc 20 november 2026 – 7 december 2026",
-   "u": "https://mfn.se/a/linc-ab/aterkop-av-aktier-i-linc-20-november-2026-7-december-2026",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Cidron Romanov Limited gives notice of partial redemption of notes",
-   "u": "https://mfn.se/a/cidron-romanov-limited/cidron-romanov-limited-gives-notice-of-partial-redemption-of-notes",
-   "d": "2026-12-07T17:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "PUBLICIS GROUPE’S LE TRUC LAUNCHES LE C.L.I.C. (COMMUNITIES, LLMS, INFLUENCE, CREATORS) - JUST ANOTHER RADICAL COLLABORATION",
-   "u": "https://mfn.se/one/a/publicis-groupe/publicis-groupes-le-truc-launches-le-c-l-i-c-communities-llms-influence-creators-just-another-radical-collaboration-e66ce0e5",
-   "d": "2026-12-07T16:59:58.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Renk Group AG: Veröffentlichung gemäß § 40 Abs. 1 WpHG mit dem Ziel der europaweiten Verbreitung",
-   "u": "https://mfn.se/one/a/renk-group/renk-group-ag-veroffentlichung-gemass-ss-40-abs-1-wphg-mit-dem-ziel-der-europaweiten-verbreitung-d479f8cc",
-   "d": "2026-12-07T16:59:27.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Renk Group AG: Release according to Article 40 (1) of the WpHG (the German Securities Trading Act) with the objective of Europe-wide distribution",
-   "u": "https://mfn.se/one/a/renk-group/renk-group-ag-release-according-to-article-40-1-of-the-wphg-the-german-securities-trading-act-with-the-objective-of-europe-wide-distribution-404be866",
-   "d": "2026-12-07T16:59:27.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Aramis Group - Nombre d'actions et de droits de vote au 30 novembre 2026",
-   "u": "https://mfn.se/one/a/aramis-group/aramis-group-nombre-dactions-et-de-droits-de-vote-au-30-novembre-2026-c3122f2f",
-   "d": "2026-12-07T16:59:21.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Aramis Group - Number of outstanding shares and voting rights at November 30, 2026",
-   "u": "https://mfn.se/one/a/aramis-group/aramis-group-number-of-outstanding-shares-and-voting-rights-at-november-30-2026-fd35ad01",
-   "d": "2026-12-07T16:59:21.000Z",
-   "src": "mfn"
-  },
-  {
    "t": "etisalat Émirats arabes unis franchit une nouvelle étape avec une démonstration de 350 Gbit/s en bande sub-térahertz au-delà de la 6G, doublant ainsi la performance de l'année dernière, en collaboration avec Khalifa University, NYU Abu Dhab",
    "u": "https://www.prnewswire.com/news-releases/etisalat-emirats-arabes-unis-franchit-une-nouvelle-etape-avec-une-demonstration-de-350-gbits-en-bande-sub-terahertz-au-dela-de-la-6g-doublant-ainsi-la-performance-de-lannee-derniere-en-collaboration-avec-khalifa-university-ny-302959401.html",
    "d": "2026-12-07T16:54:00.000Z",
@@ -238,40 +580,16 @@
    "src": "prnewswire"
   },
   {
-   "t": "H. Lundbeck A/S: Lundbeck outlines path to USD 2.3 billion migraine franchise at Capital Markets Event",
-   "u": "https://mfn.se/cis/a/lundbeck/h-lundbeck-a-s-lundbeck-outlines-path-to-usd-2-3-billion-migraine-franchise-at-capital-markets-event-39fc9082",
-   "d": "2026-12-07T16:53:37.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Solstad Offshore ASA: Transactions under share buy-back program",
-   "u": "https://mfn.se/ob/a/solstad-offshore/solstad-offshore-asa-transactions-under-share-buy-back-program-c691410a",
-   "d": "2026-12-07T16:52:07.000Z",
-   "src": "mfn"
-  },
-  {
    "t": "Olon Industries Acquires Premier EuroCase",
    "u": "https://www.prnewswire.com/news-releases/olon-industries-acquires-premier-eurocase-302959398.html",
    "d": "2026-12-07T16:52:00.000Z",
    "src": "prnewswire"
   },
   {
-   "t": "Solstad Offshore ASA: Transactions under share buy-back program",
-   "u": "https://mfn.se/cis/a/solstad-offshore/solstad-offshore-asa-transactions-under-share-buy-back-program-fa2049c1",
-   "d": "2026-12-07T16:51:53.000Z",
-   "src": "mfn"
-  },
-  {
    "t": "MAKE IT YOURS, MAKE IT MERRY: BUILD-A-BEAR'S MAKE-YOUR-OWN PLUSH GIFTS TURN THE HOLIDAYS INTO A FUN, FESTIVE FAMILY TRADITION",
    "u": "https://www.prnewswire.com/news-releases/make-it-yours-make-it-merry-build-a-bears-make-your-own-plush-gifts-turn-the-holidays-into-a-fun-festive-family-tradition-302959396.html",
    "d": "2026-12-07T16:50:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "8-K - Morgan Stanley Capital I Trust 2016-UBS12 (0001689417) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1689417/000188852426022413/0001888524-26-022413-index.htm",
-   "d": "2026-12-07T16:46:34.000Z",
-   "src": "sec-8k"
   },
   {
    "t": "The Dominion Group Named a Baltimore Sun Top Workplace for the Third Consecutive Year",
@@ -284,24 +602,6 @@
    "u": "https://www.prnewswire.com/news-releases/inpatient-hospice-explained-in-hellonation-featuring-hospice-care-expert-tammy-honeycutt-302959390.html",
    "d": "2026-12-07T16:45:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "VINCI Energies a finalisé l’acquisition de la société américaine Infratech",
-   "u": "https://mfn.se/one/a/vinci/vinci-energies-a-finalise-lacquisition-de-la-societe-americaine-infratech-bfa8f261",
-   "d": "2026-12-07T16:45:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "VINCI Energies acquires American company Infratech",
-   "u": "https://mfn.se/one/a/vinci/vinci-energies-acquires-american-company-infratech-11ff89dc",
-   "d": "2026-12-07T16:45:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Euronext announces volumes for November 2026",
-   "u": "https://mfn.se/one/a/euronext/euronext-announces-volumes-for-november-2026-cf738484",
-   "d": "2026-12-07T16:45:00.000Z",
-   "src": "mfn"
   },
   {
    "t": "Der Etihad Airways Abu Dhabi Grand Prix bildet den spannenden Abschluss der Formula 1 F1-Saison 2026.",
@@ -344,180 +644,6 @@
    "u": "https://www.prnewswire.com/news-releases/pet-food-market-usd-210-21-billion-outlook-by-2034-as-premium-nutrition-and-personalised-diets-reshape-global-demand-reports-maximize-market-research-302959320.html",
    "d": "2026-12-07T16:30:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "8-K - SL GREEN REALTY CORP (0001040971) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1040971/000162828026077631/0001628280-26-077631-index.htm",
-   "d": "2026-12-07T16:25:50.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Cibus, Inc. (0001705843) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1705843/000162828026077628/0001628280-26-077628-index.htm",
-   "d": "2026-12-07T16:01:17.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Fidelity Private Credit Fund (0001920453) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1920453/000119312526489058/0001193125-26-489058-index.htm",
-   "d": "2026-12-07T15:38:14.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - CHS INC (0000823277) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/823277/000082327726000044/0000823277-26-000044-index.htm",
-   "d": "2026-12-07T14:54:43.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Superplanet, Inc. (0001621672) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926038993/0001437749-26-038993-index.htm",
-   "d": "2026-12-07T14:36:16.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - ExchangeRight Income Fund (0001771514) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1771514/000119312526488994/0001193125-26-488994-index.htm",
-   "d": "2026-12-07T14:30:16.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - EnerSyn Global Inc. (0001897245) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226055534/0001493152-26-055534-index.htm",
-   "d": "2026-12-07T14:20:34.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - ZeroStack Corp. (0001790169) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1790169/000106299326006418/0001062993-26-006418-index.htm",
-   "d": "2026-12-07T14:20:31.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Alset Inc. (0001750106) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1750106/000149315226055533/0001493152-26-055533-index.htm",
-   "d": "2026-12-07T14:20:21.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - EQT Exeter Real Estate Income Trust, Inc. (0001946997) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1946997/000119312526488985/0001193125-26-488985-index.htm",
-   "d": "2026-12-07T14:18:17.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Repay Holdings Corp (0001720592) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1720592/000119312526488980/0001193125-26-488980-index.htm",
-   "d": "2026-12-07T14:16:19.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - TOYOTA MOTOR CREDIT CORP (0000834071) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/834071/000095010326018891/0000950103-26-018891-index.htm",
-   "d": "2026-12-07T14:15:03.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - TELEPHONE & DATA SYSTEMS INC /DE/ (0001051512) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1051512/000105151226000080/0001051512-26-000080-index.htm",
-   "d": "2026-12-07T14:06:15.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - ARRAY DIGITAL INFRASTRUCTURE, INC. (0000821130) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/821130/000082113026000054/0000821130-26-000054-index.htm",
-   "d": "2026-12-07T14:01:50.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm",
-   "d": "2026-12-07T14:00:31.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Allegiant Travel CO (0001362468) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1362468/000136246826000067/0001362468-26-000067-index.htm",
-   "d": "2026-12-07T14:00:22.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - SIMMONS FIRST NATIONAL CORP (0000090498) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/90498/000119312526488967/0001193125-26-488967-index.htm",
-   "d": "2026-12-07T14:00:13.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Hepion Pharmaceuticals, Inc. (0001583771) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1583771/000149315226055524/0001493152-26-055524-index.htm",
-   "d": "2026-12-07T13:51:29.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - GIBRALTAR INDUSTRIES, INC. (0000912562) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/912562/000091256226000181/0000912562-26-000181-index.htm",
-   "d": "2026-12-07T13:46:12.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - BITMINE IMMERSION TECHNOLOGIES, INC. (0001829311) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1829311/000149315226055522/0001493152-26-055522-index.htm",
-   "d": "2026-12-07T13:45:37.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Aterian, Inc. (0001757715) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1757715/000143774926038984/0001437749-26-038984-index.htm",
-   "d": "2026-12-07T13:45:13.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - BHAV Acquisition Corp II (0002142627) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2142627/000118518526005811/0001185185-26-005811-index.htm",
-   "d": "2026-12-07T13:41:12.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Vistagen Therapeutics, Inc. (0001411685) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1411685/000162828026077552/0001628280-26-077552-index.htm",
-   "d": "2026-12-07T13:37:46.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - OppFi Inc. (0001818502) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1818502/000181850226000107/0001818502-26-000107-index.htm",
-   "d": "2026-12-07T13:37:06.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Ultragenyx Pharmaceutical Inc. (0001515673) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1515673/000119312526488949/0001193125-26-488949-index.htm",
-   "d": "2026-12-07T13:36:02.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Privia Health Group, Inc. (0001759655) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1759655/000175965526000090/0001759655-26-000090-index.htm",
-   "d": "2026-12-07T13:34:25.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Alight, Inc. / Delaware (0001809104) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1809104/000162828026077550/0001628280-26-077550-index.htm",
-   "d": "2026-12-07T13:34:03.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - AIAI Holdings Corp (0002096362) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226055521/0001493152-26-055521-index.htm",
-   "d": "2026-12-07T13:32:33.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - SS Innovations International, Inc. (0001676163) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1676163/000121390026127061/0001213900-26-127061-index.htm",
-   "d": "2026-12-07T13:30:43.000Z",
-   "src": "sec-8k"
   },
   {
    "t": "Pomerantz Law Firm Announces the Filing of a Class Action Against NuScale Power Corporation and Certain Officers - SMR",
@@ -4622,588 +4748,6 @@
    "u": "https://www.prnewswire.com/news-releases/fibra-prologis-recasts-credit-facility-doubling-capacity-to-1-billion-and-reducing-borrowing-spread-302949962.html",
    "d": "2026-11-24T23:44:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "Hemmingson Senior Living Opens Boutique Assisted Living Community in Coeur d'Alene, Idaho",
-   "u": "https://www.prnewswire.com/news-releases/hemmingson-senior-living-opens-boutique-assisted-living-community-in-coeur-dalene-idaho-302949957.html",
-   "d": "2026-11-24T23:36:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Gray Media Applauds Chairman Carr’s Proposal to Modernize Local Media Ownership Rules",
-   "u": "https://mfn.se/one/a/gray-media/gray-media-applauds-chairman-carrs-proposal-to-modernize-local-media-ownership-rules-c749dcd2",
-   "d": "2026-11-24T23:33:37.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "SHAREHOLDER ALERT: Levi & Korsinsky, LLP Notifies Stockholders of an Investigation into the Fairness of the Acquisition of Surgery Partners, Inc. (SGRY)",
-   "u": "https://www.prnewswire.com/news-releases/shareholder-alert-levi--korsinsky-llp-notifies-stockholders-of-an-investigation-into-the-fairness-of-the-acquisition-of-surgery-partners-inc-sgry-302949906.html",
-   "d": "2026-11-24T23:12:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "SHAREHOLDER ALERT: Levi & Korsinsky, LLP Notifies Former Stockholders of an Investigation into the Fairness of the Acquisition of AvidXchange Holdings, Inc. (AVDX)",
-   "u": "https://www.prnewswire.com/news-releases/shareholder-alert-levi--korsinsky-llp-notifies-former-stockholders-of-an-investigation-into-the-fairness-of-the-acquisition-of-avidxchange-holdings-inc-avdx-302949897.html",
-   "d": "2026-11-24T23:12:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "SHAREHOLDER ALERT: Levi & Korsinsky, LLP Notifies Stockholders of an Investigation into the Fairness of the Acquisition of Varonis Systems, Inc. (VRNS)",
-   "u": "https://www.prnewswire.com/news-releases/shareholder-alert-levi--korsinsky-llp-notifies-stockholders-of-an-investigation-into-the-fairness-of-the-acquisition-of-varonis-systems-inc-vrns-302949912.html",
-   "d": "2026-11-24T23:12:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Cohen & Steers Total Return Realty Fund, Inc. (RFI) Notification of Sources of Distribution Under Section 19(a)",
-   "u": "https://www.prnewswire.com/news-releases/cohen--steers-total-return-realty-fund-inc-rfi-notification-of-sources-of-distribution-under-section-19a-302949949.html",
-   "d": "2026-11-24T23:12:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "SHAREHOLDER ALERT: Levi & Korsinsky, LLP Notifies Stockholders of an Investigation into the Fairness of the Acquisition of The Baldwin Insurance Group, Inc. (BWIN)",
-   "u": "https://www.prnewswire.com/news-releases/shareholder-alert-levi--korsinsky-llp-notifies-stockholders-of-an-investigation-into-the-fairness-of-the-acquisition-of-the-baldwin-insurance-group-inc-bwin-302949907.html",
-   "d": "2026-11-24T23:12:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Driven Tech Completes Acquisitions of ADEX and TekBay, Accelerating Enterprise AI Strategy",
-   "u": "https://www.prnewswire.com/news-releases/driven-tech-completes-acquisitions-of-adex-and-tekbay-accelerating-enterprise-ai-strategy-302949943.html",
-   "d": "2026-11-24T23:10:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "DealerFire Shares Tips for Converting Dealership Website Visitors Into Buyers",
-   "u": "https://www.prnewswire.com/news-releases/dealerfire-shares-tips-for-converting-dealership-website-visitors-into-buyers-302949827.html",
-   "d": "2026-11-24T23:09:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Cohen & Steers Closed-End Opportunity Fund, Inc. (FOF) Notification of Sources of Distribution Under Section 19(a)",
-   "u": "https://www.prnewswire.com/news-releases/cohen--steers-closed-end-opportunity-fund-inc-fof-notification-of-sources-of-distribution-under-section-19a-302949948.html",
-   "d": "2026-11-24T23:08:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Make It a Merry Grinchmas with Festive Holiday Décor",
-   "u": "https://www.prnewswire.com/news-releases/make-it-a-merry-grinchmas-with-festive-holiday-decor-302949946.html",
-   "d": "2026-11-24T23:05:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "HII Awarded Largest International Unmanned Systems Contract in Company History by UK Ministry of Defence",
-   "u": "https://mfn.se/one/a/huntington-ingalls-industries/hii-awarded-largest-international-unmanned-systems-contract-in-company-history-by-uk-ministry-of-defence-1853e666",
-   "d": "2026-11-24T23:05:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Inside information: Herantis Pharma announces the results of its directed share issue raising EUR 15 million",
-   "u": "https://mfn.se/ind/a/herantis-pharma/inside-information-herantis-pharma-announces-the-results-of-its-directed-share-issue-raising-eur-15-million-e1ee2dd0",
-   "d": "2026-11-24T22:46:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Sisäpiiritieto: Herantis Pharma julkistaa suunnatun osakeantinsa tuloksen ja kerää 15 miljoonaa euroa",
-   "u": "https://mfn.se/ind/a/herantis-pharma/sisapiiritieto-herantis-pharma-julkistaa-suunnatun-osakeantinsa-tuloksen-ja-keraa-15-miljoonaa-euroa-0dd5719d",
-   "d": "2026-11-24T22:46:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "BIGBEN: Overwhelming support from shareholders and creditors of Bigben Interactive voting within classes of affected parties on the draft accelerated safeguard plan",
-   "u": "https://mfn.se/one/a/bigben-interactive/bigben-overwhelming-support-from-shareholders-and-creditors-of-bigben-interactive-voting-within-classes-of-affected-parties-on-the-draft-accelerated-safeguard-plan-2883294b",
-   "d": "2026-11-24T22:32:13.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "BIGBEN: Très large soutien des actionnaires et des créanciers de Bigben Interactive réunis pour le vote des classes de parties affectées sur le projet de plan de sauvegarde accélérée",
-   "u": "https://mfn.se/one/a/bigben-interactive/bigben-tres-large-soutien-des-actionnaires-et-des-creanciers-de-bigben-interactive-reunis-pour-le-vote-des-classes-de-parties-affectees-sur-le-projet-de-plan-de-sauvegarde-acceleree-a2c10893",
-   "d": "2026-11-24T22:32:13.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "8-K - American Resources Corp (0001590715) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1590715/000147793226007287/0001477932-26-007287-index.htm",
-   "d": "2026-11-24T22:30:36.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "Correction d’un communiqué du 24.11.2026 22:27 CET/CEST - Abivax annonce une réunion investisseur supplémentaire à l’approche du dépôt de la demande d’autorisation de mise sur le marché de l’obéfazimo",
-   "u": "https://mfn.se/eqs/a/abivax/correction-dun-communique-du-24-11-2026-22-27-cet-cest-abivax-annonce-une-reunion-investisseur-supplementaire-a-lapproche-du-depot-de-la-demande-dautorisation-de-mise-sur-le-marche-de-lobefazimo-f53e4b1f",
-   "d": "2026-11-24T22:29:53.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "8-K - SharonAI Holdings Inc. (0002068385) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226054065/0001493152-26-054065-index.htm",
-   "d": "2026-11-24T22:29:17.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Envista Holdings Corp (0001757073) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1757073/000121390026123771/0001213900-26-123771-index.htm",
-   "d": "2026-11-24T22:29:08.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Golub Capital Private Credit Fund (0001930087) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1930087/000193008726000138/0001930087-26-000138-index.htm",
-   "d": "2026-11-24T22:28:12.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Kymera Therapeutics, Inc. (0001815442) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526476205/0001193125-26-476205-index.htm",
-   "d": "2026-11-24T22:27:01.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "Vår Energi ASA: Private Placement successfully completed",
-   "u": "https://mfn.se/cis/a/var-energi/var-energi-asa-private-placement-successfully-completed-03487ca3",
-   "d": "2026-11-24T22:26:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "8-K - Ocean Power Technologies, Inc. (0001378140) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1378140/000149315226054056/0001493152-26-054056-index.htm",
-   "d": "2026-11-24T22:24:49.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - RenX Enterprises Corp. (0001959023) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1959023/000121390026123758/0001213900-26-123758-index.htm",
-   "d": "2026-11-24T22:21:00.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - New Horizon Aircraft Ltd. (0001930021) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1930021/000121390026123757/0001213900-26-123757-index.htm",
-   "d": "2026-11-24T22:20:53.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Global Crossing Airlines Group Inc. (0001846084) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1846084/000119312526476166/0001193125-26-476166-index.htm",
-   "d": "2026-11-24T22:20:51.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - DESTINY MEDIA TECHNOLOGIES INC (0001099369) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1099369/000106299326006263/0001062993-26-006263-index.htm",
-   "d": "2026-11-24T22:20:24.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - iSpecimen Inc. (0001558569) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026123756/0001213900-26-123756-index.htm",
-   "d": "2026-11-24T22:20:16.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "NACON: Très large soutien des actionnaires et des créanciers de Nacon réunis pour le vote des classes de parties affectées sur le projet de plan de redressement",
-   "u": "https://mfn.se/one/a/nacon-s-a/nacon-tres-large-soutien-des-actionnaires-et-des-creanciers-de-nacon-reunis-pour-le-vote-des-classes-de-parties-affectees-sur-le-projet-de-plan-de-redressement-4e22fbe8",
-   "d": "2026-11-24T22:19:45.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "NACON: Broad support from shareholders and creditors of Nacon voting within classes of affected parties on the draft reorganisation plan",
-   "u": "https://mfn.se/one/a/nacon-s-a/nacon-broad-support-from-shareholders-and-creditors-of-nacon-voting-within-classes-of-affected-parties-on-the-draft-reorganisation-plan-9185c6fc",
-   "d": "2026-11-24T22:19:45.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "8-K - EON Resources Inc. (0001842556) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1842556/000143774926038204/0001437749-26-038204-index.htm",
-   "d": "2026-11-24T22:19:43.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - MICROVISION, INC. (0000065770) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/65770/000149315226054051/0001493152-26-054051-index.htm",
-   "d": "2026-11-24T22:17:12.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - iSpecimen Inc. (0001558569) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1558569/000121390026123752/0001213900-26-123752-index.htm",
-   "d": "2026-11-24T22:15:48.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Apollo Origination II (UL) Capital Trust (0002052153) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2052153/000119312526476131/0001193125-26-476131-index.htm",
-   "d": "2026-11-24T22:14:26.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - AIM ImmunoTech Inc. (0000946644) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/946644/000149315226054047/0001493152-26-054047-index.htm",
-   "d": "2026-11-24T22:10:59.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Elmet Group Co. (0002101698) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026123746/0001213900-26-123746-index.htm",
-   "d": "2026-11-24T22:10:14.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Azenta, Inc. (0000933974) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/933974/000162828026075782/0001628280-26-075782-index.htm",
-   "d": "2026-11-24T22:05:28.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K/A - PayPal Holdings, Inc. (0001633917) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1633917/000119312526476056/0001193125-26-476056-index.htm",
-   "d": "2026-11-24T22:04:16.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Oportun Financial Corp (0001538716) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1538716/000153871626000122/0001538716-26-000122-index.htm",
-   "d": "2026-11-24T22:03:36.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Research Alliance Corp III (0002118032) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526476053/0001193125-26-476053-index.htm",
-   "d": "2026-11-24T22:03:11.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Angel Oak Residential Evergreen Trust (0002147245) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2147245/000110465926131675/0001104659-26-131675-index.htm",
-   "d": "2026-11-24T22:01:39.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "Ashland increases prices for its 1,4 butanediol intermediates and solvents product range globally",
-   "u": "https://mfn.se/one/a/ashland/ashland-increases-prices-for-its-1-4-butanediol-intermediates-and-solvents-product-range-globally-8524fe79",
-   "d": "2026-11-24T22:01:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "8-K - Southwest Gas Holdings, Inc. (0001692115) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1692115/000119312526476043/0001193125-26-476043-index.htm",
-   "d": "2026-11-24T22:00:45.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - HYSTER-YALE, INC. (0001173514) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1173514/000117351426000269/0001173514-26-000269-index.htm",
-   "d": "2026-11-24T22:00:45.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - NOVAGOLD RESOURCES INC (0001173420) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926131674/0001104659-26-131674-index.htm",
-   "d": "2026-11-24T22:00:43.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - GridAI Power Corp. (0001604191) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1604191/000110465926131673/0001104659-26-131673-index.htm",
-   "d": "2026-11-24T22:00:37.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "8-K - Blue Owl Technology Income Corp. (0001869453) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1869453/000186945326000069/0001869453-26-000069-index.htm",
-   "d": "2026-11-24T22:00:31.000Z",
-   "src": "sec-8k"
-  },
-  {
-   "t": "NOVAGOLD Exercises Prepayment Option and Completes Full Repayment of Barrick Promissory Note",
-   "u": "https://mfn.se/one/a/novagold-resources/novagold-exercises-prepayment-option-and-completes-full-repayment-of-barrick-promissory-note-7393db56",
-   "d": "2026-11-24T22:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Qfin Holdings Announces Third Quarter 2026 Unaudited Financial Results",
-   "u": "https://mfn.se/one/a/qfin-holdings/qfin-holdings-announces-third-quarter-2026-unaudited-financial-results-c481688e",
-   "d": "2026-11-24T22:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "HII Dedicates 23rd Habitat for Humanity Home Sponsored by Newport News Shipbuilding",
-   "u": "https://mfn.se/one/a/huntington-ingalls-industries/hii-dedicates-23rd-habitat-for-humanity-home-sponsored-by-newport-news-shipbuilding-7131351a",
-   "d": "2026-11-24T21:30:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Abivax annonce une discussion informelle supplémentaire à l’approche du dépôt de la demande d’autorisation de mise sur le marché de l’obéfazimod",
-   "u": "https://mfn.se/eqs/a/abivax/abivax-annonce-une-discussion-informelle-supplementaire-a-lapproche-du-depot-de-la-demande-dautorisation-de-mise-sur-le-marche-de-lobefazimod-6d65e86b",
-   "d": "2026-11-24T21:27:33.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "EQS-News: Abivax Announces Additional Investor Fireside Chat as Obefazimod Advances Toward NDA Submission",
-   "u": "https://mfn.se/eqs/a/abivax/eqs-news-abivax-announces-additional-investor-fireside-chat-as-obefazimod-advances-toward-nda-submission-f591e0e4",
-   "d": "2026-11-24T21:24:53.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Abivax annonce une discussion informelle supplémentaire à l’approche du dépôt de la demande d’autorisation de mise sur le marché de l’obéfazimod",
-   "u": "https://mfn.se/one/a/abivax/abivax-annonce-une-discussion-informelle-supplementaire-a-lapproche-du-depot-de-la-demande-dautorisation-de-mise-sur-le-marche-de-lobefazimod-8cc2361e",
-   "d": "2026-11-24T21:22:55.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Abivax Announces Additional Investor Fireside Chat as Obefazimod Advances Toward NDA Submission",
-   "u": "https://mfn.se/one/a/abivax/abivax-announces-additional-investor-fireside-chat-as-obefazimod-advances-toward-nda-submission-19c97ec6",
-   "d": "2026-11-24T21:22:55.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "HP Inc. Reports Fiscal 2026 Full Year and Fourth Quarter Results; Announces Dividend Increase",
-   "u": "https://mfn.se/one/a/hewlett-packard/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results-announces-dividend-increase-16d8fda1",
-   "d": "2026-11-24T21:15:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date November 13, 2026",
-   "u": "https://mfn.se/one/a/nasdaq/nasdaq-announces-mid-month-open-short-interest-positions-in-nasdaq-stocks-as-of-settlement-date-november-13-2026-118c27ac",
-   "d": "2026-11-24T21:05:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "URBN Reports Record Q3 Sales and Profits",
-   "u": "https://mfn.se/one/a/urban-outfitters/urbn-reports-record-q3-sales-and-profits-3808b961",
-   "d": "2026-11-24T21:05:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Inkoop van eigen aandelen",
-   "u": "https://mfn.se/one/a/lakefront-biotherapeutics/inkoop-van-eigen-aandelen-963afb42",
-   "d": "2026-11-24T21:01:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Acquisition of Own Shares",
-   "u": "https://mfn.se/one/a/lakefront-biotherapeutics/acquisition-of-own-shares-d80518b9",
-   "d": "2026-11-24T21:01:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "poLight ASA Receives Follow-on Purchase Order for TLens® in Leading Mini2P Imaging System",
-   "u": "https://mfn.se/a/polight/polight-asa-receives-follow-on-purchase-order-for-tlens-r-in-leading-mini2p-imaging-system-1",
-   "d": "2026-11-24T20:24:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Korreksjon til melding av 18.11.26 - Viderefordeling av egenkapitalbevis i spareprogram",
-   "u": "https://mfn.se/ob/a/sparebank-1-ostfold-akershus/korreksjon-til-melding-av-18-11-26-viderefordeling-av-egenkapitalbevis-i-spareprogram-1813b7dc",
-   "d": "2026-11-24T20:10:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Finansinspektionen: Flaggningsmeddelande i LUNDIN MINING CORPORATION (PUBL)",
-   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-lundin-mining-corporation-publ-773b3758",
-   "d": "2026-11-24T19:48:38.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Relatório e Contas 9M 2026",
-   "u": "https://mfn.se/one/a/banco-comercial-portugues/relatorio-e-contas-9m-2026-329c3feb",
-   "d": "2026-11-24T19:26:42.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Report and Accounts 9M 2026",
-   "u": "https://mfn.se/one/a/banco-comercial-portugues/report-and-accounts-9m-2026-c3d88af0",
-   "d": "2026-11-24T19:26:42.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-   "u": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-   "d": "2026-11-24T19:00:00.000Z",
-   "src": "fed-press"
-  },
-  {
-   "t": "Thanksgiving Cargo Theft Doubles from 2021 as Verisk CargoNet Warns of Fraudulent Hires and Data Center Hardware Being Targeted",
-   "u": "https://mfn.se/one/a/verisk/thanksgiving-cargo-theft-doubles-from-2021-as-verisk-cargonet-warns-of-fraudulent-hires-and-data-center-hardware-being-targeted-47f6122a",
-   "d": "2026-11-24T19:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Millicom (Tigo) completes issuance of 7.500% $900 million Senior Notes due 2033",
-   "u": "https://mfn.se/one/a/millicom/millicom-tigo-completes-issuance-of-7-500-900-million-senior-notes-due-2033-0efc5001",
-   "d": "2026-11-24T18:54:57.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "CME Group Sets New Daily Volume Record of 71.5 Million Contracts, Driven by Strong Interest Rates Volume",
-   "u": "https://www.prnewswire.com/news-releases/cme-group-sets-new-daily-volume-record-of-71-5-million-contracts-driven-by-strong-interest-rates-volume-302949619.html",
-   "d": "2026-11-24T15:51:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "InstantChill™ Brings More Fun to Holiday Gifting and Entertaining",
-   "u": "https://www.prnewswire.com/news-releases/instantchill-brings-more-fun-to-holiday-gifting-and-entertaining-302949613.html",
-   "d": "2026-11-24T15:48:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "BK Virus Infection Market Projected to Expand Significantly at 45% CAGR by 2036 as Novel Therapies Advance Toward Commercialization | DelveInsight",
-   "u": "https://www.prnewswire.com/news-releases/bk-virus-infection-market-projected-to-expand-significantly-at-45-cagr-by-2036-as-novel-therapies-advance-toward-commercialization--delveinsight-302949093.html",
-   "d": "2026-11-24T15:46:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Drug Device Combination Products Market worth $415.22 billion by 2031 - Exclusive Report by MarketsandMarkets™",
-   "u": "https://www.prnewswire.com/news-releases/drug-device-combination-products-market-worth-415-22-billion-by-2031---exclusive-report-by-marketsandmarkets-302949367.html",
-   "d": "2026-11-24T15:45:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Ammar bin Humaid lance le premier Forum des médias d'Ajman, « The Signal » 2026",
-   "u": "https://www.prnewswire.com/news-releases/ammar-bin-humaid-lance-le-premier-forum-des-medias-dajman--the-signal--2026-302949604.html",
-   "d": "2026-11-24T15:43:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Planon, Schneider Electric and WORKTECH Academy release new global research on the future of intelligent buildings",
-   "u": "https://www.prnewswire.com/news-releases/planon-schneider-electric-and-worktech-academy-release-new-global-research-on-the-future-of-intelligent-buildings-302949606.html",
-   "d": "2026-11-24T15:43:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "The 3rd Annual Globee® Awards for Artificial Intelligence Invite Worldwide Nominations Recognizing Real-World AI Achievements Across Industries",
-   "u": "https://www.prnewswire.com/news-releases/the-3rd-annual-globee-awards-for-artificial-intelligence-invite-worldwide-nominations-recognizing-real-world-ai-achievements-across-industries-302947964.html",
-   "d": "2026-11-24T15:40:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Configure Announces Black Friday Savings on Outdoor and Off-Grid Essentials",
-   "u": "https://www.prnewswire.com/news-releases/configure-announces-black-friday-savings-on-outdoor-and-off-grid-essentials-302949601.html",
-   "d": "2026-11-24T15:39:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Saint Paul & Minnesota Foundation Commits $25 Million to Strengthening Civic Infrastructure and Leadership Across Minnesota",
-   "u": "https://www.prnewswire.com/news-releases/saint-paul--minnesota-foundation-commits-25-million-to-strengthening-civic-infrastructure-and-leadership-across-minnesota-302949596.html",
-   "d": "2026-11-24T15:38:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Getest door vuur, bewezen op subarrayniveau: Huawei voltooit met succes de eerste grootschalige brandtest in de sector op subarrayniveau (inclusief transformatorstation) voor het LUTERRA™-netvormende energieopslagsysteem",
-   "u": "https://www.prnewswire.com/news-releases/getest-door-vuur-bewezen-op-subarrayniveau-huawei-voltooit-met-succes-de-eerste-grootschalige-brandtest-in-de-sector-op-subarrayniveau-inclusief-transformatorstation-voor-het-luterra-netvormende-energieopslagsysteem-302949593.html",
-   "d": "2026-11-24T15:34:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Property Tax Expert Claire Gangi Explains Nassau County Property Tax Grievance Process in HelloNation",
-   "u": "https://www.prnewswire.com/news-releases/property-tax-expert-claire-gangi-explains-nassau-county-property-tax-grievance-process-in-hellonation-302949589.html",
-   "d": "2026-11-24T15:33:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Chilton County Home Buying Costs Explained in HelloNation Article Featuring Real Estate Expert Nathan Oldroyd",
-   "u": "https://www.prnewswire.com/news-releases/chilton-county-home-buying-costs-explained-in-hellonation-article-featuring-real-estate-expert-nathan-oldroyd-302832270.html",
-   "d": "2026-11-24T15:32:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Immune Thrombocytopenic Purpura Market Set for Sustained Growth at a CAGR of 2.7% During the Forecast Period (2026-2036), Driven by the Growing Focus on Advanced Therapies | DelveInsight",
-   "u": "https://www.prnewswire.com/news-releases/immune-thrombocytopenic-purpura-market-set-for-sustained-growth-at-a-cagr-of-2-7-during-the-forecast-period-20262036-driven-by-the-growing-focus-on-advanced-therapies--delveinsight-302948430.html",
-   "d": "2026-11-24T15:31:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Pharmaceutical Washing Equipment Market worth $1.30 billion by 2031 - Exclusive Report by MarketsandMarkets™",
-   "u": "https://www.prnewswire.com/news-releases/pharmaceutical-washing-equipment-market-worth-1-30-billion-by-2031---exclusive-report-by-marketsandmarkets-302949348.html",
-   "d": "2026-11-24T15:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Montreal-based e₂ip names John M. Soares new CEO as company prepares for next phase of growth",
-   "u": "https://www.prnewswire.com/news-releases/montreal-based-eip-names-john-m-soares-new-ceo-as-company-prepares-for-next-phase-of-growth-302948794.html",
-   "d": "2026-11-24T15:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Audeara Limited a Leading Designer and Engineer of Personalized Audio Technology Announces Expansion of Auracast Suite of Products with Initial Shipment of B-01 Headphones",
-   "u": "https://www.prnewswire.com/news-releases/audeara-limited-a-leading-designer-and-engineer-of-personalized-audio-technology-announces-expansion-of-auracast-suite-of-products-with-initial-shipment-of-b-01-headphones-302949504.html",
-   "d": "2026-11-24T15:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "FinBox wins GXS Bank challenge at Singapore's Global FinTech Hackcelerator 2026 for unifying credit and fraud risk in a single platform",
-   "u": "https://www.prnewswire.com/news-releases/finbox-wins-gxs-bank-challenge-at-singapores-global-fintech-hackcelerator-2026-for-unifying-credit-and-fraud-risk-in-a-single-platform-302949584.html",
-   "d": "2026-11-24T15:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Insurance Expert Shonie Christensen Explains Homeowners Insurance Coverage and Exclusions in HelloNation",
-   "u": "https://www.prnewswire.com/news-releases/insurance-expert-shonie-christensen-explains-homeowners-insurance-coverage-and-exclusions-in-hellonation-302948710.html",
-   "d": "2026-11-24T15:26:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Battalion appoints Major General Buster Howes CB OBE to its Board",
-   "u": "https://www.prnewswire.com/news-releases/battalion-appoints-major-general-buster-howes-cb-obe-to-its-board-302949579.html",
-   "d": "2026-11-24T15:26:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Dantax A/S - Ledende medarbejderes transaktioner",
-   "u": "https://www.globenewswire.com/news-release/2026/11/24/3409411/0/da/dantax-a-s-ledende-medarbejderes-transaktioner.html",
-   "d": "2026-11-24T14:39:00.000Z",
-   "src": "globenewswire-earnings"
-  },
-  {
-   "t": "Danske Bank A/S, transactions by persons discharging managerial responsibilities",
-   "u": "https://www.globenewswire.com/news-release/2026/11/24/3409392/0/en/danske-bank-a-s-transactions-by-persons-discharging-managerial-responsibilities.html",
-   "d": "2026-11-24T14:29:00.000Z",
-   "src": "globenewswire-earnings"
-  },
-  {
-   "t": "Danske Bank A/S, ledende medarbejderes transaktioner",
-   "u": "https://www.globenewswire.com/news-release/2026/11/24/3409392/0/da/danske-bank-a-s-ledende-medarbejderes-transaktioner.html",
-   "d": "2026-11-24T14:29:00.000Z",
-   "src": "globenewswire-earnings"
-  },
-  {
-   "t": "Danske Bank A/S, transactions by persons discharging managerial responsibilities",
-   "u": "https://www.globenewswire.com/news-release/2026/11/24/3409388/0/en/danske-bank-a-s-transactions-by-persons-discharging-managerial-responsibilities.html",
-   "d": "2026-11-24T14:27:00.000Z",
-   "src": "globenewswire-earnings"
-  },
-  {
-   "t": "Danske Bank A/S, ledende medarbejderes transaktioner",
-   "u": "https://www.globenewswire.com/news-release/2026/11/24/3409388/0/da/danske-bank-a-s-ledende-medarbejderes-transaktioner.html",
-   "d": "2026-11-24T14:27:00.000Z",
-   "src": "globenewswire-earnings"
-  },
-  {
-   "t": "Trading in Pandora A/S shares by Board Members, Executives and Associated persons",
-   "u": "https://www.globenewswire.com/news-release/2026/11/24/3409286/0/en/trading-in-pandora-a-s-shares-by-board-members-executives-and-associated-persons.html",
-   "d": "2026-11-24T13:53:00.000Z",
-   "src": "globenewswire-earnings"
-  },
-  {
-   "t": "ICSID Arbitration against the Republic of Tunisia - Proceedings Suspended Due to Tunisia's Non-Payment of Arbitration Costs, Opening Window for Settlement Discussions",
-   "u": "https://mfn.se/ob/a/zenith-energy/icsid-arbitration-against-the-republic-of-tunisia-proceedings-suspended-due-to-tunisias-non-payment-of-arbitration-costs-opening-window-for-settlement-discussions-6ab91db4",
-   "d": "2026-11-23T23:40:08.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "ICSID Arbitration against the Republic of Tunisia - Proceedings Suspended Due to Tunisia's Non-Payment of Arbitration Costs, Opening Window for Settlement Discussions",
-   "u": "https://mfn.se/cis/a/zenith-energy/icsid-arbitration-against-the-republic-of-tunisia-proceedings-suspended-due-to-tunisias-non-payment-of-arbitration-costs-opening-window-for-settlement-discussions-ac3e78d5",
-   "d": "2026-11-23T23:40:03.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Hugel marks 25th anniversary with global medical and academic exchange",
-   "u": "https://www.prnewswire.com/news-releases/hugel-marks-25th-anniversary-with-global-medical-and-academic-exchange-302948258.html",
-   "d": "2026-11-23T23:40:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Proximar Seafood AS: updated recapitalization plan",
-   "u": "https://mfn.se/ob/a/proximar-seafood/proximar-seafood-as-updated-recapitalization-plan-7417aa9f",
-   "d": "2026-11-23T23:15:00.000Z",
-   "src": "mfn"
   }
  ]
 }
