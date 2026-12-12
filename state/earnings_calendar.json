@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T00:01:37.572Z",
+  "generatedAt": "2026-12-12T00:26:03.504Z",
   "schemaVersion": "2026-08-04-earnings",
   "source": "Yahoo Finance quoteSummary/calendarEvents",
   "horizonDays": 10,
@@ -18,10 +18,10 @@
       "symbol": "ORCL",
       "date": "2026-12-14",
       "isEstimate": false,
-      "epsConsensus": 1.88895,
+      "epsConsensus": 1.88956,
       "epsLow": 1.81,
       "epsHigh": 2.04,
-      "revenueConsensus": 21320372610,
+      "revenueConsensus": 21315473520,
       "tradingDaysAway": 1
     },
     {
@@ -48,8 +48,8 @@
       "symbol": "MU",
       "date": "2026-12-17",
       "isEstimate": false,
-      "epsConsensus": 38.28258,
-      "epsLow": 37.68,
+      "epsConsensus": 38.2881,
+      "epsLow": 37.79,
       "epsHigh": 40.2,
       "revenueConsensus": 61941998650,
       "tradingDaysAway": 4
@@ -95,40 +95,13 @@
       "revenueConsensus": 276333330
     },
     {
-      "symbol": "CIEN",
-      "date": "2026-12-10",
-      "isEstimate": false,
-      "epsConsensus": 2.40791,
-      "epsLow": 2.27,
-      "epsHigh": 2.54,
-      "revenueConsensus": 1845789270
-    },
-    {
-      "symbol": "COST",
-      "date": "2026-12-10",
-      "isEstimate": false,
-      "epsConsensus": 5.13286,
-      "epsLow": 4.88,
-      "epsHigh": 5.46,
-      "revenueConsensus": 76485172150
-    },
-    {
-      "symbol": "SYSR.ST",
-      "date": "2026-12-10",
-      "isEstimate": false,
-      "epsConsensus": 1,
-      "epsLow": 1,
-      "epsHigh": 1,
-      "revenueConsensus": 3197300000
-    },
-    {
       "symbol": "ORCL",
       "date": "2026-12-14",
       "isEstimate": false,
-      "epsConsensus": 1.88895,
+      "epsConsensus": 1.88956,
       "epsLow": 1.81,
       "epsHigh": 2.04,
-      "revenueConsensus": 21320372610
+      "revenueConsensus": 21315473520
     },
     {
       "symbol": "WOR",
@@ -152,8 +125,8 @@
       "symbol": "MU",
       "date": "2026-12-17",
       "isEstimate": false,
-      "epsConsensus": 38.28258,
-      "epsLow": 37.68,
+      "epsConsensus": 38.2881,
+      "epsLow": 37.79,
       "epsHigh": 40.2,
       "revenueConsensus": 61941998650
     },
@@ -332,7 +305,7 @@
       "symbol": "NFLX",
       "date": "2027-01-19",
       "isEstimate": true,
-      "epsConsensus": 0.67593,
+      "epsConsensus": 0.67604,
       "epsLow": 0.66,
       "epsHigh": 0.71,
       "revenueConsensus": 13446347470
@@ -341,9 +314,9 @@
       "symbol": "NG",
       "date": "2027-01-21",
       "isEstimate": true,
-      "epsConsensus": null,
-      "epsLow": null,
-      "epsHigh": null,
+      "epsConsensus": 0.0098,
+      "epsLow": -0.06039,
+      "epsHigh": 0.08,
       "revenueConsensus": null
     },
     {
@@ -377,10 +350,10 @@
       "symbol": "BKR",
       "date": "2027-01-25",
       "isEstimate": true,
-      "epsConsensus": 0.67947,
+      "epsConsensus": 0.68072,
       "epsLow": 0.60576,
       "epsHigh": 0.81,
-      "revenueConsensus": 8265881659
+      "revenueConsensus": 8279471410
     },
     {
       "symbol": "NUE",
@@ -434,7 +407,7 @@
       "epsConsensus": 2.47665,
       "epsLow": 2.46566,
       "epsHigh": 2.5,
-      "revenueConsensus": 7492240380
+      "revenueConsensus": 7492055380
     },
     {
       "symbol": "DLB",
@@ -497,7 +470,7 @@
       "epsConsensus": 2.91638,
       "epsLow": 2.84,
       "epsHigh": 3.18,
-      "revenueConsensus": 156576206880
+      "revenueConsensus": 156576228620
     },
     {
       "symbol": "ABT",
@@ -521,7 +494,7 @@
       "symbol": "BX",
       "date": "2027-01-28",
       "isEstimate": true,
-      "epsConsensus": 1.72292,
+      "epsConsensus": 1.72274,
       "epsLow": 1.53662,
       "epsHigh": 1.88,
       "revenueConsensus": 4269425000
@@ -665,7 +638,7 @@
       "symbol": "XOM",
       "date": "2027-01-29",
       "isEstimate": true,
-      "epsConsensus": 4.11033,
+      "epsConsensus": 4.06916,
       "epsLow": 3.65,
       "epsHigh": 4.71103,
       "revenueConsensus": 123400686720
@@ -812,7 +785,7 @@
       "epsConsensus": 3.25312,
       "epsLow": 2.89611,
       "epsHigh": 3.72,
-      "revenueConsensus": 142311911850
+      "revenueConsensus": 142300270830
     },
     {
       "symbol": "HOFI.ST",
@@ -926,10 +899,10 @@
       "symbol": "ILMN",
       "date": "2027-02-04",
       "isEstimate": true,
-      "epsConsensus": 1.52878,
+      "epsConsensus": 1.52826,
       "epsLow": 1.51,
       "epsHigh": 1.5637,
-      "revenueConsensus": 1228250450
+      "revenueConsensus": 1228050450
     },
     {
       "symbol": "IREN",
@@ -1019,7 +992,7 @@
       "epsConsensus": 2.45535,
       "epsLow": 2.25677,
       "epsHigh": 2.57,
-      "revenueConsensus": 1024942970
+      "revenueConsensus": 1022940780
     },
     {
       "symbol": "SCST.ST",
@@ -1097,10 +1070,10 @@
       "symbol": "CBOE",
       "date": "2027-02-05",
       "isEstimate": true,
-      "epsConsensus": 3.63468,
+      "epsConsensus": 3.65611,
       "epsLow": 3.44897,
-      "epsHigh": 3.90489,
-      "revenueConsensus": 731535060
+      "epsHigh": 4.02,
+      "revenueConsensus": 736805060
     },
     {
       "symbol": "LOOMIS.ST",
@@ -1232,10 +1205,10 @@
       "symbol": "APP",
       "date": "2027-02-10",
       "isEstimate": true,
-      "epsConsensus": 5.15379,
-      "epsLow": 4.97758,
+      "epsConsensus": 5.07164,
+      "epsLow": 4.91,
       "epsHigh": 5.33,
-      "revenueConsensus": 2386390830
+      "revenueConsensus": 2386541210
     },
     {
       "symbol": "AVTR",
@@ -1322,10 +1295,10 @@
       "symbol": "NESTE.HE",
       "date": "2027-02-10",
       "isEstimate": false,
-      "epsConsensus": 0.89949,
-      "epsLow": 0.77743,
+      "epsConsensus": 0.89504,
+      "epsLow": 0.75,
       "epsHigh": 1.064,
-      "revenueConsensus": 6645537070
+      "revenueConsensus": 6679108500
     },
     {
       "symbol": "ODF.OL",
@@ -1352,7 +1325,7 @@
       "epsConsensus": 3.76562,
       "epsLow": 3.15,
       "epsHigh": 4.23,
-      "revenueConsensus": 570213410
+      "revenueConsensus": 570211990
     },
     {
       "symbol": "PEP",
@@ -1406,7 +1379,7 @@
       "epsConsensus": 0.52931,
       "epsLow": 0.43,
       "epsHigh": 0.62,
-      "revenueConsensus": 695091600
+      "revenueConsensus": 695267560
     },
     {
       "symbol": "VRT",
@@ -1466,7 +1439,7 @@
       "symbol": "DE",
       "date": "2027-02-11",
       "isEstimate": true,
-      "epsConsensus": 2.9151,
+      "epsConsensus": 2.91635,
       "epsLow": 2.2,
       "epsHigh": 3.43,
       "revenueConsensus": 8444906250
@@ -1583,10 +1556,10 @@
       "symbol": "DVN",
       "date": "2027-02-16",
       "isEstimate": true,
-      "epsConsensus": 1.51877,
+      "epsConsensus": 1.51456,
       "epsLow": 1.16,
       "epsHigh": 1.96,
-      "revenueConsensus": 7295022200
+      "revenueConsensus": 7290229500
     },
     {
       "symbol": "SALM.OL",
@@ -1664,7 +1637,7 @@
       "symbol": "MCO",
       "date": "2027-02-17",
       "isEstimate": true,
-      "epsConsensus": 3.58252,
+      "epsConsensus": 3.57734,
       "epsLow": 3.35821,
       "epsHigh": 3.8,
       "revenueConsensus": 1926146030
@@ -1682,10 +1655,10 @@
       "symbol": "OXY",
       "date": "2027-02-17",
       "isEstimate": true,
-      "epsConsensus": 1.90308,
+      "epsConsensus": 1.89984,
       "epsLow": 1.29,
-      "epsHigh": 2.29649,
-      "revenueConsensus": 7261592710
+      "epsHigh": 2.28159,
+      "revenueConsensus": 7258177880
     },
     {
       "symbol": "TRUE-B.ST",
@@ -1709,9 +1682,9 @@
       "symbol": "AKAM",
       "date": "2027-02-18",
       "isEstimate": true,
-      "epsConsensus": 1.6163,
+      "epsConsensus": 1.61487,
       "epsLow": 1.52,
-      "epsHigh": 1.74,
+      "epsHigh": 1.71,
       "revenueConsensus": 1159303460
     },
     {
@@ -1745,8 +1718,8 @@
       "symbol": "LUG.ST",
       "date": "2027-02-18",
       "isEstimate": true,
-      "epsConsensus": 0.99326,
-      "epsLow": 0.74,
+      "epsConsensus": 0.99218,
+      "epsLow": 0.7,
       "epsHigh": 1.26,
       "revenueConsensus": 819571500
     },
@@ -1757,7 +1730,7 @@
       "epsConsensus": 0.345,
       "epsLow": 0.3,
       "epsHigh": 0.39,
-      "revenueConsensus": 1198398560
+      "revenueConsensus": 1188566210
     },
     {
       "symbol": "RIG",
@@ -1808,10 +1781,10 @@
       "symbol": "CRGY",
       "date": "2027-02-22",
       "isEstimate": true,
-      "epsConsensus": 0.59072,
+      "epsConsensus": 0.5901,
       "epsLow": 0.46,
       "epsHigh": 0.73,
-      "revenueConsensus": 1306031010
+      "revenueConsensus": 1304661620
     },
     {
       "symbol": "RHP",
@@ -1889,7 +1862,7 @@
       "symbol": "CEG",
       "date": "2027-02-24",
       "isEstimate": true,
-      "epsConsensus": 2.43536,
+      "epsConsensus": 2.43636,
       "epsLow": 2.15,
       "epsHigh": 3.0702,
       "revenueConsensus": 8485124100
@@ -1928,7 +1901,7 @@
       "epsConsensus": 2.86961,
       "epsLow": 2.54,
       "epsHigh": 3.11,
-      "revenueConsensus": 130266440960
+      "revenueConsensus": 130265250480
     },
     {
       "symbol": "NYKD.OL",
@@ -2213,10 +2186,10 @@
       "symbol": "AVGO",
       "date": "2027-03-03",
       "isEstimate": false,
-      "epsConsensus": 4.25773,
+      "epsConsensus": 4.26081,
       "epsLow": 4.21,
       "epsHigh": 4.38,
-      "revenueConsensus": 38797549760
+      "revenueConsensus": 38797154780
     },
     {
       "symbol": "CBRL",
@@ -2246,6 +2219,15 @@
       "revenueConsensus": 32088273940
     },
     {
+      "symbol": "COST",
+      "date": "2027-03-04",
+      "isEstimate": false,
+      "epsConsensus": 4.91765,
+      "epsLow": 4.46,
+      "epsHigh": 5.15,
+      "revenueConsensus": 76593492180
+    },
+    {
       "symbol": "MRVL",
       "date": "2027-03-04",
       "isEstimate": true,
@@ -2273,6 +2255,15 @@
       "revenueConsensus": 7229078800
     },
     {
+      "symbol": "SYSR.ST",
+      "date": "2027-03-04",
+      "isEstimate": false,
+      "epsConsensus": 1,
+      "epsLow": 1,
+      "epsHigh": 1,
+      "revenueConsensus": 3214950000
+    },
+    {
       "symbol": "CLAS-B.ST",
       "date": "2027-03-10",
       "isEstimate": false,
@@ -2289,6 +2280,15 @@
       "epsLow": 3.3,
       "epsHigh": 3.3,
       "revenueConsensus": 1330333330
+    },
+    {
+      "symbol": "CIEN",
+      "date": "2027-03-11",
+      "isEstimate": true,
+      "epsConsensus": 2.36343,
+      "epsLow": 2.22,
+      "epsHigh": 2.54,
+      "revenueConsensus": 1853432090
     },
     {
       "symbol": "COO",
@@ -2330,10 +2330,10 @@
       "symbol": "FIVE",
       "date": "2027-03-17",
       "isEstimate": true,
-      "epsConsensus": 5.42981,
+      "epsConsensus": 5.42782,
       "epsLow": 1.08,
       "epsHigh": 1.54,
-      "revenueConsensus": 1957197100
+      "revenueConsensus": 1958125810
     },
     {
       "symbol": "NAPA.OL",
