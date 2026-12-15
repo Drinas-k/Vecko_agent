@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T22:23:43.814Z",
+  "generatedAt": "2026-12-15T01:23:21.294Z",
   "schemaVersion": "2026-08-04-earnings",
   "source": "Yahoo Finance quoteSummary/calendarEvents",
   "horizonDays": 10,
@@ -11,19 +11,9 @@
     "failed": 0,
     "notApplicable": 1,
     "noCoverage": 18,
-    "upcoming": 6
+    "upcoming": 5
   },
   "upcoming": [
-    {
-      "symbol": "ORCL",
-      "date": "2026-12-14",
-      "isEstimate": false,
-      "epsConsensus": 1.88956,
-      "epsLow": 1.81,
-      "epsHigh": 2.04,
-      "revenueConsensus": 21315476850,
-      "tradingDaysAway": 0
-    },
     {
       "symbol": "WOR",
       "date": "2026-12-15",
@@ -32,7 +22,7 @@
       "epsLow": 0.69,
       "epsHigh": 0.76,
       "revenueConsensus": 355985330,
-      "tradingDaysAway": 1
+      "tradingDaysAway": 0
     },
     {
       "symbol": "ACN",
@@ -42,7 +32,7 @@
       "epsLow": 3.82,
       "epsHigh": 4.04,
       "revenueConsensus": 19362517140,
-      "tradingDaysAway": 3
+      "tradingDaysAway": 2
     },
     {
       "symbol": "MU",
@@ -52,7 +42,7 @@
       "epsLow": 37.79,
       "epsHigh": 40.2,
       "revenueConsensus": 62160857510,
-      "tradingDaysAway": 3
+      "tradingDaysAway": 2
     },
     {
       "symbol": "NKE",
@@ -62,7 +52,7 @@
       "epsLow": 0.3,
       "epsHigh": 0.53,
       "revenueConsensus": 11098761320,
-      "tradingDaysAway": 3
+      "tradingDaysAway": 2
     },
     {
       "symbol": "CCL",
@@ -72,7 +62,7 @@
       "epsLow": 0.18,
       "epsHigh": 0.3,
       "revenueConsensus": 6470053350,
-      "tradingDaysAway": 4
+      "tradingDaysAway": 3
     }
   ],
   "all": [
@@ -98,10 +88,10 @@
       "symbol": "ORCL",
       "date": "2026-12-14",
       "isEstimate": false,
-      "epsConsensus": 1.88956,
-      "epsLow": 1.81,
-      "epsHigh": 2.04,
-      "revenueConsensus": 21315476850
+      "epsConsensus": 2.02122,
+      "epsLow": 1.85,
+      "epsHigh": 2.11,
+      "revenueConsensus": 23360494880
     },
     {
       "symbol": "WOR",
