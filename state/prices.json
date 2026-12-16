@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T02:56:03.133Z",
+  "generatedAt": "2026-12-16T07:49:08.614Z",
   "source": "Yahoo Finance chart API via GitHub Actions",
   "schemaVersion": "2026-08-02-prevclose",
   "wideAt": "2026-12-16T01:06:58.441Z",
@@ -87,7 +87,7 @@
       "source": "Yahoo Finance (chart API)",
       "extendedPrice": 226.01,
       "extendedTime": "2026-12-16T00:04:00.000Z",
-      "extendedSession": "post"
+      "extendedSession": "pre"
     },
     "ADI": {
       "symbol": "ADI",
@@ -719,15 +719,15 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 44859.76,
+      "price": 44346.49,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-16T02:54:34.000Z",
+      "marketTime": "2026-12-16T07:47:36.000Z",
       "marketState": null,
-      "previousClose": 45696.640625,
-      "dayHigh": 44866.598,
-      "dayLow": 44086.426,
-      "volume": 36355555328,
+      "previousClose": 44234.39453125,
+      "dayHigh": 45093.348,
+      "dayLow": 43898.043,
+      "volume": 31403941888,
       "source": "Yahoo Finance (chart API)"
     },
     "BWE.OL": {
@@ -835,7 +835,7 @@
       "source": "Yahoo Finance (chart API)",
       "extendedPrice": 28.26,
       "extendedTime": "2026-12-16T00:55:10.000Z",
-      "extendedSession": "post"
+      "extendedSession": "pre"
     },
     "CDNS": {
       "symbol": "CDNS",
@@ -1372,15 +1372,15 @@
     },
     "ETH-USD": {
       "symbol": "ETH-USD",
-      "price": 1398.22,
+      "price": 1393.78,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-16T02:54:57.000Z",
+      "marketTime": "2026-12-16T07:47:57.000Z",
       "marketState": null,
-      "previousClose": 1383.436767578125,
-      "dayHigh": 1397.6254,
+      "previousClose": 1379.5850830078125,
+      "dayHigh": 1409.9564,
       "dayLow": 1375.078,
-      "volume": 10758349824,
+      "volume": 9778052096,
       "source": "Yahoo Finance (chart API)"
     },
     "EVCM": {
@@ -2307,7 +2307,7 @@
       "source": "Yahoo Finance (chart API)",
       "extendedPrice": 742,
       "extendedTime": "2026-12-16T00:59:59.000Z",
-      "extendedSession": "post"
+      "extendedSession": "pre"
     },
     "NAPA.OL": {
       "symbol": "NAPA.OL",
@@ -2440,7 +2440,7 @@
       "source": "Yahoo Finance (chart API)",
       "extendedPrice": 33.7168,
       "extendedTime": "2026-12-16T00:52:59.000Z",
-      "extendedSession": "post"
+      "extendedSession": "pre"
     },
     "NNIT.CO": {
       "symbol": "NNIT.CO",
@@ -3527,13 +3527,13 @@
     },
     "USDSEK=X": {
       "symbol": "USDSEK=X",
-      "price": 10.5518,
+      "price": 10.5565,
       "currency": "SEK",
       "exchange": "CCY",
-      "marketTime": "2026-12-16T02:55:54.000Z",
+      "marketTime": "2026-12-16T07:48:58.000Z",
       "marketState": null,
       "previousClose": 10.536140441894531,
-      "dayHigh": 10.5569,
+      "dayHigh": 10.5614,
       "dayLow": 10.5268,
       "volume": 0,
       "source": "Yahoo Finance (chart API)"
