@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-12-07T20:31:24.112Z",
-  "checkedAt": "2026-12-16T02:48:53.234Z",
+  "checkedAt": "2026-12-16T17:47:22.983Z",
   "watched": [
     "BOOZT.ST",
     "MORLD.OL",
@@ -13,22 +13,22 @@
       "type": "SÄLJ",
       "reason": "målkurs nådd",
       "level": 29.6,
-      "price": 30,
+      "price": 29.95,
       "currency": "NOK",
-      "marketTime": "2026-12-15T15:25:03.000Z",
+      "marketTime": "2026-12-16T15:26:02.000Z",
       "basis": "price",
-      "hitPrice": 30
+      "hitPrice": 29.95
     },
     {
       "ticker": "HNSA.ST",
       "type": "SÄLJ",
       "reason": "stop-loss träffad",
       "level": 44.5,
-      "price": 35,
+      "price": 35.14,
       "currency": "SEK",
-      "marketTime": "2026-12-15T16:29:58.000Z",
+      "marketTime": "2026-12-16T16:29:40.000Z",
       "basis": "price",
-      "hitPrice": 35
+      "hitPrice": 35.14
     }
   ],
   "history": [
