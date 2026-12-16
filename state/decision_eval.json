@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T15:57:13.288Z",
+ "generatedAt": "2026-12-16T17:03:09.922Z",
  "horizons": [
   5,
   20
@@ -240,9 +240,9 @@
     },
     "BEHÅLL": {
      "n": 61,
-     "meanAlphaPct": 0.64,
+     "meanAlphaPct": 0.66,
      "medianAlphaPct": 1.12,
-     "meanPct": -0.56,
+     "meanPct": -0.55,
      "beatIndexPct": 57.38
     },
     "AVVAKTA": {
@@ -293,7 +293,7 @@
     },
     "other": {
      "n": 451,
-     "meanAlphaPct": 0.69,
+     "meanAlphaPct": 0.68,
      "medianAlphaPct": 0.73,
      "meanPct": 0.23,
      "beatIndexPct": 52.99
@@ -394,8 +394,8 @@
      "n": 61,
      "nDates": 41,
      "effectiveN": 4,
-     "meanAlphaPct": 0.64,
-     "clusterMeanAlphaPct": 0.32,
+     "meanAlphaPct": 0.66,
+     "clusterMeanAlphaPct": 0.33,
      "medianAlphaPct": 1.12,
      "beatIndexPct": 57.38,
      "insufficient": true,
@@ -407,7 +407,7 @@
      "nDates": 76,
      "effectiveN": 4,
      "meanAlphaPct": 1.09,
-     "clusterMeanAlphaPct": 2.46,
+     "clusterMeanAlphaPct": 2.44,
      "medianAlphaPct": 1.07,
      "beatIndexPct": 54.22,
      "insufficient": true,
@@ -27457,9 +27457,9 @@
      "toDate": "2026-11-24"
     },
     "20": {
-     "pct": -1.16,
-     "benchPct": -5.72,
-     "alphaPct": 4.56,
+     "pct": -1.18,
+     "benchPct": -5.57,
+     "alphaPct": 4.39,
      "toDate": "2026-12-16"
     }
    }
@@ -27480,9 +27480,9 @@
      "toDate": "2026-11-24"
     },
     "20": {
-     "pct": 21.1,
-     "benchPct": -5.72,
-     "alphaPct": 26.82,
+     "pct": 19.66,
+     "benchPct": -5.57,
+     "alphaPct": 25.23,
      "toDate": "2026-12-16"
     }
    }
@@ -27503,9 +27503,9 @@
      "toDate": "2026-11-25"
     },
     "20": {
-     "pct": -2.72,
-     "benchPct": -1.2,
-     "alphaPct": -1.52,
+     "pct": -2.31,
+     "benchPct": -1.39,
+     "alphaPct": -0.92,
      "toDate": "2026-12-16"
     }
    }
@@ -27527,8 +27527,8 @@
     },
     "20": {
      "pct": 11.55,
-     "benchPct": -1.2,
-     "alphaPct": 12.75,
+     "benchPct": -1.39,
+     "alphaPct": 12.94,
      "toDate": "2026-12-16"
     }
    }
@@ -27549,9 +27549,9 @@
      "toDate": "2026-11-25"
     },
     "20": {
-     "pct": -27.11,
-     "benchPct": -1.2,
-     "alphaPct": -25.91,
+     "pct": -26.61,
+     "benchPct": -1.39,
+     "alphaPct": -25.22,
      "toDate": "2026-12-16"
     }
    }
@@ -27573,8 +27573,8 @@
     },
     "20": {
      "pct": 14.25,
-     "benchPct": -1.2,
-     "alphaPct": 15.45,
+     "benchPct": -1.39,
+     "alphaPct": 15.64,
      "toDate": "2026-12-16"
     }
    }
