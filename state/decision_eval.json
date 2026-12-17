@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T19:18:31.948Z",
+ "generatedAt": "2026-12-17T20:49:41.999Z",
  "horizons": [
   5,
   20
@@ -272,7 +272,7 @@
    "byCatalyst": {
     "earnings": {
      "n": 377,
-     "meanAlphaPct": 2.24,
+     "meanAlphaPct": 2.25,
      "medianAlphaPct": 2.02,
      "meanPct": 0.76,
      "beatIndexPct": 58.89
@@ -367,7 +367,7 @@
     "nDates": 82,
     "effectiveN": 5,
     "meanAlphaPct": 1.1,
-    "clusterMeanAlphaPct": 1.82,
+    "clusterMeanAlphaPct": 1.83,
     "medianAlphaPct": 1.12,
     "beatIndexPct": 54.78,
     "insufficient": true,
@@ -380,7 +380,7 @@
     "nDates": 82,
     "effectiveN": 5,
     "meanAlphaPct": 1.1,
-    "clusterMeanAlphaPct": 1.82,
+    "clusterMeanAlphaPct": 1.83,
     "medianAlphaPct": 1.12,
     "beatIndexPct": 54.78,
     "insufficient": true,
@@ -27595,9 +27595,9 @@
      "toDate": "2026-11-25"
     },
     "20": {
-     "pct": 1.47,
-     "benchPct": -2.04,
-     "alphaPct": 3.51,
+     "pct": 1.63,
+     "benchPct": -1.94,
+     "alphaPct": 3.57,
      "toDate": "2026-12-17"
     }
    }
@@ -27618,9 +27618,9 @@
      "toDate": "2026-11-25"
     },
     "20": {
-     "pct": -8.81,
-     "benchPct": -2.04,
-     "alphaPct": -6.77,
+     "pct": -8.66,
+     "benchPct": -1.94,
+     "alphaPct": -6.72,
      "toDate": "2026-12-17"
     }
    }
@@ -27641,9 +27641,9 @@
      "toDate": "2026-11-25"
     },
     "20": {
-     "pct": -2.95,
-     "benchPct": -2.04,
-     "alphaPct": -0.91,
+     "pct": -2.55,
+     "benchPct": -1.94,
+     "alphaPct": -0.61,
      "toDate": "2026-12-17"
     }
    }
