@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T11:38:57.234Z",
+ "generatedAt": "2026-12-17T12:52:05.018Z",
  "horizons": [
   5,
   20
@@ -240,9 +240,9 @@
     },
     "BEHÅLL": {
      "n": 64,
-     "meanAlphaPct": 0.39,
+     "meanAlphaPct": 0.38,
      "medianAlphaPct": 1.09,
-     "meanPct": -0.79,
+     "meanPct": -0.78,
      "beatIndexPct": 56.25
     },
     "AVVAKTA": {
@@ -394,7 +394,7 @@
      "n": 64,
      "nDates": 42,
      "effectiveN": 4,
-     "meanAlphaPct": 0.39,
+     "meanAlphaPct": 0.38,
      "clusterMeanAlphaPct": 0.2,
      "medianAlphaPct": 1.09,
      "beatIndexPct": 56.25,
@@ -27646,9 +27646,9 @@
      "toDate": "2026-11-26"
     },
     "20": {
-     "pct": -1.05,
-     "benchPct": -0.72,
-     "alphaPct": -0.33,
+     "pct": -0.7,
+     "benchPct": -0.55,
+     "alphaPct": -0.15,
      "toDate": "2026-12-17"
     }
    }
@@ -27669,9 +27669,9 @@
      "toDate": "2026-11-26"
     },
     "20": {
-     "pct": 13.69,
-     "benchPct": -0.72,
-     "alphaPct": 14.41,
+     "pct": 12.93,
+     "benchPct": -0.55,
+     "alphaPct": 13.48,
      "toDate": "2026-12-17"
     }
    }
@@ -27692,9 +27692,9 @@
      "toDate": "2026-11-26"
     },
     "20": {
-     "pct": -29.08,
-     "benchPct": -0.72,
-     "alphaPct": -28.36,
+     "pct": -28.32,
+     "benchPct": -0.55,
+     "alphaPct": -27.77,
      "toDate": "2026-12-17"
     }
    }
