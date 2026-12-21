@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T16:50:25.826Z",
+ "generatedAt": "2026-12-21T23:17:50.981Z",
  "horizons": [
   5,
   20
@@ -274,7 +274,7 @@
      "n": 395,
      "meanAlphaPct": 2.17,
      "medianAlphaPct": 1.89,
-     "meanPct": 0.85,
+     "meanPct": 0.86,
      "beatIndexPct": 58.48
     },
     "macro": {
@@ -407,7 +407,7 @@
      "nDates": 79,
      "effectiveN": 5,
      "meanAlphaPct": 1.16,
-     "clusterMeanAlphaPct": 2.09,
+     "clusterMeanAlphaPct": 2.1,
      "medianAlphaPct": 1.07,
      "beatIndexPct": 54.19,
      "insufficient": true,
@@ -27871,9 +27871,9 @@
      "toDate": "2026-11-30"
     },
     "20": {
-     "pct": 2.6,
-     "benchPct": 6.03,
-     "alphaPct": -3.43,
+     "pct": 2.91,
+     "benchPct": 6.35,
+     "alphaPct": -3.44,
      "toDate": "2026-12-21"
     }
    }
@@ -27894,9 +27894,9 @@
      "toDate": "2026-11-30"
     },
     "20": {
-     "pct": -5.74,
-     "benchPct": 6.03,
-     "alphaPct": -11.77,
+     "pct": -4.92,
+     "benchPct": 6.35,
+     "alphaPct": -11.27,
      "toDate": "2026-12-21"
     }
    }
