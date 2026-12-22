@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T12:38:24.843Z",
+ "generatedAt": "2026-12-22T13:52:55.478Z",
  "horizons": [
   5,
   20
@@ -240,9 +240,9 @@
     },
     "BEHÅLL": {
      "n": 76,
-     "meanAlphaPct": -0.51,
+     "meanAlphaPct": -0.52,
      "medianAlphaPct": 1.09,
-     "meanPct": -1.09,
+     "meanPct": -1.1,
      "beatIndexPct": 56.58
     },
     "AVVAKTA": {
@@ -272,7 +272,7 @@
    "byCatalyst": {
     "earnings": {
      "n": 398,
-     "meanAlphaPct": 2.1,
+     "meanAlphaPct": 2.09,
      "medianAlphaPct": 1.91,
      "meanPct": 0.82,
      "beatIndexPct": 58.54
@@ -367,7 +367,7 @@
     "nDates": 85,
     "effectiveN": 5,
     "meanAlphaPct": 1.11,
-    "clusterMeanAlphaPct": 1.7,
+    "clusterMeanAlphaPct": 1.69,
     "medianAlphaPct": 1.16,
     "beatIndexPct": 54.83,
     "insufficient": true,
@@ -380,7 +380,7 @@
     "nDates": 85,
     "effectiveN": 5,
     "meanAlphaPct": 1.11,
-    "clusterMeanAlphaPct": 1.7,
+    "clusterMeanAlphaPct": 1.69,
     "medianAlphaPct": 1.16,
     "beatIndexPct": 54.83,
     "insufficient": true,
@@ -394,8 +394,8 @@
      "n": 76,
      "nDates": 45,
      "effectiveN": 4,
-     "meanAlphaPct": -0.51,
-     "clusterMeanAlphaPct": -0.19,
+     "meanAlphaPct": -0.52,
+     "clusterMeanAlphaPct": -0.2,
      "medianAlphaPct": 1.09,
      "beatIndexPct": 56.58,
      "insufficient": true,
@@ -28590,9 +28590,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 12.66,
-     "benchPct": 3.11,
-     "alphaPct": 9.55,
+     "pct": 12.48,
+     "benchPct": 2.95,
+     "alphaPct": 9.53,
      "toDate": "2026-12-22"
     }
    }
@@ -28614,8 +28614,8 @@
     },
     "20": {
      "pct": 12.23,
-     "benchPct": 3.11,
-     "alphaPct": 9.12,
+     "benchPct": 2.95,
+     "alphaPct": 9.28,
      "toDate": "2026-12-22"
     }
    }
@@ -28636,9 +28636,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -37.03,
-     "benchPct": 3.11,
-     "alphaPct": -40.13,
+     "pct": -38.19,
+     "benchPct": 2.95,
+     "alphaPct": -41.14,
      "toDate": "2026-12-22"
     }
    }
