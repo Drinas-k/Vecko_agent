@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T14:58:03.452Z",
+ "generatedAt": "2026-12-22T20:50:38.004Z",
  "horizons": [
   5,
   20
@@ -219,7 +219,7 @@
    "all": {
     "n": 1227,
     "meanAlphaPct": 1.1,
-    "medianAlphaPct": 1.07,
+    "medianAlphaPct": 1.08,
     "meanPct": 0.43,
     "beatIndexPct": 54.6
    },
@@ -240,15 +240,15 @@
     },
     "BEHÅLL": {
      "n": 77,
-     "meanAlphaPct": -0.46,
+     "meanAlphaPct": -0.45,
      "medianAlphaPct": 1.12,
-     "meanPct": -1.02,
+     "meanPct": -1,
      "beatIndexPct": 57.14
     },
     "AVVAKTA": {
      "n": 1113,
-     "meanAlphaPct": 1.15,
-     "medianAlphaPct": 1,
+     "meanAlphaPct": 1.14,
+     "medianAlphaPct": 1.06,
      "meanPct": 0.45,
      "beatIndexPct": 53.91
     }
@@ -263,8 +263,8 @@
     },
     "us": {
      "n": 590,
-     "meanAlphaPct": 0.99,
-     "medianAlphaPct": 1.07,
+     "meanAlphaPct": 0.98,
+     "medianAlphaPct": 1.14,
      "meanPct": -0.45,
      "beatIndexPct": 52.88
     }
@@ -294,13 +294,13 @@
     "other": {
      "n": 463,
      "meanAlphaPct": 0.77,
-     "medianAlphaPct": 0.64,
+     "medianAlphaPct": 0.73,
      "meanPct": 0.36,
      "beatIndexPct": 52.92
     },
     "regulatory": {
      "n": 59,
-     "meanAlphaPct": 2.13,
+     "meanAlphaPct": 2.14,
      "medianAlphaPct": 2.09,
      "meanPct": 2.08,
      "beatIndexPct": 57.63
@@ -328,9 +328,9 @@
     },
     "index": {
      "n": 25,
-     "meanAlphaPct": -6.33,
+     "meanAlphaPct": -6.4,
      "medianAlphaPct": -7.06,
-     "meanPct": -7.75,
+     "meanPct": -7.82,
      "beatIndexPct": 24
     },
     "insider": {
@@ -352,12 +352,12 @@
     },
     "passed": {
      "n": 1113,
-     "meanAlphaPct": 1.15,
-     "medianAlphaPct": 1,
+     "meanAlphaPct": 1.14,
+     "medianAlphaPct": 1.06,
      "meanPct": 0.45,
      "beatIndexPct": 53.91
     },
-    "edgePct": 0.98,
+    "edgePct": 0.99,
     "verdict": "ingen skillnad utöver brus mellan köpta och avvisade",
     "effectiveN": 4,
     "clusterCaveat": "vilar på 4 oberoende mätfönster av 8 — behandla som riktning, inte som svar"
@@ -367,8 +367,8 @@
     "nDates": 85,
     "effectiveN": 5,
     "meanAlphaPct": 1.1,
-    "clusterMeanAlphaPct": 1.66,
-    "medianAlphaPct": 1.07,
+    "clusterMeanAlphaPct": 1.67,
+    "medianAlphaPct": 1.08,
     "beatIndexPct": 54.6,
     "insufficient": true,
     "need": 3,
@@ -380,8 +380,8 @@
     "nDates": 85,
     "effectiveN": 5,
     "meanAlphaPct": 1.1,
-    "clusterMeanAlphaPct": 1.66,
-    "medianAlphaPct": 1.07,
+    "clusterMeanAlphaPct": 1.67,
+    "medianAlphaPct": 1.08,
     "beatIndexPct": 54.6,
     "insufficient": true,
     "need": 3,
@@ -394,8 +394,8 @@
      "n": 77,
      "nDates": 45,
      "effectiveN": 4,
-     "meanAlphaPct": -0.46,
-     "clusterMeanAlphaPct": -0.13,
+     "meanAlphaPct": -0.45,
+     "clusterMeanAlphaPct": -0.12,
      "medianAlphaPct": 1.12,
      "beatIndexPct": 57.14,
      "insufficient": true,
@@ -406,9 +406,9 @@
      "n": 1113,
      "nDates": 79,
      "effectiveN": 5,
-     "meanAlphaPct": 1.15,
+     "meanAlphaPct": 1.14,
      "clusterMeanAlphaPct": 2.04,
-     "medianAlphaPct": 1,
+     "medianAlphaPct": 1.06,
      "beatIndexPct": 53.91,
      "insufficient": true,
      "need": 3,
@@ -430,7 +430,7 @@
     },
     "boughtClusters": 4,
     "passedClusters": 5,
-    "edgePct": 0.98,
+    "edgePct": 0.99,
     "decision": "avvakta",
     "reason": "inte moget: 4/20 KÖP-fönster, 5/20 AVVAKTA-fönster"
    }
@@ -28318,9 +28318,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 4.42,
-     "benchPct": 0.96,
-     "alphaPct": 3.47,
+     "pct": 4.47,
+     "benchPct": 1.06,
+     "alphaPct": 3.41,
      "toDate": "2026-12-22"
     }
    }
@@ -28341,9 +28341,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 6.47,
-     "benchPct": 0.96,
-     "alphaPct": 5.52,
+     "pct": 6.04,
+     "benchPct": 1.06,
+     "alphaPct": 4.98,
      "toDate": "2026-12-22"
     }
    }
@@ -28364,9 +28364,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 2.73,
-     "benchPct": 0.96,
-     "alphaPct": 1.77,
+     "pct": 3.74,
+     "benchPct": 1.06,
+     "alphaPct": 2.68,
      "toDate": "2026-12-22"
     }
    }
@@ -28387,9 +28387,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -5.15,
-     "benchPct": 0.96,
-     "alphaPct": -6.11,
+     "pct": -4.47,
+     "benchPct": 1.06,
+     "alphaPct": -5.53,
      "toDate": "2026-12-22"
     }
    }
@@ -28410,9 +28410,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 5.91,
-     "benchPct": 0.96,
-     "alphaPct": 4.95,
+     "pct": 6.69,
+     "benchPct": 1.06,
+     "alphaPct": 5.63,
      "toDate": "2026-12-22"
     }
    }
@@ -28433,9 +28433,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -4.07,
-     "benchPct": 0.96,
-     "alphaPct": -5.03,
+     "pct": -4.74,
+     "benchPct": 1.06,
+     "alphaPct": -5.81,
      "toDate": "2026-12-22"
     }
    }
@@ -28456,9 +28456,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -5.25,
-     "benchPct": 0.96,
-     "alphaPct": -6.2,
+     "pct": -5.05,
+     "benchPct": 1.06,
+     "alphaPct": -6.11,
      "toDate": "2026-12-22"
     }
    }
@@ -28479,9 +28479,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -0.21,
-     "benchPct": 0.96,
-     "alphaPct": -1.16,
+     "pct": -0.07,
+     "benchPct": 1.06,
+     "alphaPct": -1.13,
      "toDate": "2026-12-22"
     }
    }
@@ -28502,9 +28502,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 1.25,
-     "benchPct": 0.96,
-     "alphaPct": 0.29,
+     "pct": 0.71,
+     "benchPct": 1.06,
+     "alphaPct": -0.35,
      "toDate": "2026-12-22"
     }
    }
@@ -28525,9 +28525,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 0.13,
-     "benchPct": 0.96,
-     "alphaPct": -0.83,
+     "pct": 2.26,
+     "benchPct": 1.06,
+     "alphaPct": 1.2,
      "toDate": "2026-12-22"
     }
    }
@@ -28548,9 +28548,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -3.03,
-     "benchPct": 0.96,
-     "alphaPct": -3.99,
+     "pct": -3.4,
+     "benchPct": 1.06,
+     "alphaPct": -4.46,
      "toDate": "2026-12-22"
     }
    }
@@ -28571,9 +28571,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -1.11,
-     "benchPct": 0.96,
-     "alphaPct": -2.07,
+     "pct": -2.86,
+     "benchPct": 1.06,
+     "alphaPct": -3.92,
      "toDate": "2026-12-22"
     }
    }
@@ -28594,9 +28594,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -2.02,
-     "benchPct": 0.96,
-     "alphaPct": -2.98,
+     "pct": -1.58,
+     "benchPct": 1.06,
+     "alphaPct": -2.64,
      "toDate": "2026-12-22"
     }
    }
@@ -28617,9 +28617,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 0.05,
-     "benchPct": 0.96,
-     "alphaPct": -0.91,
+     "pct": -1.03,
+     "benchPct": 1.06,
+     "alphaPct": -2.1,
      "toDate": "2026-12-22"
     }
    }
@@ -28640,9 +28640,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -12.91,
-     "benchPct": 0.96,
-     "alphaPct": -13.86,
+     "pct": -16.92,
+     "benchPct": 1.06,
+     "alphaPct": -17.98,
      "toDate": "2026-12-22"
     }
    }
@@ -28663,9 +28663,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 36.32,
-     "benchPct": 0.96,
-     "alphaPct": 35.37,
+     "pct": 38.28,
+     "benchPct": 1.06,
+     "alphaPct": 37.22,
      "toDate": "2026-12-22"
     }
    }
@@ -28686,9 +28686,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 12.96,
-     "benchPct": 3.23,
-     "alphaPct": 9.73,
+     "pct": 13.5,
+     "benchPct": 3.28,
+     "alphaPct": 10.23,
      "toDate": "2026-12-22"
     }
    }
@@ -28709,9 +28709,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": 12.77,
-     "benchPct": 3.23,
-     "alphaPct": 9.55,
+     "pct": 12.59,
+     "benchPct": 3.28,
+     "alphaPct": 9.32,
      "toDate": "2026-12-22"
     }
    }
@@ -28732,9 +28732,9 @@
      "toDate": "2026-12-01"
     },
     "20": {
-     "pct": -38.03,
-     "benchPct": 3.23,
-     "alphaPct": -41.25,
+     "pct": -36.94,
+     "benchPct": 3.28,
+     "alphaPct": -40.22,
      "toDate": "2026-12-22"
     }
    }
