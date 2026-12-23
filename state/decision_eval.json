@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T14:51:24.831Z",
+ "generatedAt": "2026-12-23T20:38:15.315Z",
  "horizons": [
   5,
   20
@@ -233,16 +233,16 @@
     },
     "SÄLJ": {
      "n": 14,
-     "meanAlphaPct": 4.49,
+     "meanAlphaPct": 4.4,
      "medianAlphaPct": 3.8,
-     "meanPct": 4.6,
+     "meanPct": 4.53,
      "beatIndexPct": 78.57
     },
     "BEHÅLL": {
      "n": 80,
      "meanAlphaPct": -0.79,
      "medianAlphaPct": 1.35,
-     "meanPct": -1.1,
+     "meanPct": -1.11,
      "beatIndexPct": 57.5
     },
     "AVVAKTA": {
@@ -263,8 +263,8 @@
     },
     "us": {
      "n": 593,
-     "meanAlphaPct": 1.02,
-     "medianAlphaPct": 1.08,
+     "meanAlphaPct": 1.01,
+     "medianAlphaPct": 1.07,
      "meanPct": -0.4,
      "beatIndexPct": 52.95
     }
@@ -28765,9 +28765,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 3.43,
-     "benchPct": 1.96,
-     "alphaPct": 1.47,
+     "pct": 2.44,
+     "benchPct": 2.27,
+     "alphaPct": 0.17,
      "toDate": "2026-12-23"
     }
    }
@@ -28788,9 +28788,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 23.59,
-     "benchPct": 1.96,
-     "alphaPct": 21.63,
+     "pct": 24.17,
+     "benchPct": 2.27,
+     "alphaPct": 21.9,
      "toDate": "2026-12-23"
     }
    }
@@ -28811,9 +28811,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 0.23,
-     "benchPct": 1.96,
-     "alphaPct": -1.73,
+     "pct": -0.24,
+     "benchPct": 2.27,
+     "alphaPct": -2.51,
      "toDate": "2026-12-23"
     }
    }
@@ -28834,9 +28834,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 14.88,
-     "benchPct": 5.9,
-     "alphaPct": 8.99,
+     "pct": 14.82,
+     "benchPct": 5.55,
+     "alphaPct": 9.28,
      "toDate": "2026-12-23"
     }
    }
@@ -28857,9 +28857,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 10.38,
-     "benchPct": 5.9,
-     "alphaPct": 4.48,
+     "pct": 10.2,
+     "benchPct": 5.55,
+     "alphaPct": 4.65,
      "toDate": "2026-12-23"
     }
    }
@@ -28880,9 +28880,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": -36.84,
-     "benchPct": 5.9,
-     "alphaPct": -42.74,
+     "pct": -37.57,
+     "benchPct": 5.55,
+     "alphaPct": -43.12,
      "toDate": "2026-12-23"
     }
    }
