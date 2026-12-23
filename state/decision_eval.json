@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T20:38:15.315Z",
+ "generatedAt": "2026-12-23T21:38:08.985Z",
  "horizons": [
   5,
   20
@@ -233,9 +233,9 @@
     },
     "SÄLJ": {
      "n": 14,
-     "meanAlphaPct": 4.4,
+     "meanAlphaPct": 4.42,
      "medianAlphaPct": 3.8,
-     "meanPct": 4.53,
+     "meanPct": 4.57,
      "beatIndexPct": 78.57
     },
     "BEHÅLL": {
@@ -28765,9 +28765,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 2.44,
-     "benchPct": 2.27,
-     "alphaPct": 0.17,
+     "pct": 2.92,
+     "benchPct": 2.46,
+     "alphaPct": 0.46,
      "toDate": "2026-12-23"
     }
    }
@@ -28788,9 +28788,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 24.17,
-     "benchPct": 2.27,
-     "alphaPct": 21.9,
+     "pct": 24.28,
+     "benchPct": 2.46,
+     "alphaPct": 21.82,
      "toDate": "2026-12-23"
     }
    }
@@ -28811,9 +28811,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": -0.24,
-     "benchPct": 2.27,
-     "alphaPct": -2.51,
+     "pct": 0.03,
+     "benchPct": 2.46,
+     "alphaPct": -2.43,
      "toDate": "2026-12-23"
     }
    }
