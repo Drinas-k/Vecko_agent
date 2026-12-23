@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T12:14:05.425Z",
+ "generatedAt": "2026-12-23T13:35:56.876Z",
  "horizons": [
   5,
   20
@@ -240,9 +240,9 @@
     },
     "BEHÅLL": {
      "n": 80,
-     "meanAlphaPct": -0.76,
+     "meanAlphaPct": -0.78,
      "medianAlphaPct": 1.35,
-     "meanPct": -1.08,
+     "meanPct": -1.11,
      "beatIndexPct": 57.5
     },
     "AVVAKTA": {
@@ -272,7 +272,7 @@
    "byCatalyst": {
     "earnings": {
      "n": 406,
-     "meanAlphaPct": 1.97,
+     "meanAlphaPct": 1.96,
      "medianAlphaPct": 1.91,
      "meanPct": 0.77,
      "beatIndexPct": 58.37
@@ -394,8 +394,8 @@
      "n": 80,
      "nDates": 46,
      "effectiveN": 4,
-     "meanAlphaPct": -0.76,
-     "clusterMeanAlphaPct": -0.32,
+     "meanAlphaPct": -0.78,
+     "clusterMeanAlphaPct": -0.33,
      "medianAlphaPct": 1.35,
      "beatIndexPct": 57.5,
      "insufficient": true,
@@ -28816,9 +28816,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 15.07,
-     "benchPct": 5.58,
-     "alphaPct": 9.49,
+     "pct": 15.13,
+     "benchPct": 5.6,
+     "alphaPct": 9.53,
      "toDate": "2026-12-23"
     }
    }
@@ -28839,9 +28839,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": 9.48,
-     "benchPct": 5.58,
-     "alphaPct": 3.9,
+     "pct": 10.02,
+     "benchPct": 5.6,
+     "alphaPct": 4.42,
      "toDate": "2026-12-23"
     }
    }
@@ -28862,9 +28862,9 @@
      "toDate": "2026-12-02"
     },
     "20": {
-     "pct": -34.83,
-     "benchPct": 5.58,
-     "alphaPct": -40.41,
+     "pct": -37.14,
+     "benchPct": 5.6,
+     "alphaPct": -42.74,
      "toDate": "2026-12-23"
     }
    }
