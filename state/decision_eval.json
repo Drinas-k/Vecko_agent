@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T14:48:57.690Z",
+ "generatedAt": "2026-12-24T20:38:10.106Z",
  "horizons": [
   5,
   20
@@ -247,7 +247,7 @@
     },
     "AVVAKTA": {
      "n": 1120,
-     "meanAlphaPct": 1.13,
+     "meanAlphaPct": 1.14,
      "medianAlphaPct": 1,
      "meanPct": 0.47,
      "beatIndexPct": 53.75
@@ -272,7 +272,7 @@
    "byCatalyst": {
     "earnings": {
      "n": 413,
-     "meanAlphaPct": 1.93,
+     "meanAlphaPct": 1.94,
      "medianAlphaPct": 1.85,
      "meanPct": 0.81,
      "beatIndexPct": 58.11
@@ -300,7 +300,7 @@
     },
     "regulatory": {
      "n": 60,
-     "meanAlphaPct": 2.05,
+     "meanAlphaPct": 2.04,
      "medianAlphaPct": 1.82,
      "meanPct": 2.05,
      "beatIndexPct": 56.67
@@ -352,12 +352,12 @@
     },
     "passed": {
      "n": 1120,
-     "meanAlphaPct": 1.13,
+     "meanAlphaPct": 1.14,
      "medianAlphaPct": 1,
      "meanPct": 0.47,
      "beatIndexPct": 53.75
     },
-    "edgePct": 1,
+    "edgePct": 0.99,
     "verdict": "ingen skillnad utöver brus mellan köpta och avvisade",
     "effectiveN": 4,
     "clusterCaveat": "vilar på 4 oberoende mätfönster av 8 — behandla som riktning, inte som svar"
@@ -406,7 +406,7 @@
      "n": 1120,
      "nDates": 81,
      "effectiveN": 5,
-     "meanAlphaPct": 1.13,
+     "meanAlphaPct": 1.14,
      "clusterMeanAlphaPct": 2.06,
      "medianAlphaPct": 1,
      "beatIndexPct": 53.75,
@@ -430,7 +430,7 @@
     },
     "boughtClusters": 4,
     "passedClusters": 5,
-    "edgePct": 1,
+    "edgePct": 0.99,
     "decision": "avvakta",
     "reason": "inte moget: 4/20 KÖP-fönster, 5/20 AVVAKTA-fönster"
    }
@@ -28913,9 +28913,9 @@
      "toDate": "2026-12-03"
     },
     "20": {
-     "pct": 23.47,
-     "benchPct": 3.26,
-     "alphaPct": 20.21,
+     "pct": 24.46,
+     "benchPct": 3.45,
+     "alphaPct": 21,
      "toDate": "2026-12-24"
     }
    }
@@ -28936,9 +28936,9 @@
      "toDate": "2026-12-03"
     },
     "20": {
-     "pct": -8.4,
-     "benchPct": 3.26,
-     "alphaPct": -11.66,
+     "pct": -7.43,
+     "benchPct": 3.45,
+     "alphaPct": -10.88,
      "toDate": "2026-12-24"
     }
    }
@@ -28959,9 +28959,9 @@
      "toDate": "2026-12-03"
     },
     "20": {
-     "pct": -11.69,
-     "benchPct": 3.26,
-     "alphaPct": -14.95,
+     "pct": -11.39,
+     "benchPct": 3.45,
+     "alphaPct": -14.85,
      "toDate": "2026-12-24"
     }
    }
@@ -28982,9 +28982,9 @@
      "toDate": "2026-12-03"
     },
     "20": {
-     "pct": -9.19,
-     "benchPct": 3.26,
-     "alphaPct": -12.45,
+     "pct": -9.68,
+     "benchPct": 3.45,
+     "alphaPct": -13.14,
      "toDate": "2026-12-24"
     }
    }
@@ -29005,9 +29005,9 @@
      "toDate": "2026-12-03"
     },
     "20": {
-     "pct": 0.35,
-     "benchPct": 3.26,
-     "alphaPct": -2.91,
+     "pct": 0.14,
+     "benchPct": 3.45,
+     "alphaPct": -3.32,
      "toDate": "2026-12-24"
     }
    }
