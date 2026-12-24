@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:22:23.888Z",
+  "generatedAt": "2026-12-24T13:42:10.734Z",
   "source": "Yahoo Finance chart API via GitHub Actions",
   "schemaVersion": "2026-08-02-prevclose",
   "wideAt": "2026-12-24T00:54:03.185Z",
@@ -187,7 +187,7 @@
       "previousClose": 1243,
       "dayHigh": 1254,
       "dayLow": 1243,
-      "volume": 23504,
+      "volume": 23418,
       "source": "Yahoo Finance (chart API)"
     },
     "ALLEI.ST": {
@@ -276,7 +276,7 @@
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
       "previousClose": 272.8299865722656,
-      "dayHigh": 273.33,
+      "dayHigh": 273.3,
       "dayLow": 270.01,
       "volume": 22760861,
       "source": "Yahoo Finance (chart API)"
@@ -368,7 +368,7 @@
       "marketState": null,
       "previousClose": 71.69999694824219,
       "dayHigh": 72.005,
-      "dayLow": 71.56,
+      "dayLow": 71.59,
       "volume": 357120,
       "source": "Yahoo Finance (chart API)"
     },
@@ -394,7 +394,7 @@
       "marketState": null,
       "previousClose": 30.1200008392334,
       "dayHigh": 31.131,
-      "dayLow": 28.395,
+      "dayLow": 28.39,
       "volume": 16931795,
       "source": "Yahoo Finance (chart API)"
     },
@@ -421,7 +421,7 @@
       "previousClose": 17.790000915527344,
       "dayHigh": 17.88,
       "dayLow": 17.46,
-      "volume": 1861158,
+      "volume": 1861850,
       "source": "Yahoo Finance (chart API)"
     },
     "AVGO": {
@@ -432,7 +432,7 @@
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
       "previousClose": 388.94000244140625,
-      "dayHigh": 400.58,
+      "dayHigh": 400.68,
       "dayLow": 384,
       "volume": 18022823,
       "source": "Yahoo Finance (chart API)"
@@ -551,7 +551,7 @@
       "previousClose": 265.20001220703125,
       "dayHigh": 266.4,
       "dayLow": 264.2,
-      "volume": 83904,
+      "volume": 83835,
       "source": "Yahoo Finance (chart API)"
     },
     "BBY": {
@@ -616,7 +616,7 @@
       "previousClose": 374,
       "dayHigh": 380,
       "dayLow": 373.8,
-      "volume": 70109,
+      "volume": 70400,
       "source": "Yahoo Finance (chart API)"
     },
     "BK": {
@@ -685,7 +685,7 @@
       "previousClose": 443.29998779296875,
       "dayHigh": 452.7,
       "dayLow": 446.2,
-      "volume": 929306,
+      "volume": 927080,
       "source": "Yahoo Finance (chart API)"
     },
     "BOOZT.ST": {
@@ -716,15 +716,15 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 48208.94,
+      "price": 48602.92,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-24T12:20:55.000Z",
+      "marketTime": "2026-12-24T13:40:45.000Z",
       "marketState": null,
       "previousClose": 46998.78515625,
-      "dayHigh": 48336.246,
+      "dayHigh": 48669.707,
       "dayLow": 46905.84,
-      "volume": 24577595392,
+      "volume": 24295790592,
       "source": "Yahoo Finance (chart API)"
     },
     "BWE.OL": {
@@ -943,7 +943,7 @@
       "marketTime": "2026-12-23T21:01:09.000Z",
       "marketState": null,
       "previousClose": 63.79999923706055,
-      "dayHigh": 64.31,
+      "dayHigh": 64.325,
       "dayLow": 63.21,
       "volume": 5732018,
       "source": "Yahoo Finance (chart API)"
@@ -995,7 +995,7 @@
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
       "previousClose": 97.08000183105469,
-      "dayHigh": 98.44,
+      "dayHigh": 98.43,
       "dayLow": 95.19,
       "volume": 5664653,
       "source": "Yahoo Finance (chart API)"
@@ -1088,7 +1088,7 @@
       "previousClose": 2,
       "dayHigh": 2.105,
       "dayLow": 1.962,
-      "volume": 181209,
+      "volume": 181129,
       "source": "Yahoo Finance (chart API)"
     },
     "CVX": {
@@ -1231,7 +1231,7 @@
       "previousClose": 1410.5,
       "dayHigh": 1434.5,
       "dayLow": 1413,
-      "volume": 218329,
+      "volume": 217998,
       "source": "Yahoo Finance (chart API)"
     },
     "DVN": {
@@ -1270,7 +1270,7 @@
       "previousClose": 13.0600004196167,
       "dayHigh": 13.42,
       "dayLow": 12.9,
-      "volume": 89465,
+      "volume": 89854,
       "source": "Yahoo Finance (chart API)"
     },
     "EGTX.ST": {
@@ -1361,20 +1361,20 @@
       "previousClose": 109.6500015258789,
       "dayHigh": 113.15,
       "dayLow": 110.55,
-      "volume": 5266127,
+      "volume": 5286178,
       "source": "Yahoo Finance (chart API)"
     },
     "ETH-USD": {
       "symbol": "ETH-USD",
-      "price": 1561.64,
+      "price": 1568.63,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-24T12:21:15.000Z",
+      "marketTime": "2026-12-24T13:40:59.000Z",
       "marketState": null,
       "previousClose": 1524.1121826171875,
       "dayHigh": 1572.323,
       "dayLow": 1520.573,
-      "volume": 8899146752,
+      "volume": 9011364864,
       "source": "Yahoo Finance (chart API)"
     },
     "EVCM": {
@@ -1465,7 +1465,7 @@
       "previousClose": 22.540000915527344,
       "dayHigh": 22.79,
       "dayLow": 22.54,
-      "volume": 486071,
+      "volume": 485321,
       "source": "Yahoo Finance (chart API)"
     },
     "FRO.OL": {
@@ -1517,7 +1517,7 @@
       "previousClose": 3693,
       "dayHigh": 3730,
       "dayLow": 3661,
-      "volume": 64078,
+      "volume": 64021,
       "source": "Yahoo Finance (chart API)"
     },
     "GOOGL": {
@@ -1684,7 +1684,7 @@
       "marketTime": "2026-12-23T16:29:58.000Z",
       "marketState": null,
       "previousClose": 196.10000610351562,
-      "dayHigh": 201.4,
+      "dayHigh": 201.6,
       "dayLow": 197.4,
       "volume": 49750,
       "source": "Yahoo Finance (chart API)"
@@ -1894,7 +1894,7 @@
       "previousClose": 291,
       "dayHigh": 307,
       "dayLow": 249,
-      "volume": 134690,
+      "volume": 132823,
       "source": "Yahoo Finance (chart API)"
     },
     "KAR.ST": {
@@ -1907,7 +1907,7 @@
       "previousClose": 87.19999694824219,
       "dayHigh": 88.8,
       "dayLow": 86.7,
-      "volume": 41360,
+      "volume": 40845,
       "source": "Yahoo Finance (chart API)"
     },
     "KCC.OL": {
@@ -1920,7 +1920,7 @@
       "previousClose": 111.4000015258789,
       "dayHigh": 113.2,
       "dayLow": 111.6,
-      "volume": 118985,
+      "volume": 120275,
       "source": "Yahoo Finance (chart API)"
     },
     "KHC": {
@@ -1946,7 +1946,7 @@
       "previousClose": 77.62000274658203,
       "dayHigh": 77.94,
       "dayLow": 76.48,
-      "volume": 532672,
+      "volume": 534606,
       "source": "Yahoo Finance (chart API)"
     },
     "KKR": {
@@ -2102,7 +2102,7 @@
       "previousClose": 713.2000122070312,
       "dayHigh": 715,
       "dayLow": 705,
-      "volume": 95739,
+      "volume": 95595,
       "source": "Yahoo Finance (chart API)"
     },
     "LUMI.ST": {
@@ -2362,7 +2362,7 @@
       "previousClose": 22.1200008392334,
       "dayHigh": 22.21,
       "dayLow": 21.91,
-      "volume": 809398,
+      "volume": 807095,
       "source": "Yahoo Finance (chart API)"
     },
     "NET": {
@@ -2492,7 +2492,7 @@
       "previousClose": 187,
       "dayHigh": 191,
       "dayLow": 185.2,
-      "volume": 120737,
+      "volume": 121141,
       "source": "Yahoo Finance (chart API)"
     },
     "NOVO-B.CO": {
@@ -2505,7 +2505,7 @@
       "previousClose": 273.45001220703125,
       "dayHigh": 276.75,
       "dayLow": 270.5,
-      "volume": 3563167,
+      "volume": 3560467,
       "source": "Yahoo Finance (chart API)"
     },
     "NP3.ST": {
@@ -2600,7 +2600,7 @@
       "previousClose": 17.280000686645508,
       "dayHigh": 17.34,
       "dayLow": 17.26,
-      "volume": 667,
+      "volume": 663,
       "source": "Yahoo Finance (chart API)"
     },
     "ORCL": {
@@ -2652,7 +2652,7 @@
       "previousClose": 4.09499979019165,
       "dayHigh": 4.09,
       "dayLow": 3.755,
-      "volume": 474688,
+      "volume": 476189,
       "source": "Yahoo Finance (chart API)"
     },
     "OXY": {
@@ -2741,7 +2741,7 @@
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
       "previousClose": 39.4900016784668,
-      "dayHigh": 39.76,
+      "dayHigh": 39.73,
       "dayLow": 39.44,
       "volume": 754407,
       "source": "Yahoo Finance (chart API)"
@@ -3029,7 +3029,7 @@
       "previousClose": 1.5750000476837158,
       "dayHigh": 1.625,
       "dayLow": 1.56,
-      "volume": 109425,
+      "volume": 109436,
       "source": "Yahoo Finance (chart API)"
     },
     "SALM.OL": {
@@ -3094,7 +3094,7 @@
       "previousClose": 6.335000038146973,
       "dayHigh": 6.75,
       "dayLow": 6.355,
-      "volume": 1745506,
+      "volume": 1747413,
       "source": "Yahoo Finance (chart API)"
     },
     "SINCH.ST": {
@@ -3107,7 +3107,7 @@
       "previousClose": 42.95000076293945,
       "dayHigh": 43.94,
       "dayLow": 42.87,
-      "volume": 1092896,
+      "volume": 1091862,
       "source": "Yahoo Finance (chart API)"
     },
     "SITE": {
@@ -3133,7 +3133,7 @@
       "previousClose": 326.20001220703125,
       "dayHigh": 332.2,
       "dayLow": 327.7,
-      "volume": 679685,
+      "volume": 684288,
       "source": "Yahoo Finance (chart API)"
     },
     "SKF-B.ST": {
@@ -3263,7 +3263,7 @@
       "previousClose": 0.07500000298023224,
       "dayHigh": 0.077,
       "dayLow": 0.074,
-      "volume": 1995275,
+      "volume": 1995931,
       "source": "Yahoo Finance (chart API)"
     },
     "SUBC.OL": {
@@ -3380,7 +3380,7 @@
       "previousClose": 220.60000610351562,
       "dayHigh": 223.4,
       "dayLow": 220.8,
-      "volume": 153039,
+      "volume": 152090,
       "source": "Yahoo Finance (chart API)"
     },
     "TLX": {
@@ -3497,7 +3497,7 @@
       "previousClose": 20.780000686645508,
       "dayHigh": 21.1,
       "dayLow": 20.83,
-      "volume": 640850,
+      "volume": 639851,
       "source": "Yahoo Finance (chart API)"
     },
     "USB": {
@@ -3515,10 +3515,10 @@
     },
     "USDSEK=X": {
       "symbol": "USDSEK=X",
-      "price": 10.5159,
+      "price": 10.5013,
       "currency": "SEK",
       "exchange": "CCY",
-      "marketTime": "2026-12-24T12:22:15.000Z",
+      "marketTime": "2026-12-24T13:42:01.000Z",
       "marketState": null,
       "previousClose": 10.507089614868164,
       "dayHigh": 10.5208,
@@ -3561,7 +3561,7 @@
       "marketState": null,
       "previousClose": 5.170000076293945,
       "dayHigh": 5.29,
-      "dayLow": 5.02,
+      "dayLow": 5.025,
       "volume": 2679984,
       "source": "Yahoo Finance (chart API)"
     },
@@ -3640,7 +3640,7 @@
       "previousClose": 166.3000030517578,
       "dayHigh": 168.75,
       "dayLow": 165.7,
-      "volume": 1621608,
+      "volume": 1627213,
       "source": "Yahoo Finance (chart API)"
     },
     "VZ": {
@@ -3691,7 +3691,7 @@
       "marketState": null,
       "previousClose": 165.3000030517578,
       "dayHigh": 165.43,
-      "dayLow": 161.84,
+      "dayLow": 161.53,
       "volume": 1690153,
       "source": "Yahoo Finance (chart API)"
     },
@@ -3783,7 +3783,7 @@
       "previousClose": 230.5,
       "dayHigh": 234.5,
       "dayLow": 227.7,
-      "volume": 280294,
+      "volume": 280235,
       "source": "Yahoo Finance (chart API)"
     },
     "ZM": {
