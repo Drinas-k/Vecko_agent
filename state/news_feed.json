@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-24T01:31:24.524Z",
+ "generatedAt": "2026-12-24T12:33:48.980Z",
  "feeds": {
   "globenewswire": "HTTP 403 – båda försöken (0.1 s)",
-  "globenewswire-earnings": "HTTP 403 – båda försöken (0.0 s)",
+  "globenewswire-earnings": "HTTP 403 – båda försöken (0.1 s)",
   "prnewswire": "20 poster",
   "mfn": "48 poster",
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 875,
+ "count": 919,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-12-11",
@@ -17,7 +17,7 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2026-12-24": 11,
+   "2026-12-24": 55,
    "2026-12-23": 90,
    "2026-12-22": 90,
    "2026-12-21": 91,
@@ -30,8 +30,8 @@
    "2026-12-11": 83
   },
   "perSource": {
-   "prnewswire": 250,
-   "mfn": 275,
+   "prnewswire": 270,
+   "mfn": 299,
    "sec-8k": 270,
    "fed-press": 5,
    "globenewswire": 60,
@@ -39,6 +39,270 @@
   }
  },
  "items": [
+  {
+   "t": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
+   "u": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
+   "d": "2026-12-24T12:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/a/invesco-bond-income-plus/net-asset-value-s-179",
+   "d": "2026-12-24T12:04:27.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Light Origins Unveils LightManip-0, a General-Purpose Foundation Model for Zero-Shot Manipulation Across Robots, Environments and Tasks",
+   "u": "https://www.prnewswire.com/news-releases/light-origins-unveils-lightmanip-0-a-general-purpose-foundation-model-for-zero-shot-manipulation-across-robots-environments-and-tasks-302974753.html",
+   "d": "2026-12-24T12:03:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/a/invesco-asia-dragon-trust/net-asset-value-s-179",
+   "d": "2026-12-24T12:02:50.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/a/invesco-global-equity-income-trust/net-asset-value-s-179",
+   "d": "2026-12-24T12:01:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Lock In Two Years of Effortless Payroll with the Limited-Time ezPaycheck 2026-2027 Combo Bundle",
+   "u": "https://www.prnewswire.com/news-releases/lock-in-two-years-of-effortless-payroll-with-the-limited-time-ezpaycheck-20262027-combo-bundle-302973091.html",
+   "d": "2026-12-24T12:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Transfer Group förtydligar uppgift om kassaflöde för november 2026",
+   "u": "https://mfn.se/a/transfer-group/transfer-group-fortydligar-uppgift-om-kassaflode-for-november-2026",
+   "d": "2026-12-24T11:53:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Are SIF, LIND, CARS, LITE Obtaining Fair Deals for their Shareholders?",
+   "u": "https://www.prnewswire.com/news-releases/are-sif-lind-cars-lite-obtaining-fair-deals-for-their-shareholders-302974707.html",
+   "d": "2026-12-24T11:52:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Caterpillar Inc. (NYSE: CAT) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 19, 2027 - Contact Bronstein, Gewirtz & Grossman",
+   "u": "https://www.prnewswire.com/news-releases/caterpillar-inc-nyse-cat-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-19-2027--contact-bronstein-gewirtz--grossman-302974065.html",
+   "d": "2026-12-24T11:45:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Alignment Healthcare, Inc. (NASDAQ: ALHC) Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 19, 2027 - Contact Bronstein, Gewirtz & Grossman",
+   "u": "https://www.prnewswire.com/news-releases/alignment-healthcare-inc-nasdaq-alhc-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-19-2027--contact-bronstein-gewirtz--grossman-302974403.html",
+   "d": "2026-12-24T11:45:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Director/PDMR Shareholding",
+   "u": "https://mfn.se/one/a/shell/director-pdmr-shareholding-ae4592f5",
+   "d": "2026-12-24T11:37:21.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Hyperscale Data Announces Intent to Launch a Cash Tender Offer to Acquire Up to $5,000,000 of Outstanding Shares at $0.19 Per Share",
+   "u": "https://www.prnewswire.com/news-releases/hyperscale-data-announces-intent-to-launch-a-cash-tender-offer-to-acquire-up-to-5-000-000-of-outstanding-shares-at-0-19-per-share-302974663.html",
+   "d": "2026-12-24T11:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Finansinspektionen: Flaggningsmeddelande i Atlas Copco Aktiebolag",
+   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-atlas-copco-aktiebolag-14ce6ec1",
+   "d": "2026-12-24T11:28:05.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "How to Save Money on Business Energy Bills (2026): Love Energy Savings Highlighted for Helping SMEs Reduce Energy Costs by Consumer365",
+   "u": "https://www.prnewswire.com/news-releases/how-to-save-money-on-business-energy-bills-2026-love-energy-savings-highlighted-for-helping-smes-reduce-energy-costs-by-consumer365-302974703.html",
+   "d": "2026-12-24T11:15:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Leekr Technology presenta vehículos autónomos de baja velocidad con sistemas de freno por cable",
+   "u": "https://www.prnewswire.com/news-releases/leekr-technology-presenta-vehiculos-autonomos-de-baja-velocidad-con-sistemas-de-freno-por-cable-302974770.html",
+   "d": "2026-12-24T10:57:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "How to Tell if a Prenatal Vitamin Is High Quality and Third-Party Tested (2026): Needed Recognized for Its Testing and Quality Standards by Consumer365",
+   "u": "https://www.prnewswire.com/news-releases/how-to-tell-if-a-prenatal-vitamin-is-high-quality-and-third-party-tested-2026-needed-recognized-for-its-testing-and-quality-standards-by-consumer365-302974702.html",
+   "d": "2026-12-24T10:45:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Les panneaux solaires ASTRO N7s 3.0 d'Astronergy à double vitrage de 2,0 mm réussissent le test de résistance à la grêle AEAI HW4",
+   "u": "https://www.prnewswire.com/news-releases/les-panneaux-solaires-astro-n7s-3-0-dastronergy-a-double-vitrage-de-2-0-mm-reussissent-le-test-de-resistance-a-la-grele-aeai-hw4--302974764.html",
+   "d": "2026-12-24T10:40:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Transaction in Own Shares",
+   "u": "https://mfn.se/one/a/shell/transaction-in-own-shares-af5a0194",
+   "d": "2026-12-24T10:33:43.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Best Windows 11 Pro Laptops for Small Businesses in the UK (2027): HP EliteBook and ZBook Featured by Better Business Advice",
+   "u": "https://www.prnewswire.com/news-releases/best-windows-11-pro-laptops-for-small-businesses-in-the-uk-2027-hp-elitebook-and-zbook-featured-by-better-business-advice-302974701.html",
+   "d": "2026-12-24T10:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Módulo ASTRO N7s 3.0 de Astronergy supera prueba de granizo VKF HW4 con doble vidrio de 2,0 mm",
+   "u": "https://www.prnewswire.com/news-releases/modulo-astro-n7s-3-0-de-astronergy-supera-prueba-de-granizo-vkf-hw4-con-doble-vidrio-de-2-0-mm-302974759.html",
+   "d": "2026-12-24T10:27:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Xinhua Silk Road: Quanzhou's strengths make it a choice for high-level diplomatic event",
+   "u": "https://www.prnewswire.com/news-releases/xinhua-silk-road-quanzhous-strengths-make-it-a-choice-for-high-level-diplomatic-event-302974755.html",
+   "d": "2026-12-24T10:01:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "ABB Ltd: ABB share buybacks - December 17, 2026 - December 23, 2026",
+   "u": "https://mfn.se/eqs/a/abb/abb-ltd-abb-share-buybacks-december-17-2026-december-23-2026-2f4b3a3e",
+   "d": "2026-12-24T10:00:03.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "datakulture launches Bizweave to make legacy data ready for analytics and AI",
+   "u": "https://www.prnewswire.com/news-releases/datakulture-launches-bizweave-to-make-legacy-data-ready-for-analytics-and-ai-302974670.html",
+   "d": "2026-12-24T10:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Xinhua Silk Road: 2026 Pearl Bay Climate Investment and Financing Conference highlights deepening finance-industry collaboration",
+   "u": "https://www.prnewswire.com/news-releases/xinhua-silk-road-2026-pearl-bay-climate-investment-and-financing-conference-highlights-deepening-finance-industry-collaboration-302974754.html",
+   "d": "2026-12-24T09:56:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
+   "u": "https://www.prnewswire.com/news-releases/biomap-outlines-virtualizing-all-of-biology-strategy-highlighting-virtual-monkey-for-ai-powered-drug-safety-assessment-302974748.html",
+   "d": "2026-12-24T09:43:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Form 8.5 (EPT/RI)-Pollen Street Group Limited",
+   "u": "https://mfn.se/one/a/investec/form-8-5-ept-ri-pollen-street-group-limited-8bae2bda",
+   "d": "2026-12-24T09:37:45.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Where Winds Meet Reveals Michelle Yeoh as Commander of the Black Cloud Army Ahead of Tomorrow's \"Jiangnan\" Expansion",
+   "u": "https://www.prnewswire.com/news-releases/where-winds-meet-reveals-michelle-yeoh-as-commander-of-the-black-cloud-army-ahead-of-tomorrows-jiangnan-expansion-302974747.html",
+   "d": "2026-12-24T09:37:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Form 8.5 (EPT/RI)-Melrose Industries plc",
+   "u": "https://mfn.se/one/a/investec/form-8-5-ept-ri-melrose-industries-plc-c2a195bb",
+   "d": "2026-12-24T09:34:30.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules for the Treatment of RET Fusion-Positive NSCLC",
+   "u": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html",
+   "d": "2026-12-24T09:33:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Form 8.5 (EPT/RI)-Gamma Communications Plc",
+   "u": "https://mfn.se/one/a/investec/form-8-5-ept-ri-gamma-communications-plc-51b32063",
+   "d": "2026-12-24T09:32:53.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Beko appoints Maciej Mienik as Chief Executive Officer of Beko Europe",
+   "u": "https://www.prnewswire.com/news-releases/beko-appoints-maciej-mienik-as-chief-executive-officer-of-beko-europe-302974741.html",
+   "d": "2026-12-24T09:21:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Finansinspektionen: Flaggningsmeddelande i Sivers Semiconductors AB",
+   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-sivers-semiconductors-ab-49d662cd",
+   "d": "2026-12-24T09:03:19.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Share Buyback Transaction Details December 17 – December 23, 2026",
+   "u": "https://mfn.se/one/a/wolters-kluwer/share-buyback-transaction-details-december-17-december-23-2026-d75324f7",
+   "d": "2026-12-24T09:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Transaction in Own Shares",
+   "u": "https://mfn.se/one/a/icg-enterprise-trust/transaction-in-own-shares-4cba297f",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Aegon completes EUR 350 million share buyback",
+   "u": "https://mfn.se/one/a/aegon/aegon-completes-eur-350-million-share-buyback-5359272c",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Statement regarding Merger and Intention to Launch Offer for Subscription",
+   "u": "https://mfn.se/one/a/octopus-aim-vct/statement-regarding-merger-and-intention-to-launch-offer-for-subscription-4f5a5cec",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Updated Possible Offer",
+   "u": "https://mfn.se/one/a/kenmare-resources/updated-possible-offer-686f2e79",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Statement regarding Merger and Close of Offer for Subscription",
+   "u": "https://mfn.se/one/a/octopus-aim-vct-2/statement-regarding-merger-and-close-of-offer-for-subscription-f6322170",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Transaction in Own Shares",
+   "u": "https://mfn.se/one/a/diversified-energy-company/transaction-in-own-shares-221bbe7d",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Beowulf: Update on Financing and Extension of Maturity of Convertible Loan Notes",
+   "u": "https://mfn.se/cis/a/beowulf-mining/beowulf-update-on-financing-and-extension-of-maturity-of-convertible-loan-notes-4a668f3c",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Repurchase of shares in Castellum 18-23 December 2026",
+   "u": "https://mfn.se/a/castellum/repurchase-of-shares-in-castellum-18-23-december-2026",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Återköp av aktier i Castellum 18-23 december 2026",
+   "u": "https://mfn.se/a/castellum/aterkop-av-aktier-i-castellum-18-23-december-2026",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Transaction in Own Shares",
+   "u": "https://mfn.se/a/molten-ventures/transaction-in-own-shares-3",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "EXERCISE OF STOCK OPTIONS AND ISSUE OF EQUITY",
+   "u": "https://mfn.se/a/cornish-metals/exercise-of-stock-options-and-issue-of-equity-2",
+   "d": "2026-12-24T07:00:00.000Z",
+   "src": "mfn"
+  },
   {
    "t": "SYK INVESTOR ALERT: Hagens Berman Urges Stryker Corporation (NYSE: SYK) Investors with Substantial Losses to Contact Firm Ahead of Feb. 22, 2027 Lead Plaintiff Deadline",
    "u": "https://www.prnewswire.com/news-releases/syk-investor-alert-hagens-berman-urges-stryker-corporation-nyse-syk-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-22-2027-lead-plaintiff-deadline-302974576.html",
