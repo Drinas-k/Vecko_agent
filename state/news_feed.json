@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T12:33:48.980Z",
+ "generatedAt": "2026-12-24T19:33:25.177Z",
  "feeds": {
   "globenewswire": "HTTP 403 – båda försöken (0.1 s)",
   "globenewswire-earnings": "HTTP 403 – båda försöken (0.1 s)",
@@ -8,7 +8,7 @@
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 919,
+ "count": 924,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-12-11",
@@ -17,7 +17,7 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2026-12-24": 55,
+   "2026-12-24": 60,
    "2026-12-23": 90,
    "2026-12-22": 90,
    "2026-12-21": 91,
@@ -30,8 +30,8 @@
    "2026-12-11": 83
   },
   "perSource": {
-   "prnewswire": 270,
-   "mfn": 299,
+   "mfn": 302,
+   "prnewswire": 272,
    "sec-8k": 270,
    "fed-press": 5,
    "globenewswire": 60,
@@ -39,6 +39,204 @@
   }
  },
  "items": [
+  {
+   "t": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
+   "u": "https://mfn.se/one/a/nasdaq/nasdaq-announces-mid-month-open-short-interest-positions-in-nasdaq-stocks-as-of-settlement-date-december-15-2026-dce4e1e5",
+   "d": "2026-12-24T19:22:46.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Centerspace Announces Anticipated Closing Date of Merger with Independence Realty Trust; Declares Dividend in Connection with Pending Merger",
+   "u": "https://www.prnewswire.com/news-releases/centerspace-announces-anticipated-closing-date-of-merger-with-independence-realty-trust-declares-dividend-in-connection-with-pending-merger-302974896.html",
+   "d": "2026-12-24T18:05:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Grammy-Winning Gospel Icon Yolanda Adams to Champion Texas Southern University's Historic Centennial Celebration",
+   "u": "https://www.prnewswire.com/news-releases/grammy-winning-gospel-icon-yolanda-adams-to-champion-texas-southern-universitys-historic-centennial-celebration-302974902.html",
+   "d": "2026-12-24T18:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Eightco Holdings evidenzia i rapidi progressi dell'IA di OpenAI, la crescente adozione a livello globale e l'investimento previsto in R&S di 212 miliardi di dollari",
+   "u": "https://www.prnewswire.com/news-releases/eightco-holdings-evidenzia-i-rapidi-progressi-dellia-di-openai-la-crescente-adozione-a-livello-globale-e-linvestimento-previsto-in-rs-di-212-miliardi-di-dollari-302974903.html",
+   "d": "2026-12-24T17:59:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UniFirst Corporation - UNF",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-unifirst-corporation---unf-302974890.html",
+   "d": "2026-12-24T17:55:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of LifeStance Health Group, Inc. - LFST",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-lifestance-health-group-inc---lfst-302974889.html",
+   "d": "2026-12-24T17:50:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of C3.ai, Inc. - AI",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-c3ai-inc---ai-302974887.html",
+   "d": "2026-12-24T17:50:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Canadian Solar Inc. - CSIQ",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-canadian-solar-inc---csiq-302974888.html",
+   "d": "2026-12-24T17:50:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Macy's, Inc. - M",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-macys-inc---m-302974886.html",
+   "d": "2026-12-24T17:48:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Cogent Biosciences, Inc. - COGT",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-cogent-biosciences-inc---cogt-302974885.html",
+   "d": "2026-12-24T17:45:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Freedom Holdings Corp. - FRHC",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-freedom-holdings-corp---frhc-302974884.html",
+   "d": "2026-12-24T17:40:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Vector Science and Therapeutics Welcomes Final U.S. Peptide Policy as Manufacturing Capacity Is Expected to Exceed 800,000 Vials per Month",
+   "u": "https://www.prnewswire.com/news-releases/vector-science-and-therapeutics-welcomes-final-us-peptide-policy-as-manufacturing-capacity-is-expected-to-exceed-800-000-vials-per-month-302974899.html",
+   "d": "2026-12-24T17:39:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "JURY AWARDS $16.6 MILLION TO WOMAN RAPED ON 21ST BIRTHDAY TRIP TO CAESARS' FLAMINGO LAS VEGAS",
+   "u": "https://www.prnewswire.com/news-releases/jury-awards-16-6-million-to-woman-raped-on-21st-birthday-trip-to-caesars-flamingo-las-vegas-302974900.html",
+   "d": "2026-12-24T17:39:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "CLIMA HOME RELEASES EXPERT GUIDE TO PROTECTING PREMIUM PATIO FURNITURE FOR THE WINTER OFF-SEASON",
+   "u": "https://www.prnewswire.com/news-releases/clima-home-releases-expert-guide-to-protecting-premium-patio-furniture-for-the-winter-off-season-302974898.html",
+   "d": "2026-12-24T17:37:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Vow ASA: Vow Industries secures EUR 4.2 million contract for first industrial-scale tyre recycling project in the UK",
+   "u": "https://mfn.se/cis/a/vow/vow-asa-vow-industries-secures-eur-4-2-million-contract-for-first-industrial-scale-tyre-recycling-project-in-the-uk-851e00bc",
+   "d": "2026-12-24T17:35:40.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of UiPath, Inc. - PATH",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-uipath-inc---path-302974883.html",
+   "d": "2026-12-24T17:35:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of BrightView Holdings, Inc. - BV",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-brightview-holdings-inc---bv-302974882.html",
+   "d": "2026-12-24T17:35:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Torrid Holdings Inc. - CURV",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-torrid-holdings-inc---curv-302974879.html",
+   "d": "2026-12-24T17:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Simmons First National Corporation - SFNC",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-simmons-first-national-corporation---sfnc-302974878.html",
+   "d": "2026-12-24T17:27:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Salesforce, Inc. - CRM",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-salesforce-inc---crm-302974881.html",
+   "d": "2026-12-24T17:25:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Deluxe Corporation - DLX",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-deluxe-corporation---dlx-302974877.html",
+   "d": "2026-12-24T17:23:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "INVESTOR ALERT: Pomerantz Law Firm Investigates Claims On Behalf of Investors of Hormel Foods Corporation - HRL",
+   "u": "https://www.prnewswire.com/news-releases/investor-alert-pomerantz-law-firm-investigates-claims-on-behalf-of-investors-of-hormel-foods-corporation---hrl-302974874.html",
+   "d": "2026-12-24T17:20:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+   "u": "https://mfn.se/one/a/recordati-industria-chimica-e-farmaceutica/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia-e724f884",
+   "d": "2026-12-24T16:12:01.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Orange : Orange et Morrison signent les accords définitifs relatifs à leur coentreprise de data centers en France",
+   "u": "https://mfn.se/one/a/orange/orange-orange-et-morrison-signent-les-accords-definitifs-relatifs-a-leur-coentreprise-de-data-centers-en-france-ae2b62f4",
+   "d": "2026-12-24T14:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Orange: Orange and Morrison sign definitive agreements for their data centre joint venture in France",
+   "u": "https://mfn.se/one/a/orange/orange-orange-and-morrison-sign-definitive-agreements-for-their-data-centre-joint-venture-in-france-b322055d",
+   "d": "2026-12-24T14:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Hilbert Group: CEO letter to shareholders",
+   "u": "https://mfn.se/a/hilbertgroup/hilbert-group-ceo-letter-to-shareholders",
+   "d": "2026-12-24T13:55:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Notice of Extraordinary General Meeting of Hilbert Group AB (publ)",
+   "u": "https://mfn.se/a/hilbertgroup/notice-of-extraordinary-general-meeting-of-hilbert-group-ab-publ",
+   "d": "2026-12-24T13:50:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Hilbert Group announces a SEK 144.2 million rights issue, 71.9 percent secured, with full settlement of Helena convertible debt and agreement with 3iQ",
+   "u": "https://mfn.se/a/hilbertgroup/hilbert-group-announces-a-sek-144-2-million-rights-issue-71-9-percent-secured-with-full-settlement-of-helena-convertible-debt-and-agreement-with-3iq",
+   "d": "2026-12-24T13:45:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Pelagic Credit Plc: Senior Secured Financing for Three Offshore Support Vessels",
+   "u": "https://mfn.se/ob/a/pelagic-credit/pelagic-credit-plc-senior-secured-financing-for-three-offshore-support-vessels-0392988e",
+   "d": "2026-12-24T13:37:01.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "CMBTO: Financial calendar",
+   "u": "https://mfn.se/ob/a/cmb-tech/cmbto-financial-calendar-b49fec63",
+   "d": "2026-12-24T13:20:43.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Holding(s) in Company",
+   "u": "https://mfn.se/a/easyjet/holding-s-in-company-88",
+   "d": "2026-12-24T13:16:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Holding(s) in Company",
+   "u": "https://mfn.se/a/easyjet/holding-s-in-company-87",
+   "d": "2026-12-24T13:15:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "HPUR: Financial calendar",
+   "u": "https://mfn.se/ob/a/hexagon-purus/hpur-financial-calendar-de9a3380",
+   "d": "2026-12-24T12:57:16.000Z",
+   "src": "mfn"
+  },
   {
    "t": "XPLR Infrastructure to be acquired by Ares for $11.00 per common unit in cash",
    "u": "https://www.prnewswire.com/news-releases/xplr-infrastructure-to-be-acquired-by-ares-for-11-00-per-common-unit-in-cash-302974781.html",
@@ -136,34 +334,10 @@
    "src": "prnewswire"
   },
   {
-   "t": "Les panneaux solaires ASTRO N7s 3.0 d'Astronergy à double vitrage de 2,0 mm réussissent le test de résistance à la grêle AEAI HW4",
-   "u": "https://www.prnewswire.com/news-releases/les-panneaux-solaires-astro-n7s-3-0-dastronergy-a-double-vitrage-de-2-0-mm-reussissent-le-test-de-resistance-a-la-grele-aeai-hw4--302974764.html",
-   "d": "2026-12-24T10:40:00.000Z",
-   "src": "prnewswire"
-  },
-  {
    "t": "Transaction in Own Shares",
    "u": "https://mfn.se/one/a/shell/transaction-in-own-shares-af5a0194",
    "d": "2026-12-24T10:33:43.000Z",
    "src": "mfn"
-  },
-  {
-   "t": "Best Windows 11 Pro Laptops for Small Businesses in the UK (2027): HP EliteBook and ZBook Featured by Better Business Advice",
-   "u": "https://www.prnewswire.com/news-releases/best-windows-11-pro-laptops-for-small-businesses-in-the-uk-2027-hp-elitebook-and-zbook-featured-by-better-business-advice-302974701.html",
-   "d": "2026-12-24T10:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Módulo ASTRO N7s 3.0 de Astronergy supera prueba de granizo VKF HW4 con doble vidrio de 2,0 mm",
-   "u": "https://www.prnewswire.com/news-releases/modulo-astro-n7s-3-0-de-astronergy-supera-prueba-de-granizo-vkf-hw4-con-doble-vidrio-de-2-0-mm-302974759.html",
-   "d": "2026-12-24T10:27:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Xinhua Silk Road: Quanzhou's strengths make it a choice for high-level diplomatic event",
-   "u": "https://www.prnewswire.com/news-releases/xinhua-silk-road-quanzhous-strengths-make-it-a-choice-for-high-level-diplomatic-event-302974755.html",
-   "d": "2026-12-24T10:01:00.000Z",
-   "src": "prnewswire"
   },
   {
    "t": "ABB Ltd: ABB share buybacks - December 17, 2026 - December 23, 2026",
@@ -172,34 +346,10 @@
    "src": "mfn"
   },
   {
-   "t": "datakulture launches Bizweave to make legacy data ready for analytics and AI",
-   "u": "https://www.prnewswire.com/news-releases/datakulture-launches-bizweave-to-make-legacy-data-ready-for-analytics-and-ai-302974670.html",
-   "d": "2026-12-24T10:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Xinhua Silk Road: 2026 Pearl Bay Climate Investment and Financing Conference highlights deepening finance-industry collaboration",
-   "u": "https://www.prnewswire.com/news-releases/xinhua-silk-road-2026-pearl-bay-climate-investment-and-financing-conference-highlights-deepening-finance-industry-collaboration-302974754.html",
-   "d": "2026-12-24T09:56:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "BioMap Outlines \"Virtualizing All of Biology\" Strategy, Highlighting Virtual Monkey for AI-Powered Drug Safety Assessment",
-   "u": "https://www.prnewswire.com/news-releases/biomap-outlines-virtualizing-all-of-biology-strategy-highlighting-virtual-monkey-for-ai-powered-drug-safety-assessment-302974748.html",
-   "d": "2026-12-24T09:43:00.000Z",
-   "src": "prnewswire"
-  },
-  {
    "t": "Form 8.5 (EPT/RI)-Pollen Street Group Limited",
    "u": "https://mfn.se/one/a/investec/form-8-5-ept-ri-pollen-street-group-limited-8bae2bda",
    "d": "2026-12-24T09:37:45.000Z",
    "src": "mfn"
-  },
-  {
-   "t": "Where Winds Meet Reveals Michelle Yeoh as Commander of the Black Cloud Army Ahead of Tomorrow's \"Jiangnan\" Expansion",
-   "u": "https://www.prnewswire.com/news-releases/where-winds-meet-reveals-michelle-yeoh-as-commander-of-the-black-cloud-army-ahead-of-tomorrows-jiangnan-expansion-302974747.html",
-   "d": "2026-12-24T09:37:00.000Z",
-   "src": "prnewswire"
   },
   {
    "t": "Form 8.5 (EPT/RI)-Melrose Industries plc",
@@ -208,22 +358,10 @@
    "src": "mfn"
   },
   {
-   "t": "Kelun-Biotech Announces NMPA Approval of Lunbotinib Fumarate Capsules for the Treatment of RET Fusion-Positive NSCLC",
-   "u": "https://www.prnewswire.com/news-releases/kelun-biotech-announces-nmpa-approval-of-lunbotinib-fumarate-capsules-for-the-treatment-of-ret-fusion-positive-nsclc-302974744.html",
-   "d": "2026-12-24T09:33:00.000Z",
-   "src": "prnewswire"
-  },
-  {
    "t": "Form 8.5 (EPT/RI)-Gamma Communications Plc",
    "u": "https://mfn.se/one/a/investec/form-8-5-ept-ri-gamma-communications-plc-51b32063",
    "d": "2026-12-24T09:32:53.000Z",
    "src": "mfn"
-  },
-  {
-   "t": "Beko appoints Maciej Mienik as Chief Executive Officer of Beko Europe",
-   "u": "https://www.prnewswire.com/news-releases/beko-appoints-maciej-mienik-as-chief-executive-officer-of-beko-europe-302974741.html",
-   "d": "2026-12-24T09:21:00.000Z",
-   "src": "prnewswire"
   },
   {
    "t": "Finansinspektionen: Flaggningsmeddelande i Sivers Semiconductors AB",
@@ -259,114 +397,6 @@
    "t": "Updated Possible Offer",
    "u": "https://mfn.se/one/a/kenmare-resources/updated-possible-offer-686f2e79",
    "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Statement regarding Merger and Close of Offer for Subscription",
-   "u": "https://mfn.se/one/a/octopus-aim-vct-2/statement-regarding-merger-and-close-of-offer-for-subscription-f6322170",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Transaction in Own Shares",
-   "u": "https://mfn.se/one/a/diversified-energy-company/transaction-in-own-shares-221bbe7d",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Beowulf: Update on Financing and Extension of Maturity of Convertible Loan Notes",
-   "u": "https://mfn.se/cis/a/beowulf-mining/beowulf-update-on-financing-and-extension-of-maturity-of-convertible-loan-notes-4a668f3c",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Repurchase of shares in Castellum 18-23 December 2026",
-   "u": "https://mfn.se/a/castellum/repurchase-of-shares-in-castellum-18-23-december-2026",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Återköp av aktier i Castellum 18-23 december 2026",
-   "u": "https://mfn.se/a/castellum/aterkop-av-aktier-i-castellum-18-23-december-2026",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Transaction in Own Shares",
-   "u": "https://mfn.se/a/molten-ventures/transaction-in-own-shares-3",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "EXERCISE OF STOCK OPTIONS AND ISSUE OF EQUITY",
-   "u": "https://mfn.se/a/cornish-metals/exercise-of-stock-options-and-issue-of-equity-2",
-   "d": "2026-12-24T07:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "SYK INVESTOR ALERT: Hagens Berman Urges Stryker Corporation (NYSE: SYK) Investors with Substantial Losses to Contact Firm Ahead of Feb. 22, 2027 Lead Plaintiff Deadline",
-   "u": "https://www.prnewswire.com/news-releases/syk-investor-alert-hagens-berman-urges-stryker-corporation-nyse-syk-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-22-2027-lead-plaintiff-deadline-302974576.html",
-   "d": "2026-12-24T01:06:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "ALHC INVESTOR ALERT: Hagens Berman Urges Alignment Healthcare (NASDAQ: ALHC) Investors with Substantial Losses to Contact Firm Ahead of Feb. 19, 2027 Lead Plaintiff Deadline",
-   "u": "https://www.prnewswire.com/news-releases/alhc-investor-alert-hagens-berman-urges-alignment-healthcare-nasdaq-alhc-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-19-2027-lead-plaintiff-deadline-302974573.html",
-   "d": "2026-12-24T01:04:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Gretzky's Coming to Palm Ice Arena in Palm Beach Gardens, Florida",
-   "u": "https://www.prnewswire.com/news-releases/gretzkys-coming-to-palm-ice-arena-in-palm-beach-gardens-florida-302974626.html",
-   "d": "2026-12-24T01:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Montgomery County Announces 10-Year Care Access and Navigation Partnership",
-   "u": "https://www.prnewswire.com/news-releases/montgomery-county-announces-10-year-care-access-and-navigation-partnership-302974624.html",
-   "d": "2026-12-24T00:44:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "CBRS INVESTOR ALERT: Robbins Geller Rudman & Dowd LLP Files Class Action Lawsuit Against Cerebras Systems Inc. and Announces Opportunity for Investors with Substantial Losses to Lead the Cerebras Class Action Lawsuit",
-   "u": "https://www.prnewswire.com/news-releases/cbrs-investor-alert-robbins-geller-rudman--dowd-llp-files-class-action-lawsuit-against-cerebras-systems-inc-and-announces-opportunity-for-investors-with-substantial-losses-to-lead-the-cerebras-class-action-lawsuit-302974579.html",
-   "d": "2026-12-24T00:35:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "BIRK ALERT: Investigation Launched into Birkenstock Holding plc, Attorneys Encourage Investors and Potential Witnesses to Contact Law Firm",
-   "u": "https://www.prnewswire.com/news-releases/birk-alert-investigation-launched-into-birkenstock-holding-plc-attorneys-encourage-investors-and-potential-witnesses-to-contact-law-firm-302972508.html",
-   "d": "2026-12-24T00:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Antengene Triggers the Full USD 20 Million Near-Term Milestone Payments Under the Global License Agreement with UCB for ATG-201",
-   "u": "https://www.prnewswire.com/news-releases/antengene-triggers-the-full-usd-20-million-near-term-milestone-payments-under-the-global-license-agreement-with-ucb-for-atg-201-302974373.html",
-   "d": "2026-12-24T00:30:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "NYSE: PAG: Kessler Topaz Meltzer & Check, LLP is Investigating Take Private Transaction and Encourages Penske Automotive Group, Inc. (NYSE: PAG) Investors to Contact the Firm",
-   "u": "https://www.prnewswire.com/news-releases/nyse-pag-kessler-topaz-meltzer--check-llp-is-investigating-take-private-transaction-and-encourages-penske-automotive-group-inc-nyse-pag-investors-to-contact-the-firm-302974547.html",
-   "d": "2026-12-24T00:06:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "EssilorLuxottica signe un accord en vue d’acquérir le Groupe Vision New Look en Amérique du Nord",
-   "u": "https://mfn.se/one/a/essilorluxottica/essilorluxottica-signe-un-accord-en-vue-dacquerir-le-groupe-vision-new-look-en-amerique-du-nord-67a841b6",
-   "d": "2026-12-24T00:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "EssilorLuxottica firma un accordo per l’acquisizione di New Look Vision Group in Nord America",
-   "u": "https://mfn.se/one/a/essilorluxottica/essilorluxottica-firma-un-accordo-per-lacquisizione-di-new-look-vision-group-in-nord-america-e2e7b503",
-   "d": "2026-12-24T00:00:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
-   "u": "https://mfn.se/one/a/essilorluxottica/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america-b583a031",
-   "d": "2026-12-24T00:00:00.000Z",
    "src": "mfn"
   },
   {
