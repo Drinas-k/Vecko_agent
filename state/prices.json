@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T21:38:08.797Z",
+  "generatedAt": "2026-12-24T00:54:03.185Z",
   "source": "Yahoo Finance chart API via GitHub Actions",
   "schemaVersion": "2026-08-02-prevclose",
-  "wideAt": "2026-12-23T01:22:02.019Z",
+  "wideAt": "2026-12-24T00:54:03.185Z",
   "note": "Automatiskt hämtade kurser. 'marketTime' är kursens verifierade tidsstämpel (ISO). Använd endast om marketTime är från idag eller senaste handelsdagens stängning. 'previousClose' är föregående SESSIONS stängning (dagsrörelse = price/previousClose − 1). Saknas 'schemaVersion' är filen skriven före 2026-08-02 och previousClose pekar då ~en vecka bakåt – räkna INTE dagsrörelser ur en sådan fil. 'volume' är omsatta enheter i den session marketTime pekar på, null när källan inte ger volym (index rapporterar ingen). 20-dagarssnittet att jämföra mot ligger i state/price_history.json under toppnyckeln 'volumes'.",
-  "tickerCount": 297,
-  "okCount": 295,
+  "tickerCount": 345,
+  "okCount": 340,
   "extendedCount": 0,
   "quotes": {
     "AAK.ST": {
@@ -28,10 +28,23 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 342.010009765625,
+      "previousClose": 341.5400085449219,
       "dayHigh": 343.108,
       "dayLow": 340.38,
-      "volume": 24300942,
+      "volume": 24339573,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "ABB.ST": {
+      "symbol": "ABB.ST",
+      "price": 852,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:38.000Z",
+      "marketState": null,
+      "previousClose": 840.4000244140625,
+      "dayHigh": 854.4,
+      "dayLow": 845,
+      "volume": 443137,
       "source": "Yahoo Finance (chart API)"
     },
     "ABNB": {
@@ -41,10 +54,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 185.17999267578125,
+      "previousClose": 184.61000061035156,
       "dayHigh": 185.48,
       "dayLow": 182.88,
-      "volume": 2338365,
+      "volume": 2352872,
       "source": "Yahoo Finance (chart API)"
     },
     "ABT": {
@@ -54,10 +67,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:36.000Z",
       "marketState": null,
-      "previousClose": 105.55000305175781,
+      "previousClose": 105.9800033569336,
       "dayHigh": 107.38,
       "dayLow": 106.49,
-      "volume": 4130230,
+      "volume": 4130388,
       "source": "Yahoo Finance (chart API)"
     },
     "ACHR": {
@@ -67,10 +80,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 2.990000009536743,
+      "previousClose": 2.890000104904175,
       "dayHigh": 3.04,
       "dayLow": 2.905,
-      "volume": 20756666,
+      "volume": 20841565,
       "source": "Yahoo Finance (chart API)"
     },
     "ACN": {
@@ -80,10 +93,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 218.7100067138672,
+      "previousClose": 223.75,
       "dayHigh": 227.21,
       "dayLow": 222.03,
-      "volume": 3287017,
+      "volume": 3293279,
       "source": "Yahoo Finance (chart API)"
     },
     "ADI": {
@@ -93,10 +106,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 368.2200012207031,
+      "previousClose": 356.5899963378906,
       "dayHigh": 363.605,
       "dayLow": 351.31,
-      "volume": 2117536,
+      "volume": 2149913,
       "source": "Yahoo Finance (chart API)"
     },
     "ADSK": {
@@ -106,10 +119,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 215.97000122070312,
+      "previousClose": 220.1199951171875,
       "dayHigh": 220.77,
       "dayLow": 215.05,
-      "volume": 1100123,
+      "volume": 1101810,
       "source": "Yahoo Finance (chart API)"
     },
     "AESI": {
@@ -119,10 +132,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 6.090000152587891,
+      "previousClose": 5.840000152587891,
       "dayHigh": 6.145,
       "dayLow": 5.67,
-      "volume": 2787828,
+      "volume": 2787829,
       "source": "Yahoo Finance (chart API)"
     },
     "AGNC": {
@@ -132,10 +145,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 8.149999618530273,
+      "previousClose": 8.180000305175781,
       "dayHigh": 8.21,
       "dayLow": 8.09,
-      "volume": 15460266,
+      "volume": 15473226,
       "source": "Yahoo Finance (chart API)"
     },
     "AKAM": {
@@ -145,10 +158,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 119.33999633789062,
+      "previousClose": 118.58000183105469,
       "dayHigh": 119.22,
       "dayLow": 116,
-      "volume": 3957962,
+      "volume": 4505815,
       "source": "Yahoo Finance (chart API)"
     },
     "AKRBP.OL": {
@@ -164,6 +177,19 @@
       "volume": 676655,
       "source": "Yahoo Finance (chart API)"
     },
+    "AKSO.OL": {
+      "symbol": "AKSO.OL",
+      "price": 37.64,
+      "currency": "NOK",
+      "exchange": "Oslo",
+      "marketTime": "2026-12-23T15:25:29.000Z",
+      "marketState": null,
+      "previousClose": 37.560001373291016,
+      "dayHigh": 37.7,
+      "dayLow": 37.2,
+      "volume": 335560,
+      "source": "Yahoo Finance (chart API)"
+    },
     "AKVA.OL": {
       "symbol": "AKVA.OL",
       "price": 160.5,
@@ -175,6 +201,19 @@
       "dayHigh": 162,
       "dayLow": 160.5,
       "volume": 362,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "ALFA.ST": {
+      "symbol": "ALFA.ST",
+      "price": 547.8,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:52.000Z",
+      "marketState": null,
+      "previousClose": 539.7999877929688,
+      "dayHigh": 550,
+      "dayLow": 544,
+      "volume": 327925,
       "source": "Yahoo Finance (chart API)"
     },
     "ALIV-SDB.ST": {
@@ -223,10 +262,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 317.75,
+      "previousClose": 299.95001220703125,
       "dayHigh": 303.74,
       "dayLow": 290.61,
-      "volume": 5398687,
+      "volume": 5452547,
       "source": "Yahoo Finance (chart API)"
     },
     "AMD": {
@@ -236,10 +275,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 504.94000244140625,
+      "previousClose": 475.6400146484375,
       "dayHigh": 490.21,
       "dayLow": 467.397,
-      "volume": 15044378,
+      "volume": 15608814,
       "source": "Yahoo Finance (chart API)"
     },
     "AMGN": {
@@ -249,10 +288,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 470.1300048828125,
+      "previousClose": 466.9599914550781,
       "dayHigh": 474.74,
       "dayLow": 468.2,
-      "volume": 1715407,
+      "volume": 1781837,
       "source": "Yahoo Finance (chart API)"
     },
     "AMRX": {
@@ -262,10 +301,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 21.84000015258789,
+      "previousClose": 22.959999084472656,
       "dayHigh": 23.255,
       "dayLow": 22.67,
-      "volume": 2298371,
+      "volume": 2299575,
       "source": "Yahoo Finance (chart API)"
     },
     "AMZN": {
@@ -275,10 +314,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 269.6199951171875,
+      "previousClose": 272.8299865722656,
       "dayHigh": 273.33,
       "dayLow": 270.01,
-      "volume": 22253148,
+      "volume": 22760861,
       "source": "Yahoo Finance (chart API)"
     },
     "ANET": {
@@ -288,10 +327,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 230.6699981689453,
+      "previousClose": 226.3000030517578,
       "dayHigh": 232.39,
       "dayLow": 223.88,
-      "volume": 4714167,
+      "volume": 4750002,
       "source": "Yahoo Finance (chart API)"
     },
     "ANT": {
@@ -301,10 +340,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 148.5,
+      "previousClose": 137.85000610351562,
       "dayHigh": 153.07,
       "dayLow": 140.45,
-      "volume": 150117887,
+      "volume": 151430482,
       "source": "Yahoo Finance (chart API)"
     },
     "APLD": {
@@ -314,10 +353,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 11.380000114440918,
+      "previousClose": 10.680000305175781,
       "dayHigh": 11.62,
       "dayLow": 10.37,
-      "volume": 23349507,
+      "volume": 23522421,
       "source": "Yahoo Finance (chart API)"
     },
     "APP": {
@@ -327,10 +366,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 496.1600036621094,
+      "previousClose": 497.6000061035156,
       "dayHigh": 501,
       "dayLow": 488.763,
-      "volume": 3714148,
+      "volume": 3926409,
       "source": "Yahoo Finance (chart API)"
     },
     "ARJO-B.ST": {
@@ -366,7 +405,7 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 71.97000122070312,
+      "previousClose": 71.69999694824219,
       "dayHigh": 72.005,
       "dayLow": 71.56,
       "volume": 357120,
@@ -392,10 +431,36 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 32.83000183105469,
+      "previousClose": 30.1200008392334,
       "dayHigh": 31.131,
       "dayLow": 28.395,
-      "volume": 16855377,
+      "volume": 16931795,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "ATCO-A.ST": {
+      "symbol": "ATCO-A.ST",
+      "price": 195.65,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:49.000Z",
+      "marketState": null,
+      "previousClose": 192.3000030517578,
+      "dayHigh": 195.95,
+      "dayLow": 193.7,
+      "volume": 2355496,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "ATCO-B.ST": {
+      "symbol": "ATCO-B.ST",
+      "price": 171.6,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:42.000Z",
+      "marketState": null,
+      "previousClose": 169.14999389648438,
+      "dayHigh": 171.8,
+      "dayLow": 170.15,
+      "volume": 782223,
       "source": "Yahoo Finance (chart API)"
     },
     "AUSS.OL": {
@@ -431,10 +496,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 399.7900085449219,
+      "previousClose": 388.94000244140625,
       "dayHigh": 400.58,
       "dayLow": 384,
-      "volume": 17941744,
+      "volume": 18022823,
       "source": "Yahoo Finance (chart API)"
     },
     "AVTR": {
@@ -444,7 +509,7 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 14.039999961853027,
+      "previousClose": 13.859999656677246,
       "dayHigh": 14.04,
       "dayLow": 13.775,
       "volume": 3933267,
@@ -457,10 +522,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 151.5,
+      "previousClose": 153.24000549316406,
       "dayHigh": 154.19,
       "dayLow": 152.08,
-      "volume": 991922,
+      "volume": 991974,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "AXFO.ST": {
+      "symbol": "AXFO.ST",
+      "price": 282.6,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:47.000Z",
+      "marketState": null,
+      "previousClose": 280.5,
+      "dayHigh": 283,
+      "dayLow": 280,
+      "volume": 210898,
       "source": "Yahoo Finance (chart API)"
     },
     "AXGN": {
@@ -470,10 +548,10 @@
       "exchange": "NasdaqCM",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 64.80000305175781,
+      "previousClose": 66.11000061035156,
       "dayHigh": 67.17,
       "dayLow": 65.78,
-      "volume": 696857,
+      "volume": 697424,
       "source": "Yahoo Finance (chart API)"
     },
     "AZN.ST": {
@@ -496,10 +574,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 161.17999267578125,
+      "previousClose": 161.02000427246094,
       "dayHigh": 162.18,
       "dayLow": 160.07,
-      "volume": 4595539,
+      "volume": 4644863,
       "source": "Yahoo Finance (chart API)"
     },
     "BAC": {
@@ -509,10 +587,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 46.900001525878906,
+      "previousClose": 46.529998779296875,
       "dayHigh": 46.95,
       "dayLow": 46.523,
-      "volume": 18166930,
+      "volume": 19816569,
       "source": "Yahoo Finance (chart API)"
     },
     "BAKKA.OL": {
@@ -561,10 +639,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 91.87999725341797,
+      "previousClose": 92.52999877929688,
       "dayHigh": 93.26,
       "dayLow": 91.79,
-      "volume": 1979688,
+      "volume": 1979697,
       "source": "Yahoo Finance (chart API)"
     },
     "BE": {
@@ -574,10 +652,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 210.72000122070312,
+      "previousClose": 207.00999450683594,
       "dayHigh": 217.51,
       "dayLow": 201.08,
-      "volume": 9787224,
+      "volume": 10251818,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "BEIJ-B.ST": {
+      "symbol": "BEIJ-B.ST",
+      "price": 178.9,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:34.000Z",
+      "marketState": null,
+      "previousClose": 177.60000610351562,
+      "dayHigh": 178.9,
+      "dayLow": 177.4,
+      "volume": 502351,
       "source": "Yahoo Finance (chart API)"
     },
     "BICO.ST": {
@@ -600,10 +691,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 297.3800048828125,
+      "previousClose": 298.19000244140625,
       "dayHigh": 301.62,
       "dayLow": 298.04,
-      "volume": 805939,
+      "volume": 851813,
       "source": "Yahoo Finance (chart API)"
     },
     "BIOA-B.ST": {
@@ -618,6 +709,10 @@
       "dayLow": 373.8,
       "volume": 70109,
       "source": "Yahoo Finance (chart API)"
+    },
+    "BIOT.ST": {
+      "symbol": "BIOT.ST",
+      "error": "kunde inte hämtas (alla källor gav fel)"
     },
     "BK": {
       "symbol": "BK",
@@ -643,10 +738,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 151.25,
+      "previousClose": 152.8300018310547,
       "dayHigh": 153.65,
       "dayLow": 150.855,
-      "volume": 3603942,
+      "volume": 4058665,
       "source": "Yahoo Finance (chart API)"
     },
     "BKR": {
@@ -656,10 +751,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 48.08000183105469,
+      "previousClose": 47.75,
       "dayHigh": 48.33,
       "dayLow": 47.185,
-      "volume": 4416187,
+      "volume": 4445176,
       "source": "Yahoo Finance (chart API)"
     },
     "BLK": {
@@ -669,10 +764,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 1117.800048828125,
+      "previousClose": 1118.5699462890625,
       "dayHigh": 1129.95,
       "dayLow": 1114.76,
-      "volume": 334916,
+      "volume": 335813,
       "source": "Yahoo Finance (chart API)"
     },
     "BOL.ST": {
@@ -716,15 +811,15 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 46953.01,
+      "price": 46935.69,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-23T21:36:36.000Z",
+      "marketTime": "2026-12-24T00:52:20.000Z",
       "marketState": null,
       "previousClose": 47983.51953125,
-      "dayHigh": 47973.51,
-      "dayLow": 46163.81,
-      "volume": 27062224896,
+      "dayHigh": 47098.637,
+      "dayLow": 46941.51,
+      "volume": 21964785664,
       "source": "Yahoo Finance (chart API)"
     },
     "BWE.OL": {
@@ -760,10 +855,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:17.000Z",
       "marketState": null,
-      "previousClose": 115.61000061035156,
+      "previousClose": 114.26000213623047,
       "dayHigh": 114.24,
       "dayLow": 111.52,
-      "volume": 3430993,
+      "volume": 3451703,
       "source": "Yahoo Finance (chart API)"
     },
     "C": {
@@ -773,10 +868,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:08.000Z",
       "marketState": null,
-      "previousClose": 110.6500015258789,
+      "previousClose": 110.43000030517578,
       "dayHigh": 111.51,
       "dayLow": 109.92,
-      "volume": 6106529,
+      "volume": 6129883,
       "source": "Yahoo Finance (chart API)"
     },
     "CADLR.OL": {
@@ -792,6 +887,32 @@
       "volume": 724417,
       "source": "Yahoo Finance (chart API)"
     },
+    "CARL-B.CO": {
+      "symbol": "CARL-B.CO",
+      "price": 1034.5,
+      "currency": "DKK",
+      "exchange": "Copenhagen",
+      "marketTime": "2026-12-23T15:59:40.000Z",
+      "marketState": null,
+      "previousClose": 1021.5,
+      "dayHigh": 1035.5,
+      "dayLow": 1022.5,
+      "volume": 141941,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "CAST.ST": {
+      "symbol": "CAST.ST",
+      "price": 141.8,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:32.000Z",
+      "marketState": null,
+      "previousClose": 140.89999389648438,
+      "dayHigh": 142.45,
+      "dayLow": 140.6,
+      "volume": 1827874,
+      "source": "Yahoo Finance (chart API)"
+    },
     "CBOE": {
       "symbol": "CBOE",
       "price": 373.1,
@@ -799,10 +920,10 @@
       "exchange": "Cboe US",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 368.1300048828125,
+      "previousClose": 371.9800109863281,
       "dayHigh": 376.999,
       "dayLow": 370.76,
-      "volume": 433074,
+      "volume": 447715,
       "source": "Yahoo Finance (chart API)"
     },
     "CBRL": {
@@ -812,7 +933,7 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 64.19000244140625,
+      "previousClose": 62.27000045776367,
       "dayHigh": 63.43,
       "dayLow": 62.05,
       "volume": 541691,
@@ -825,10 +946,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 31.09000015258789,
+      "previousClose": 30.540000915527344,
       "dayHigh": 30.87,
       "dayLow": 30.215,
-      "volume": 13258810,
+      "volume": 13618493,
       "source": "Yahoo Finance (chart API)"
     },
     "CDNS": {
@@ -838,10 +959,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 322.4100036621094,
+      "previousClose": 277.7099914550781,
       "dayHigh": 278.87,
       "dayLow": 271.77,
-      "volume": 2337623,
+      "volume": 2344967,
       "source": "Yahoo Finance (chart API)"
     },
     "CEG": {
@@ -851,10 +972,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 280.7300109863281,
+      "previousClose": 279.80999755859375,
       "dayHigh": 283.53,
       "dayLow": 277.72,
-      "volume": 2371708,
+      "volume": 2373720,
       "source": "Yahoo Finance (chart API)"
     },
     "CHECK.ST": {
@@ -890,10 +1011,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 33.2400016784668,
+      "previousClose": 33.27000045776367,
       "dayHigh": 34.03,
       "dayLow": 33.27,
-      "volume": 3915523,
+      "volume": 5592804,
       "source": "Yahoo Finance (chart API)"
     },
     "CIEN": {
@@ -903,10 +1024,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 293.55999755859375,
+      "previousClose": 271.9599914550781,
       "dayHigh": 274.85,
       "dayLow": 267.48,
-      "volume": 1804392,
+      "volume": 1809905,
       "source": "Yahoo Finance (chart API)"
     },
     "CLAS-B.ST": {
@@ -929,10 +1050,10 @@
       "exchange": "NasdaqCM",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 5.110000133514404,
+      "previousClose": 4.78000020980835,
       "dayHigh": 5,
       "dayLow": 4.67,
-      "volume": 16854070,
+      "volume": 16876435,
       "source": "Yahoo Finance (chart API)"
     },
     "CNC": {
@@ -942,10 +1063,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:09.000Z",
       "marketState": null,
-      "previousClose": 64.1500015258789,
+      "previousClose": 63.79999923706055,
       "dayHigh": 64.31,
       "dayLow": 63.21,
-      "volume": 3862882,
+      "volume": 5732018,
       "source": "Yahoo Finance (chart API)"
     },
     "COF": {
@@ -955,10 +1076,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 170.3699951171875,
+      "previousClose": 169.8800048828125,
       "dayHigh": 170.99,
       "dayLow": 168.99,
-      "volume": 2608088,
+      "volume": 3050087,
       "source": "Yahoo Finance (chart API)"
     },
     "COFFEE-B.ST": {
@@ -981,10 +1102,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 284.5400085449219,
+      "previousClose": 248.6300048828125,
       "dayHigh": 262,
       "dayLow": 239.45,
-      "volume": 6124506,
+      "volume": 6164005,
       "source": "Yahoo Finance (chart API)"
     },
     "COIN": {
@@ -994,10 +1115,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 96.83000183105469,
+      "previousClose": 97.08000183105469,
       "dayHigh": 98.44,
       "dayLow": 95.19,
-      "volume": 5641263,
+      "volume": 5664653,
       "source": "Yahoo Finance (chart API)"
     },
     "COLO-B.CO": {
@@ -1020,10 +1141,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 57.9900016784668,
+      "previousClose": 59.02000045776367,
       "dayHigh": 59.475,
       "dayLow": 58.85,
-      "volume": 1653695,
+      "volume": 2557999,
       "source": "Yahoo Finance (chart API)"
     },
     "COST": {
@@ -1033,10 +1154,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 1030.56005859375,
+      "previousClose": 1047.699951171875,
       "dayHigh": 1052.38,
       "dayLow": 1045.15,
-      "volume": 1008310,
+      "volume": 1148661,
       "source": "Yahoo Finance (chart API)"
     },
     "CRGY": {
@@ -1046,10 +1167,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 10.069999694824219,
+      "previousClose": 10.109999656677246,
       "dayHigh": 10.085,
       "dayLow": 9.794,
-      "volume": 5047987,
+      "volume": 5049014,
       "source": "Yahoo Finance (chart API)"
     },
     "CRWV": {
@@ -1059,10 +1180,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 54.86000061035156,
+      "previousClose": 52.27000045776367,
       "dayHigh": 56.26,
       "dayLow": 50.88,
-      "volume": 39706898,
+      "volume": 42827520,
       "source": "Yahoo Finance (chart API)"
     },
     "CSCO": {
@@ -1072,10 +1193,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 131.5,
+      "previousClose": 130.6199951171875,
       "dayHigh": 132.39,
       "dayLow": 129.9,
-      "volume": 24442742,
+      "volume": 39430131,
       "source": "Yahoo Finance (chart API)"
     },
     "CTM.ST": {
@@ -1098,10 +1219,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:23.000Z",
       "marketState": null,
-      "previousClose": 204.2899932861328,
+      "previousClose": 208.2899932861328,
       "dayHigh": 209.2,
       "dayLow": 206.66,
-      "volume": 4469999,
+      "volume": 4471459,
       "source": "Yahoo Finance (chart API)"
     },
     "CXW": {
@@ -1111,7 +1232,7 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 32.11000061035156,
+      "previousClose": 32.47999954223633,
       "dayHigh": 33.06,
       "dayLow": 32.585,
       "volume": 851296,
@@ -1124,10 +1245,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 82.20999908447266,
+      "previousClose": 82.29000091552734,
       "dayHigh": 83.73,
       "dayLow": 82.5,
-      "volume": 4507561,
+      "volume": 4510027,
       "source": "Yahoo Finance (chart API)"
     },
     "DE": {
@@ -1137,10 +1258,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 627.0399780273438,
+      "previousClose": 630.77001953125,
       "dayHigh": 639.5,
       "dayLow": 626.8,
-      "volume": 585776,
+      "volume": 586156,
       "source": "Yahoo Finance (chart API)"
     },
     "DELL": {
@@ -1150,10 +1271,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:04:07.000Z",
       "marketState": null,
-      "previousClose": 355.67999267578125,
+      "previousClose": 348.7200012207031,
       "dayHigh": 361,
       "dayLow": 340.34,
-      "volume": 4260648,
+      "volume": 4348530,
       "source": "Yahoo Finance (chart API)"
     },
     "DEMANT.CO": {
@@ -1189,10 +1310,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:22.000Z",
       "marketState": null,
-      "previousClose": 238.5,
+      "previousClose": 237.42999267578125,
       "dayHigh": 238.87,
       "dayLow": 235.85,
-      "volume": 1684420,
+      "volume": 1690663,
       "source": "Yahoo Finance (chart API)"
     },
     "DLB": {
@@ -1202,10 +1323,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 51.470001220703125,
+      "previousClose": 51.7400016784668,
       "dayHigh": 52.43,
       "dayLow": 50.98,
-      "volume": 1069753,
+      "volume": 1069755,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "DNB.OL": {
+      "symbol": "DNB.OL",
+      "price": 319.4,
+      "currency": "NOK",
+      "exchange": "Oslo",
+      "marketTime": "2026-12-23T15:27:14.000Z",
+      "marketState": null,
+      "previousClose": 316.20001220703125,
+      "dayHigh": 319.6,
+      "dayLow": 317.4,
+      "volume": 703791,
       "source": "Yahoo Finance (chart API)"
     },
     "DOM.ST": {
@@ -1220,6 +1354,10 @@
       "dayLow": 25.84,
       "volume": 672737,
       "source": "Yahoo Finance (chart API)"
+    },
+    "DOMETIC.ST": {
+      "symbol": "DOMETIC.ST",
+      "error": "kunde inte hämtas (alla källor gav fel)"
     },
     "DSV.CO": {
       "symbol": "DSV.CO",
@@ -1241,10 +1379,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 42.060001373291016,
+      "previousClose": 42.7400016784668,
       "dayHigh": 43.045,
       "dayLow": 42.2,
-      "volume": 7485819,
+      "volume": 11490921,
       "source": "Yahoo Finance (chart API)"
     },
     "EAST.ST": {
@@ -1325,6 +1463,32 @@
       "volume": 575776,
       "source": "Yahoo Finance (chart API)"
     },
+    "EPI-A.ST": {
+      "symbol": "EPI-A.ST",
+      "price": 239.8,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:49.000Z",
+      "marketState": null,
+      "previousClose": 235.6999969482422,
+      "dayHigh": 240.9,
+      "dayLow": 237.8,
+      "volume": 1459031,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "EPI-B.ST": {
+      "symbol": "EPI-B.ST",
+      "price": 202.4,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:50.000Z",
+      "marketState": null,
+      "previousClose": 200,
+      "dayHigh": 203.8,
+      "dayLow": 201.8,
+      "volume": 557803,
+      "source": "Yahoo Finance (chart API)"
+    },
     "EQNR.OL": {
       "symbol": "EQNR.OL",
       "price": 384.1,
@@ -1364,17 +1528,30 @@
       "volume": 5266127,
       "source": "Yahoo Finance (chart API)"
     },
+    "ESSITY-B.ST": {
+      "symbol": "ESSITY-B.ST",
+      "price": 293.3,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:49.000Z",
+      "marketState": null,
+      "previousClose": 290.70001220703125,
+      "dayHigh": 294.5,
+      "dayLow": 291,
+      "volume": 885882,
+      "source": "Yahoo Finance (chart API)"
+    },
     "ETH-USD": {
       "symbol": "ETH-USD",
-      "price": 1516.68,
+      "price": 1523.69,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-23T21:36:55.000Z",
+      "marketTime": "2026-12-24T00:52:43.000Z",
       "marketState": null,
       "previousClose": 1545.01025390625,
-      "dayHigh": 1544.7859,
-      "dayLow": 1485.0933,
-      "volume": 10277165056,
+      "dayHigh": 1531.353,
+      "dayLow": 1524.096,
+      "volume": 8497718272,
       "source": "Yahoo Finance (chart API)"
     },
     "EVCM": {
@@ -1384,7 +1561,7 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 5.96999979019165,
+      "previousClose": 5.880000114440918,
       "dayHigh": 6.05,
       "dayLow": 5.87,
       "volume": 44859,
@@ -1403,6 +1580,19 @@
       "volume": 371586,
       "source": "Yahoo Finance (chart API)"
     },
+    "FABG.ST": {
+      "symbol": "FABG.ST",
+      "price": 73.55,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:56.000Z",
+      "marketState": null,
+      "previousClose": 73,
+      "dayHigh": 74,
+      "dayLow": 72.85,
+      "volume": 150275,
+      "source": "Yahoo Finance (chart API)"
+    },
     "FITB": {
       "symbol": "FITB",
       "price": 46.88,
@@ -1410,10 +1600,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 46.689998626708984,
+      "previousClose": 46.58000183105469,
       "dayHigh": 46.92,
       "dayLow": 46.48,
-      "volume": 3656097,
+      "volume": 4111532,
       "source": "Yahoo Finance (chart API)"
     },
     "FIVE": {
@@ -1423,10 +1613,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 182.92999267578125,
+      "previousClose": 175.4499969482422,
       "dayHigh": 178,
       "dayLow": 175.32,
-      "volume": 1435983,
+      "volume": 1436397,
       "source": "Yahoo Finance (chart API)"
     },
     "FLEXQ.ST": {
@@ -1449,10 +1639,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 375,
+      "previousClose": 350.92999267578125,
       "dayHigh": 354.23,
       "dayLow": 341.845,
-      "volume": 362128,
+      "volume": 362311,
       "source": "Yahoo Finance (chart API)"
     },
     "FORTUM.HE": {
@@ -1479,6 +1669,32 @@
       "dayHigh": 504.2,
       "dayLow": 488.5,
       "volume": 693154,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "G5EN.ST": {
+      "symbol": "G5EN.ST",
+      "price": 82.9,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:34.000Z",
+      "marketState": null,
+      "previousClose": 80.80000305175781,
+      "dayHigh": 82.8,
+      "dayLow": 80,
+      "volume": 10315,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "GETI-B.ST": {
+      "symbol": "GETI-B.ST",
+      "price": 297.5,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:35.000Z",
+      "marketState": null,
+      "previousClose": 293.6000061035156,
+      "dayHigh": 297.5,
+      "dayLow": 293.5,
+      "volume": 392928,
       "source": "Yahoo Finance (chart API)"
     },
     "GGEO.ST": {
@@ -1527,10 +1743,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 290.1600036621094,
+      "previousClose": 289.9200134277344,
       "dayHigh": 290.25,
       "dayLow": 286.89,
-      "volume": 17665045,
+      "volume": 17970158,
       "source": "Yahoo Finance (chart API)"
     },
     "GRK.HE": {
@@ -1553,10 +1769,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 820.7000122070312,
+      "previousClose": 811.47998046875,
       "dayHigh": 817,
       "dayLow": 805.25,
-      "volume": 1040003,
+      "volume": 1111013,
       "source": "Yahoo Finance (chart API)"
     },
     "GSF.OL": {
@@ -1605,10 +1821,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 327.55999755859375,
+      "previousClose": 330.44000244140625,
       "dayHigh": 332.535,
       "dayLow": 329.77,
-      "volume": 2166303,
+      "volume": 2167606,
       "source": "Yahoo Finance (chart API)"
     },
     "HEALTH.HE": {
@@ -1637,6 +1853,19 @@
       "volume": 302609,
       "source": "Yahoo Finance (chart API)"
     },
+    "HEXA-B.ST": {
+      "symbol": "HEXA-B.ST",
+      "price": 108.5,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:34.000Z",
+      "marketState": null,
+      "previousClose": 107.0999984741211,
+      "dayHigh": 109.15,
+      "dayLow": 107.7,
+      "volume": 2116521,
+      "source": "Yahoo Finance (chart API)"
+    },
     "HII": {
       "symbol": "HII",
       "price": 317.3,
@@ -1644,10 +1873,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 317.9800109863281,
+      "previousClose": 317.489990234375,
       "dayHigh": 320.98,
       "dayLow": 316.35,
-      "volume": 219764,
+      "volume": 219784,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "HM-B.ST": {
+      "symbol": "HM-B.ST",
+      "price": 174.2,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:52.000Z",
+      "marketState": null,
+      "previousClose": 172.64999389648438,
+      "dayHigh": 175,
+      "dayLow": 173.15,
+      "volume": 860159,
       "source": "Yahoo Finance (chart API)"
     },
     "HMS.ST": {
@@ -1696,10 +1938,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:14.000Z",
       "marketState": null,
-      "previousClose": 48.459999084472656,
+      "previousClose": 48.529998779296875,
       "dayHigh": 50.08,
       "dayLow": 47.96,
-      "volume": 10254994,
+      "volume": 16445995,
       "source": "Yahoo Finance (chart API)"
     },
     "HPQ": {
@@ -1709,10 +1951,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 31.09000015258789,
+      "previousClose": 31.780000686645508,
       "dayHigh": 32.2,
       "dayLow": 31.505,
-      "volume": 10407419,
+      "volume": 10410824,
       "source": "Yahoo Finance (chart API)"
     },
     "HSHP.OL": {
@@ -1728,6 +1970,23 @@
       "volume": 68845,
       "source": "Yahoo Finance (chart API)"
     },
+    "HUSQ-B.ST": {
+      "symbol": "HUSQ-B.ST",
+      "price": 32.31,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:59.000Z",
+      "marketState": null,
+      "previousClose": 31.84000015258789,
+      "dayHigh": 32.45,
+      "dayLow": 32.1,
+      "volume": 790075,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "ICA.ST": {
+      "symbol": "ICA.ST",
+      "error": "kunde inte hämtas (alla källor gav fel)"
+    },
     "ILMN": {
       "symbol": "ILMN",
       "price": 231.91,
@@ -1735,10 +1994,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 237.82000732421875,
+      "previousClose": 232.47000122070312,
       "dayHigh": 234.35,
       "dayLow": 227.141,
-      "volume": 734920,
+      "volume": 737987,
       "source": "Yahoo Finance (chart API)"
     },
     "IMP-A-SDB.ST": {
@@ -1754,6 +2013,19 @@
       "volume": 56061,
       "source": "Yahoo Finance (chart API)"
     },
+    "INDT.ST": {
+      "symbol": "INDT.ST",
+      "price": 270.6,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:33.000Z",
+      "marketState": null,
+      "previousClose": 270.6000061035156,
+      "dayHigh": 273.8,
+      "dayLow": 270.8,
+      "volume": 288364,
+      "source": "Yahoo Finance (chart API)"
+    },
     "INGM": {
       "symbol": "INGM",
       "price": 27.16,
@@ -1761,7 +2033,7 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 26.950000762939453,
+      "previousClose": 26.760000228881836,
       "dayHigh": 27.19,
       "dayLow": 26.74,
       "volume": 994906,
@@ -1774,10 +2046,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 59.20000076293945,
+      "previousClose": 56.869998931884766,
       "dayHigh": 58.385,
       "dayLow": 55.36,
-      "volume": 61628641,
+      "volume": 63877111,
       "source": "Yahoo Finance (chart API)"
     },
     "INTU": {
@@ -1787,10 +2059,23 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 276.4700012207031,
+      "previousClose": 278.0199890136719,
       "dayHigh": 280.27,
       "dayLow": 275.01,
-      "volume": 2376502,
+      "volume": 2669679,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "INVE-B.ST": {
+      "symbol": "INVE-B.ST",
+      "price": 426.15,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:33.000Z",
+      "marketState": null,
+      "previousClose": 420.79998779296875,
+      "dayHigh": 428.7,
+      "dayLow": 423.45,
+      "volume": 2349567,
       "source": "Yahoo Finance (chart API)"
     },
     "IONQ": {
@@ -1800,10 +2085,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 36.22999954223633,
+      "previousClose": 32.70000076293945,
       "dayHigh": 32.55,
       "dayLow": 30.58,
-      "volume": 20312935,
+      "volume": 20621417,
       "source": "Yahoo Finance (chart API)"
     },
     "IREN": {
@@ -1813,10 +2098,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 13.5,
+      "previousClose": 12.34000015258789,
       "dayHigh": 12.7,
       "dayLow": 11.84,
-      "volume": 58564317,
+      "volume": 59106922,
       "source": "Yahoo Finance (chart API)"
     },
     "ITW": {
@@ -1826,10 +2111,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 274.7300109863281,
+      "previousClose": 275.7799987792969,
       "dayHigh": 279.14,
       "dayLow": 275.73,
-      "volume": 854847,
+      "volume": 857866,
       "source": "Yahoo Finance (chart API)"
     },
     "JEF": {
@@ -1839,10 +2124,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 42.2400016784668,
+      "previousClose": 40.529998779296875,
       "dayHigh": 40.91,
       "dayLow": 40.01,
-      "volume": 1378238,
+      "volume": 1378460,
       "source": "Yahoo Finance (chart API)"
     },
     "JHX": {
@@ -1852,10 +2137,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 24.290000915527344,
+      "previousClose": 24.280000686645508,
       "dayHigh": 24.515,
       "dayLow": 24.175,
       "volume": 7210714,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "JM.ST": {
+      "symbol": "JM.ST",
+      "price": 148.1,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:32.000Z",
+      "marketState": null,
+      "previousClose": 146.5,
+      "dayHigh": 148.9,
+      "dayLow": 145.4,
+      "volume": 189861,
       "source": "Yahoo Finance (chart API)"
     },
     "JNJ": {
@@ -1865,10 +2163,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 254.42999267578125,
+      "previousClose": 254.4199981689453,
       "dayHigh": 256.405,
       "dayLow": 254.42,
-      "volume": 4125722,
+      "volume": 4181202,
       "source": "Yahoo Finance (chart API)"
     },
     "JPM": {
@@ -1878,10 +2176,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 305.92999267578125,
+      "previousClose": 307.5,
       "dayHigh": 309.665,
       "dayLow": 307,
-      "volume": 6636661,
+      "volume": 6699495,
       "source": "Yahoo Finance (chart API)"
     },
     "KABE-B.ST": {
@@ -1930,10 +2228,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 23.540000915527344,
+      "previousClose": 23.639999389648438,
       "dayHigh": 24.02,
       "dayLow": 23.635,
-      "volume": 9051794,
+      "volume": 9061083,
       "source": "Yahoo Finance (chart API)"
     },
     "KINV-B.ST": {
@@ -1956,10 +2254,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 93.77999877929688,
+      "previousClose": 92.5999984741211,
       "dayHigh": 93.26,
       "dayLow": 91.85,
-      "volume": 2112899,
+      "volume": 2125773,
       "source": "Yahoo Finance (chart API)"
     },
     "KMB": {
@@ -1969,10 +2267,23 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 102.58999633789062,
+      "previousClose": 101.19999694824219,
       "dayHigh": 102,
       "dayLow": 101.11,
-      "volume": 4846952,
+      "volume": 4847211,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "KNEBV.HE": {
+      "symbol": "KNEBV.HE",
+      "price": 60.92,
+      "currency": "EUR",
+      "exchange": "Helsinki",
+      "marketTime": "2026-12-23T16:29:47.000Z",
+      "marketState": null,
+      "previousClose": 60.439998626708984,
+      "dayHigh": 61.32,
+      "dayLow": 60.56,
+      "volume": 296807,
       "source": "Yahoo Finance (chart API)"
     },
     "KOA.OL": {
@@ -2073,10 +2384,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:26.000Z",
       "marketState": null,
-      "previousClose": 215.67999267578125,
+      "previousClose": 216.63999938964844,
       "dayHigh": 218.34,
       "dayLow": 216.34,
-      "volume": 1368335,
+      "volume": 1466022,
       "source": "Yahoo Finance (chart API)"
     },
     "LSG.OL": {
@@ -2138,10 +2449,10 @@
       "exchange": "NasdaqCM",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 4.570000171661377,
+      "previousClose": 4.550000190734863,
       "dayHigh": 4.79,
       "dayLow": 4.47,
-      "volume": 22951314,
+      "volume": 23024555,
       "source": "Yahoo Finance (chart API)"
     },
     "MCO": {
@@ -2151,10 +2462,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:52.000Z",
       "marketState": null,
-      "previousClose": 479.1400146484375,
+      "previousClose": 481.7900085449219,
       "dayHigh": 484.88,
       "dayLow": 480.595,
-      "volume": 618021,
+      "volume": 618248,
       "source": "Yahoo Finance (chart API)"
     },
     "MDT": {
@@ -2164,10 +2475,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 92.69999694824219,
+      "previousClose": 93.0999984741211,
       "dayHigh": 93.525,
       "dayLow": 92.56,
-      "volume": 4633994,
+      "volume": 4634503,
       "source": "Yahoo Finance (chart API)"
     },
     "META": {
@@ -2177,10 +2488,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 722.489990234375,
+      "previousClose": 732.0399780273438,
       "dayHigh": 736.98,
       "dayLow": 722.78,
-      "volume": 8056750,
+      "volume": 8088818,
       "source": "Yahoo Finance (chart API)"
     },
     "MGN.OL": {
@@ -2242,10 +2553,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 174.89999389648438,
+      "previousClose": 161.52999877929688,
       "dayHigh": 164.87,
       "dayLow": 157.13,
-      "volume": 11541713,
+      "volume": 12046552,
       "source": "Yahoo Finance (chart API)"
     },
     "MS": {
@@ -2255,10 +2566,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:23.000Z",
       "marketState": null,
-      "previousClose": 168.39999389648438,
+      "previousClose": 167.2899932861328,
       "dayHigh": 168.175,
       "dayLow": 165.88,
-      "volume": 3403489,
+      "volume": 3409055,
       "source": "Yahoo Finance (chart API)"
     },
     "MSFT": {
@@ -2268,10 +2579,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 458.760009765625,
+      "previousClose": 458.9100036621094,
       "dayHigh": 460.32,
       "dayLow": 454.6,
-      "volume": 11854958,
+      "volume": 12419035,
       "source": "Yahoo Finance (chart API)"
     },
     "MSTR": {
@@ -2281,10 +2592,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 57.97999954223633,
+      "previousClose": 61.5099983215332,
       "dayHigh": 61.71,
       "dayLow": 58.443,
-      "volume": 28567498,
+      "volume": 28980167,
       "source": "Yahoo Finance (chart API)"
     },
     "MU": {
@@ -2294,10 +2605,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:01.000Z",
       "marketState": null,
-      "previousClose": 800,
+      "previousClose": 773.9199829101562,
       "dayHigh": 778.65,
       "dayLow": 755.54,
-      "volume": 23081562,
+      "volume": 23255009,
       "source": "Yahoo Finance (chart API)"
     },
     "NAPA.OL": {
@@ -2320,10 +2631,23 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 99.37000274658203,
+      "previousClose": 93.02999877929688,
       "dayHigh": 95.58,
       "dayLow": 90.715,
-      "volume": 10563071,
+      "volume": 11451871,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "NCC-B.ST": {
+      "symbol": "NCC-B.ST",
+      "price": 202.4,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:54.000Z",
+      "marketState": null,
+      "previousClose": 199.10000610351562,
+      "dayHigh": 202.6,
+      "dayLow": 198.8,
+      "volume": 173525,
       "source": "Yahoo Finance (chart API)"
     },
     "NDA-SE.ST": {
@@ -2372,10 +2696,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:04:00.000Z",
       "marketState": null,
-      "previousClose": 398,
+      "previousClose": 388.5899963378906,
       "dayHigh": 395.93,
       "dayLow": 383.78,
-      "volume": 1650108,
+      "volume": 1816650,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "NEWA-B.ST": {
+      "symbol": "NEWA-B.ST",
+      "price": 100.9,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:50.000Z",
+      "marketState": null,
+      "previousClose": 98.25,
+      "dayHigh": 101.5,
+      "dayLow": 97.95,
+      "volume": 192722,
       "source": "Yahoo Finance (chart API)"
     },
     "NFLX": {
@@ -2385,10 +2722,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 63.06999969482422,
+      "previousClose": 63.20000076293945,
       "dayHigh": 64.91,
       "dayLow": 63.4,
-      "volume": 32221825,
+      "volume": 34421082,
       "source": "Yahoo Finance (chart API)"
     },
     "NG": {
@@ -2398,10 +2735,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 5.289999961853027,
+      "previousClose": 4.940000057220459,
       "dayHigh": 5.155,
       "dayLow": 4.87,
-      "volume": 8408755,
+      "volume": 8409285,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "NHY.OL": {
+      "symbol": "NHY.OL",
+      "price": 66.7,
+      "currency": "NOK",
+      "exchange": "Oslo",
+      "marketTime": "2026-12-23T15:29:21.000Z",
+      "marketState": null,
+      "previousClose": 66.55999755859375,
+      "dayHigh": 66.7,
+      "dayLow": 66.14,
+      "volume": 2580952,
       "source": "Yahoo Finance (chart API)"
     },
     "NIBE-B.ST": {
@@ -2424,10 +2774,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 32.38999938964844,
+      "previousClose": 32.619998931884766,
       "dayHigh": 33.01,
       "dayLow": 32.32,
-      "volume": 16706411,
+      "volume": 16956951,
       "source": "Yahoo Finance (chart API)"
     },
     "NNIT.CO": {
@@ -2482,6 +2832,19 @@
       "volume": 83728,
       "source": "Yahoo Finance (chart API)"
     },
+    "NOLA-B.ST": {
+      "symbol": "NOLA-B.ST",
+      "price": 54.9,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:53.000Z",
+      "marketState": null,
+      "previousClose": 54,
+      "dayHigh": 55,
+      "dayLow": 53.4,
+      "volume": 315711,
+      "source": "Yahoo Finance (chart API)"
+    },
     "NORBT.OL": {
       "symbol": "NORBT.OL",
       "price": 190.8,
@@ -2532,10 +2895,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 265.70001220703125,
+      "previousClose": 269.42999267578125,
       "dayHigh": 275.525,
       "dayLow": 269.5,
-      "volume": 880940,
+      "volume": 881692,
       "source": "Yahoo Finance (chart API)"
     },
     "NVDA": {
@@ -2545,10 +2908,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 141.44000244140625,
+      "previousClose": 134.92999267578125,
       "dayHigh": 141.15,
       "dayLow": 133.607,
-      "volume": 194548533,
+      "volume": 196558036,
       "source": "Yahoo Finance (chart API)"
     },
     "NVO": {
@@ -2558,10 +2921,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 38.13999938964844,
+      "previousClose": 38.77000045776367,
       "dayHigh": 39.433,
       "dayLow": 39,
-      "volume": 6901186,
+      "volume": 6908529,
       "source": "Yahoo Finance (chart API)"
     },
     "NYKD.OL": {
@@ -2610,10 +2973,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:04:04.000Z",
       "marketState": null,
-      "previousClose": 120.9800033569336,
+      "previousClose": 118.05999755859375,
       "dayHigh": 118.49,
       "dayLow": 115.61,
-      "volume": 11775096,
+      "volume": 12397306,
       "source": "Yahoo Finance (chart API)"
     },
     "ORK.OL": {
@@ -2627,6 +2990,19 @@
       "dayHigh": 111.5,
       "dayLow": 110.3,
       "volume": 878235,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "ORNBV.HE": {
+      "symbol": "ORNBV.HE",
+      "price": 105.9,
+      "currency": "EUR",
+      "exchange": "Helsinki",
+      "marketTime": "2026-12-23T16:29:42.000Z",
+      "marketState": null,
+      "previousClose": 104.5,
+      "dayHigh": 106.1,
+      "dayLow": 104.3,
+      "volume": 105321,
       "source": "Yahoo Finance (chart API)"
     },
     "ORSTED.CO": {
@@ -2662,10 +3038,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 50.97999954223633,
+      "previousClose": 52.369998931884766,
       "dayHigh": 52.25,
       "dayLow": 51.64,
-      "volume": 4547020,
+      "volume": 4549930,
       "source": "Yahoo Finance (chart API)"
     },
     "PARKEN.CO": {
@@ -2688,10 +3064,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:07.000Z",
       "marketState": null,
-      "previousClose": 241.7100067138672,
+      "previousClose": 247.77999877929688,
       "dayHigh": 248.5,
       "dayLow": 242.73,
-      "volume": 609663,
+      "volume": 651324,
       "source": "Yahoo Finance (chart API)"
     },
     "PAYO": {
@@ -2701,10 +3077,10 @@
       "exchange": "NasdaqGM",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 7.210000038146973,
+      "previousClose": 7.21999979019165,
       "dayHigh": 7.23,
       "dayLow": 7.21,
-      "volume": 2020989,
+      "volume": 2383501,
       "source": "Yahoo Finance (chart API)"
     },
     "PCVX": {
@@ -2714,7 +3090,7 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 47.400001525878906,
+      "previousClose": 44.935001373291016,
       "dayHigh": 45.31,
       "dayLow": 44.08,
       "volume": 1505202,
@@ -2733,6 +3109,19 @@
       "volume": 159958,
       "source": "Yahoo Finance (chart API)"
     },
+    "PEAB-B.ST": {
+      "symbol": "PEAB-B.ST",
+      "price": 107.2,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:32.000Z",
+      "marketState": null,
+      "previousClose": 105,
+      "dayHigh": 107.5,
+      "dayLow": 105.3,
+      "volume": 286358,
+      "source": "Yahoo Finance (chart API)"
+    },
     "PECO": {
       "symbol": "PECO",
       "price": 39.67,
@@ -2740,10 +3129,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 39.33000183105469,
+      "previousClose": 39.4900016784668,
       "dayHigh": 39.76,
       "dayLow": 39.44,
-      "volume": 754207,
+      "volume": 754407,
       "source": "Yahoo Finance (chart API)"
     },
     "PEP": {
@@ -2753,10 +3142,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 136.8300018310547,
+      "previousClose": 139.2100067138672,
       "dayHigh": 140.155,
       "dayLow": 139.24,
-      "volume": 4964552,
+      "volume": 4965480,
       "source": "Yahoo Finance (chart API)"
     },
     "PG": {
@@ -2766,10 +3155,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:41.000Z",
       "marketState": null,
-      "previousClose": 173.05999755859375,
+      "previousClose": 173.94000244140625,
       "dayHigh": 175.655,
       "dayLow": 174.8,
-      "volume": 5334609,
+      "volume": 6757068,
       "source": "Yahoo Finance (chart API)"
     },
     "PLTR": {
@@ -2779,10 +3168,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 207.0399932861328,
+      "previousClose": 205.75,
       "dayHigh": 208.53,
       "dayLow": 203.33,
-      "volume": 12798554,
+      "volume": 17579355,
       "source": "Yahoo Finance (chart API)"
     },
     "PNC": {
@@ -2792,10 +3181,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 200.1699981689453,
+      "previousClose": 200.0800018310547,
       "dayHigh": 201.66,
       "dayLow": 200.18,
-      "volume": 1141940,
+      "volume": 1470715,
       "source": "Yahoo Finance (chart API)"
     },
     "PNR": {
@@ -2805,10 +3194,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 65.62999725341797,
+      "previousClose": 65.6500015258789,
       "dayHigh": 66.15,
       "dayLow": 65.4,
-      "volume": 1082070,
+      "volume": 1082073,
       "source": "Yahoo Finance (chart API)"
     },
     "PTC": {
@@ -2818,10 +3207,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 196.57000732421875,
+      "previousClose": 196.25999450683594,
       "dayHigh": 196.715,
       "dayLow": 196.32,
-      "volume": 392814,
+      "volume": 392964,
       "source": "Yahoo Finance (chart API)"
     },
     "QGEN": {
@@ -2831,7 +3220,7 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:03.000Z",
       "marketState": null,
-      "previousClose": 48.59000015258789,
+      "previousClose": 48.650001525878906,
       "dayHigh": 48.7,
       "dayLow": 48.51,
       "volume": 1132795,
@@ -2850,6 +3239,19 @@
       "volume": 6986,
       "source": "Yahoo Finance (chart API)"
     },
+    "RATO-B.ST": {
+      "symbol": "RATO-B.ST",
+      "price": 48.5,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:48.000Z",
+      "marketState": null,
+      "previousClose": 47.779998779296875,
+      "dayHigh": 48.56,
+      "dayLow": 47.92,
+      "volume": 289251,
+      "source": "Yahoo Finance (chart API)"
+    },
     "RDDT": {
       "symbol": "RDDT",
       "price": 115.46,
@@ -2857,10 +3259,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:37.000Z",
       "marketState": null,
-      "previousClose": 113.44000244140625,
+      "previousClose": 114.2300033569336,
       "dayHigh": 116.43,
       "dayLow": 113.22,
-      "volume": 2954191,
+      "volume": 2962656,
       "source": "Yahoo Finance (chart API)"
     },
     "RGTI": {
@@ -2870,10 +3272,10 @@
       "exchange": "NasdaqCM",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 12.779999732971191,
+      "previousClose": 11.390000343322754,
       "dayHigh": 11.46,
       "dayLow": 10.615,
-      "volume": 15402836,
+      "volume": 15515888,
       "source": "Yahoo Finance (chart API)"
     },
     "RHI": {
@@ -2883,10 +3285,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 35.38999938964844,
+      "previousClose": 35.06999969482422,
       "dayHigh": 35.835,
       "dayLow": 33.37,
-      "volume": 1203444,
+      "volume": 1203449,
       "source": "Yahoo Finance (chart API)"
     },
     "RHP": {
@@ -2896,7 +3298,7 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 127.31999969482422,
+      "previousClose": 129.4499969482422,
       "dayHigh": 130.565,
       "dayLow": 128.28,
       "volume": 554300,
@@ -2909,10 +3311,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 4.929999828338623,
+      "previousClose": 4.869999885559082,
       "dayHigh": 4.87,
       "dayLow": 4.73,
-      "volume": 25516197,
+      "volume": 29600774,
       "source": "Yahoo Finance (chart API)"
     },
     "RILBA.CO": {
@@ -2935,10 +3337,10 @@
       "exchange": "NasdaqCM",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 17.549999237060547,
+      "previousClose": 17.239999771118164,
       "dayHigh": 17.85,
       "dayLow": 16.9,
-      "volume": 9492601,
+      "volume": 9786572,
       "source": "Yahoo Finance (chart API)"
     },
     "RKLB": {
@@ -2948,10 +3350,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 61.119998931884766,
+      "previousClose": 56.2400016784668,
       "dayHigh": 58.46,
       "dayLow": 55.77,
-      "volume": 14007905,
+      "volume": 14072915,
       "source": "Yahoo Finance (chart API)"
     },
     "ROP": {
@@ -2961,10 +3363,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 450.67999267578125,
+      "previousClose": 452.82000732421875,
       "dayHigh": 454.21,
       "dayLow": 445.9,
-      "volume": 507783,
+      "volume": 507919,
       "source": "Yahoo Finance (chart API)"
     },
     "ROST": {
@@ -2974,10 +3376,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 196.3000030517578,
+      "previousClose": 194.5800018310547,
       "dayHigh": 196.42,
       "dayLow": 193.97,
-      "volume": 1473412,
+      "volume": 1484824,
       "source": "Yahoo Finance (chart API)"
     },
     "S": {
@@ -2987,10 +3389,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 34.04999923706055,
+      "previousClose": 34.02000045776367,
       "dayHigh": 34.592,
       "dayLow": 33.965,
-      "volume": 4976109,
+      "volume": 5061185,
       "source": "Yahoo Finance (chart API)"
     },
     "SAAB-B.ST": {
@@ -3045,6 +3447,19 @@
       "volume": 140357,
       "source": "Yahoo Finance (chart API)"
     },
+    "SAMPO.HE": {
+      "symbol": "SAMPO.HE",
+      "price": 10.515,
+      "currency": "EUR",
+      "exchange": "Helsinki",
+      "marketTime": "2026-12-23T16:29:45.000Z",
+      "marketState": null,
+      "previousClose": 10.430000305175781,
+      "dayHigh": 10.555,
+      "dayLow": 10.445,
+      "volume": 1657332,
+      "source": "Yahoo Finance (chart API)"
+    },
     "SAND.ST": {
       "symbol": "SAND.ST",
       "price": 349.9,
@@ -3056,6 +3471,19 @@
       "dayHigh": 351.4,
       "dayLow": 348.2,
       "volume": 1348235,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "SBB-B.ST": {
+      "symbol": "SBB-B.ST",
+      "price": 2.284,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:47.000Z",
+      "marketState": null,
+      "previousClose": 2.2899999618530273,
+      "dayHigh": 2.3,
+      "dayLow": 2.243,
+      "volume": 6191844,
       "source": "Yahoo Finance (chart API)"
     },
     "SCA-B.ST": {
@@ -3084,6 +3512,19 @@
       "volume": 56746,
       "source": "Yahoo Finance (chart API)"
     },
+    "SEB-A.ST": {
+      "symbol": "SEB-A.ST",
+      "price": 206.4,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:59.000Z",
+      "marketState": null,
+      "previousClose": 203.89999389648438,
+      "dayHigh": 207.2,
+      "dayLow": 205.2,
+      "volume": 1954758,
+      "source": "Yahoo Finance (chart API)"
+    },
     "SF.ST": {
       "symbol": "SF.ST",
       "price": 6.65,
@@ -3095,6 +3536,19 @@
       "dayHigh": 6.75,
       "dayLow": 6.355,
       "volume": 1745506,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "SHB-A.ST": {
+      "symbol": "SHB-A.ST",
+      "price": 158.05,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:57.000Z",
+      "marketState": null,
+      "previousClose": 157.39999389648438,
+      "dayHigh": 158.7,
+      "dayLow": 157.55,
+      "volume": 3066168,
       "source": "Yahoo Finance (chart API)"
     },
     "SINCH.ST": {
@@ -3117,10 +3571,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 110.91000366210938,
+      "previousClose": 109.30999755859375,
       "dayHigh": 110.6,
       "dayLow": 108.75,
-      "volume": 472243,
+      "volume": 472248,
       "source": "Yahoo Finance (chart API)"
     },
     "SKA-B.ST": {
@@ -3156,10 +3610,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 131.3699951171875,
+      "previousClose": 125.33999633789062,
       "dayHigh": 128.05,
       "dayLow": 122.74,
-      "volume": 8445285,
+      "volume": 8582017,
       "source": "Yahoo Finance (chart API)"
     },
     "SMCI": {
@@ -3169,10 +3623,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 26.450000762939453,
+      "previousClose": 25.979999542236328,
       "dayHigh": 27.505,
       "dayLow": 25.765,
-      "volume": 22126913,
+      "volume": 22919900,
       "source": "Yahoo Finance (chart API)"
     },
     "SNDK": {
@@ -3182,10 +3636,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 91.8499984741211,
+      "previousClose": 86.33999633789062,
       "dayHigh": 87.91,
       "dayLow": 84.16,
-      "volume": 59146415,
+      "volume": 66918860,
       "source": "Yahoo Finance (chart API)"
     },
     "SOBI.ST": {
@@ -3208,10 +3662,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 13.0600004196167,
+      "previousClose": 12.979999542236328,
       "dayHigh": 13.32,
       "dayLow": 12.83,
-      "volume": 41168001,
+      "volume": 45438900,
       "source": "Yahoo Finance (chart API)"
     },
     "SPXC": {
@@ -3221,10 +3675,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 159.5800018310547,
+      "previousClose": 157.69000244140625,
       "dayHigh": 159.992,
       "dayLow": 156.834,
-      "volume": 524088,
+      "volume": 524089,
       "source": "Yahoo Finance (chart API)"
     },
     "SPY": {
@@ -3234,10 +3688,10 @@
       "exchange": "NYSEArca",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 731.47998046875,
+      "previousClose": 728.7000122070312,
       "dayHigh": 734.81,
       "dayLow": 726.95,
-      "volume": 32368488,
+      "volume": 33736708,
       "source": "Yahoo Finance (chart API)"
     },
     "SSH1V.HE": {
@@ -3266,6 +3720,32 @@
       "volume": 1995275,
       "source": "Yahoo Finance (chart API)"
     },
+    "STERV.HE": {
+      "symbol": "STERV.HE",
+      "price": 8.64,
+      "currency": "EUR",
+      "exchange": "Helsinki",
+      "marketTime": "2026-12-23T16:29:39.000Z",
+      "marketState": null,
+      "previousClose": 8.515999794006348,
+      "dayHigh": 8.67,
+      "dayLow": 8.544,
+      "volume": 1346073,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "STIL.ST": {
+      "symbol": "STIL.ST",
+      "price": 250,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:53.000Z",
+      "marketState": null,
+      "previousClose": 255,
+      "dayHigh": 252.5,
+      "dayLow": 245,
+      "volume": 22972,
+      "source": "Yahoo Finance (chart API)"
+    },
     "SUBC.OL": {
       "symbol": "SUBC.OL",
       "price": 402.4,
@@ -3277,6 +3757,19 @@
       "dayHigh": 402.4,
       "dayLow": 396.6,
       "volume": 162413,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "SWEC-B.ST": {
+      "symbol": "SWEC-B.ST",
+      "price": 149.5,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:37.000Z",
+      "marketState": null,
+      "previousClose": 149.1999969482422,
+      "dayHigh": 150.2,
+      "dayLow": 148.8,
+      "volume": 159263,
       "source": "Yahoo Finance (chart API)"
     },
     "SWED-A.ST": {
@@ -3299,10 +3792,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 117.70999908447266,
+      "previousClose": 117.5999984741211,
       "dayHigh": 117.58,
       "dayLow": 117.155,
-      "volume": 548621,
+      "volume": 549024,
       "source": "Yahoo Finance (chart API)"
     },
     "SYSR.ST": {
@@ -3338,10 +3831,49 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 129.5500030517578,
+      "previousClose": 127.43000030517578,
       "dayHigh": 127.51,
       "dayLow": 124.24,
-      "volume": 1740471,
+      "volume": 1741167,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "TEL.OL": {
+      "symbol": "TEL.OL",
+      "price": 139.5,
+      "currency": "NOK",
+      "exchange": "Oslo",
+      "marketTime": "2026-12-23T15:25:04.000Z",
+      "marketState": null,
+      "previousClose": 138.10000610351562,
+      "dayHigh": 139.5,
+      "dayLow": 138.8,
+      "volume": 1261572,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "TEL2-B.ST": {
+      "symbol": "TEL2-B.ST",
+      "price": 171.1,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:42.000Z",
+      "marketState": null,
+      "previousClose": 170.1999969482422,
+      "dayHigh": 172.15,
+      "dayLow": 170.8,
+      "volume": 1336840,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "TELIA.ST": {
+      "symbol": "TELIA.ST",
+      "price": 53.48,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:51.000Z",
+      "marketState": null,
+      "previousClose": 52.84000015258789,
+      "dayHigh": 53.6,
+      "dayLow": 52.94,
+      "volume": 5828603,
       "source": "Yahoo Finance (chart API)"
     },
     "TEVA": {
@@ -3351,10 +3883,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 39.70000076293945,
+      "previousClose": 40.86000061035156,
       "dayHigh": 41.49,
       "dayLow": 40.32,
-      "volume": 4977023,
+      "volume": 4978847,
       "source": "Yahoo Finance (chart API)"
     },
     "TGT": {
@@ -3364,10 +3896,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:55.000Z",
       "marketState": null,
-      "previousClose": 159.19000244140625,
+      "previousClose": 160.63999938964844,
       "dayHigh": 161.29,
       "dayLow": 158.88,
-      "volume": 3105798,
+      "volume": 3567058,
       "source": "Yahoo Finance (chart API)"
     },
     "THULE.ST": {
@@ -3390,10 +3922,23 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 8.84000015258789,
+      "previousClose": 8.739999771118164,
       "dayHigh": 8.67,
       "dayLow": 8.565,
       "volume": 207257,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "TREL-B.ST": {
+      "symbol": "TREL-B.ST",
+      "price": 490,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:35.000Z",
+      "marketState": null,
+      "previousClose": 486.3999938964844,
+      "dayHigh": 492.6,
+      "dayLow": 488.6,
+      "volume": 194550,
       "source": "Yahoo Finance (chart API)"
     },
     "TRMD-A.CO": {
@@ -3422,6 +3967,19 @@
       "volume": 907500,
       "source": "Yahoo Finance (chart API)"
     },
+    "TRYG.CO": {
+      "symbol": "TRYG.CO",
+      "price": 175,
+      "currency": "DKK",
+      "exchange": "Copenhagen",
+      "marketTime": "2026-12-23T15:59:38.000Z",
+      "marketState": null,
+      "previousClose": 174.39999389648438,
+      "dayHigh": 175.9,
+      "dayLow": 173.9,
+      "volume": 317459,
+      "source": "Yahoo Finance (chart API)"
+    },
     "TSLA": {
       "symbol": "TSLA",
       "price": 394.02,
@@ -3429,10 +3987,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 391.5400085449219,
+      "previousClose": 392.1600036621094,
       "dayHigh": 394.97,
       "dayLow": 385.18,
-      "volume": 20673343,
+      "volume": 20768537,
       "source": "Yahoo Finance (chart API)"
     },
     "TSM": {
@@ -3442,10 +4000,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 358.0400085449219,
+      "previousClose": 347.0899963378906,
       "dayHigh": 350.345,
       "dayLow": 338.97,
-      "volume": 7329269,
+      "volume": 8077896,
       "source": "Yahoo Finance (chart API)"
     },
     "TSN": {
@@ -3455,10 +4013,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 62.220001220703125,
+      "previousClose": 62.25,
       "dayHigh": 63.432,
       "dayLow": 62.425,
-      "volume": 2429180,
+      "volume": 2431057,
       "source": "Yahoo Finance (chart API)"
     },
     "U": {
@@ -3468,10 +4026,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 54.130001068115234,
+      "previousClose": 51.5,
       "dayHigh": 52.52,
       "dayLow": 50.47,
-      "volume": 6771130,
+      "volume": 6783910,
       "source": "Yahoo Finance (chart API)"
     },
     "UNH": {
@@ -3481,10 +4039,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 348.7300109863281,
+      "previousClose": 344.1099853515625,
       "dayHigh": 349.115,
       "dayLow": 343.517,
-      "volume": 3153820,
+      "volume": 3441771,
       "source": "Yahoo Finance (chart API)"
     },
     "UPM.HE": {
@@ -3507,22 +4065,22 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 52.619998931884766,
+      "previousClose": 52.720001220703125,
       "dayHigh": 53.03,
       "dayLow": 52.63,
-      "volume": 5310245,
+      "volume": 5363731,
       "source": "Yahoo Finance (chart API)"
     },
     "USDSEK=X": {
       "symbol": "USDSEK=X",
-      "price": 10.507,
+      "price": 10.5077,
       "currency": "SEK",
       "exchange": "CCY",
-      "marketTime": "2026-12-23T21:37:58.000Z",
+      "marketTime": "2026-12-24T00:53:51.000Z",
       "marketState": null,
-      "previousClose": 10.498270034790039,
-      "dayHigh": 10.5517,
-      "dayLow": 10.4958,
+      "previousClose": 10.507089614868164,
+      "dayHigh": 10.5127,
+      "dayLow": 10.4839,
       "volume": 0,
       "source": "Yahoo Finance (chart API)"
     },
@@ -3533,10 +4091,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 561.0599975585938,
+      "previousClose": 556.3400268554688,
       "dayHigh": 564.12,
       "dayLow": 556.57,
-      "volume": 132283,
+      "volume": 366000,
       "source": "Yahoo Finance (chart API)"
     },
     "VITR.ST": {
@@ -3559,10 +4117,10 @@
       "exchange": "NasdaqGM",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 5.059999942779541,
+      "previousClose": 5.170000076293945,
       "dayHigh": 5.29,
       "dayLow": 5.02,
-      "volume": 2679017,
+      "volume": 2679984,
       "source": "Yahoo Finance (chart API)"
     },
     "VOLCAR-B.ST": {
@@ -3576,6 +4134,19 @@
       "dayHigh": 9.624,
       "dayLow": 9.368,
       "volume": 6064695,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "VOLV-B.ST": {
+      "symbol": "VOLV-B.ST",
+      "price": 353.2,
+      "currency": "SEK",
+      "exchange": "Stockholm",
+      "marketTime": "2026-12-23T16:29:47.000Z",
+      "marketState": null,
+      "previousClose": 348,
+      "dayHigh": 354.9,
+      "dayLow": 349.9,
+      "volume": 2509320,
       "source": "Yahoo Finance (chart API)"
     },
     "VOW.OL": {
@@ -3611,10 +4182,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 195.0800018310547,
+      "previousClose": 181.7100067138672,
       "dayHigh": 186.97,
       "dayLow": 177.82,
-      "volume": 3584620,
+      "volume": 3593800,
       "source": "Yahoo Finance (chart API)"
     },
     "VST": {
@@ -3624,10 +4195,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 148.89999389648438,
+      "previousClose": 148.22000122070312,
       "dayHigh": 151.73,
       "dayLow": 147.5,
-      "volume": 3091736,
+      "volume": 3098143,
       "source": "Yahoo Finance (chart API)"
     },
     "VWS.CO": {
@@ -3650,10 +4221,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 50.18000030517578,
+      "previousClose": 50.40999984741211,
       "dayHigh": 51.05,
       "dayLow": 50.535,
-      "volume": 12354253,
+      "volume": 12592401,
       "source": "Yahoo Finance (chart API)"
     },
     "WAB": {
@@ -3663,10 +4234,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:01:26.000Z",
       "marketState": null,
-      "previousClose": 284.1499938964844,
+      "previousClose": 285.0899963378906,
       "dayHigh": 289.51,
       "dayLow": 285.11,
-      "volume": 487882,
+      "volume": 716627,
       "source": "Yahoo Finance (chart API)"
     },
     "WBD": {
@@ -3689,10 +4260,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 165.42999267578125,
+      "previousClose": 165.3000030517578,
       "dayHigh": 165.43,
       "dayLow": 161.84,
-      "volume": 1689771,
+      "volume": 1690153,
       "source": "Yahoo Finance (chart API)"
     },
     "WFC": {
@@ -3702,10 +4273,10 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:02:45.000Z",
       "marketState": null,
-      "previousClose": 78.25,
+      "previousClose": 78.30000305175781,
       "dayHigh": 79.555,
       "dayLow": 78.17,
-      "volume": 11010236,
+      "volume": 12511219,
       "source": "Yahoo Finance (chart API)"
     },
     "WMT": {
@@ -3715,10 +4286,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 121.66000366210938,
+      "previousClose": 122.94000244140625,
       "dayHigh": 123.5,
       "dayLow": 122.64,
-      "volume": 13957159,
+      "volume": 20537459,
       "source": "Yahoo Finance (chart API)"
     },
     "WOR": {
@@ -3728,10 +4299,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:02.000Z",
       "marketState": null,
-      "previousClose": 66.61000061035156,
+      "previousClose": 66.19000244140625,
       "dayHigh": 67.19,
       "dayLow": 65.95,
       "volume": 175023,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "WRT1V.HE": {
+      "symbol": "WRT1V.HE",
+      "price": 26.8,
+      "currency": "EUR",
+      "exchange": "Helsinki",
+      "marketTime": "2026-12-23T16:29:56.000Z",
+      "marketState": null,
+      "previousClose": 26.399999618530273,
+      "dayHigh": 26.91,
+      "dayLow": 26.56,
+      "volume": 439036,
       "source": "Yahoo Finance (chart API)"
     },
     "XACT-OMXS30.ST": {
@@ -3767,10 +4351,23 @@
       "exchange": "NYSE",
       "marketTime": "2026-12-23T21:00:55.000Z",
       "marketState": null,
-      "previousClose": 155.89999389648438,
+      "previousClose": 158.6699981689453,
       "dayHigh": 159.61,
       "dayLow": 157.295,
-      "volume": 8766363,
+      "volume": 8769054,
+      "source": "Yahoo Finance (chart API)"
+    },
+    "YAR.OL": {
+      "symbol": "YAR.OL",
+      "price": 404.6,
+      "currency": "NOK",
+      "exchange": "Oslo",
+      "marketTime": "2026-12-23T15:29:46.000Z",
+      "marketState": null,
+      "previousClose": 403.6000061035156,
+      "dayHigh": 406.3,
+      "dayLow": 400.5,
+      "volume": 336609,
       "source": "Yahoo Finance (chart API)"
     },
     "ZEAL.CO": {
@@ -3793,10 +4390,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 87.75,
+      "previousClose": 87.83000183105469,
       "dayHigh": 88.87,
       "dayLow": 87.25,
-      "volume": 1736794,
+      "volume": 1737728,
       "source": "Yahoo Finance (chart API)"
     },
     "ZS": {
@@ -3806,10 +4403,10 @@
       "exchange": "NasdaqGS",
       "marketTime": "2026-12-23T21:00:00.000Z",
       "marketState": null,
-      "previousClose": 286.19000244140625,
+      "previousClose": 282.739990234375,
       "dayHigh": 288.13,
       "dayLow": 280.91,
-      "volume": 799309,
+      "volume": 836369,
       "source": "Yahoo Finance (chart API)"
     },
     "^GSPC": {
@@ -3819,7 +4416,7 @@
       "exchange": "SNP",
       "marketTime": "2026-12-23T21:31:24.000Z",
       "marketState": null,
-      "previousClose": 7349.16015625,
+      "previousClose": 7318.06982421875,
       "dayHigh": 7380.31,
       "dayLow": 7301.82,
       "volume": 2125244000,
@@ -3830,12 +4427,12 @@
       "price": 25028.963,
       "currency": "USD",
       "exchange": "Nasdaq GIDS",
-      "marketTime": "2026-12-23T21:38:06.000Z",
+      "marketTime": "2026-12-23T22:15:59.000Z",
       "marketState": null,
-      "previousClose": 25017.279296875,
+      "previousClose": 24745.98046875,
       "dayHigh": 25039.291,
       "dayLow": 24659.3,
-      "volume": 6449912000,
+      "volume": 6637260000,
       "source": "Yahoo Finance (chart API)"
     },
     "^OMX": {
@@ -3845,7 +4442,7 @@
       "exchange": "Stockholm",
       "marketTime": "2026-12-23T16:35:00.000Z",
       "marketState": null,
-      "previousClose": 3303.510009765625,
+      "previousClose": 3319.449951171875,
       "dayHigh": 3378.4526,
       "dayLow": 3345.5732,
       "volume": 0,
