@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T12:19:33.663Z",
+ "generatedAt": "2026-12-25T19:21:00.609Z",
  "feeds": {
   "globenewswire": "HTTP 403 – båda försöken (0.0 s)",
   "globenewswire-earnings": "HTTP 403 – båda försöken (0.0 s)",
@@ -8,7 +8,7 @@
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 831,
+ "count": 834,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-12-14",
@@ -17,7 +17,7 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2026-12-25": 12,
+   "2026-12-25": 15,
    "2026-12-24": 60,
    "2026-12-23": 90,
    "2026-12-22": 90,
@@ -29,7 +29,7 @@
    "2026-12-14": 106
   },
   "perSource": {
-   "prnewswire": 240,
+   "prnewswire": 243,
    "mfn": 274,
    "sec-8k": 240,
    "fed-press": 4,
@@ -38,6 +38,24 @@
   }
  },
  "items": [
+  {
+   "t": "Waterdrop Filter Partners with Ronald McDonald House® Southern California to Support Families of Children Receiving Medical Care",
+   "u": "https://www.prnewswire.com/news-releases/waterdrop-filter-partners-with-ronald-mcdonald-house-southern-california-to-support-families-of-children-receiving-medical-care-302974980.html",
+   "d": "2026-12-25T17:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Chongqing's Mountain Bounty: From Local Farms to the World",
+   "u": "https://www.prnewswire.com/news-releases/chongqings-mountain-bounty-from-local-farms-to-the-world-302974994.html",
+   "d": "2026-12-25T15:09:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Tax Lures and Fake Alerts Surge After New Year's: Guard Your Data With SpyHunter",
+   "u": "https://www.prnewswire.com/news-releases/tax-lures-and-fake-alerts-surge-after-new-years-guard-your-data-with-spyhunter-302974600.html",
+   "d": "2026-12-25T13:23:00.000Z",
+   "src": "prnewswire"
+  },
   {
    "t": "Applied Aerospace & Defense, Inc. (NYSE: AADX) IPO Investors: Class Action Lawsuit Filed - Lead Plaintiff Deadline February 22, 2027 - Contact Bronstein, Gewirtz & Grossman",
    "u": "https://www.prnewswire.com/news-releases/applied-aerospace--defense-inc-nyse-aadx-ipo-investors-class-action-lawsuit-filed--lead-plaintiff-deadline-february-22-2027--contact-bronstein-gewirtz--grossman-302974520.html",
