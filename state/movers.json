@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T12:02:19.330Z",
+ "generatedAt": "2026-12-26T13:00:08.698Z",
  "note": "Breddad rörelsedetektion för miss-retrons STEG 1. Rörelsen har REDAN inträffat – detta är bevakningsunderlag, inte köpsignaler.",
  "universeCount": 110,
  "okCount": 107,
@@ -13,54 +13,78 @@
   "dayPct": 6,
   "sessionsWeek": 5
  },
- "asOf": "2026-12-18",
+ "asOf": "2026-12-23",
  "movers": [
   {
    "symbol": "CTM.ST",
-   "lastClose": 2.575,
-   "lastDate": "2026-12-18",
-   "weekPct": -20.28,
-   "dayPct": 1.18,
+   "lastClose": 2.02,
+   "lastDate": "2026-12-23",
+   "weekPct": -22.75,
+   "dayPct": 1,
    "trigger": "vecka"
   },
   {
-   "symbol": "JM.ST",
-   "lastClose": 138.2,
-   "lastDate": "2026-12-18",
-   "weekPct": 11.54,
-   "dayPct": -0.43,
+   "symbol": "HNSA.ST",
+   "lastClose": 29.18,
+   "lastDate": "2026-12-23",
+   "weekPct": -16.96,
+   "dayPct": -3.63,
    "trigger": "vecka"
   },
   {
-   "symbol": "STAR-B.ST",
-   "lastClose": 0.0762,
-   "lastDate": "2026-12-18",
-   "weekPct": -11.4,
-   "dayPct": -1.93,
+   "symbol": "ALLEI.ST",
+   "lastClose": 99.55,
+   "lastDate": "2026-12-23",
+   "weekPct": 16.91,
+   "dayPct": 1.43,
+   "trigger": "vecka"
+  },
+  {
+   "symbol": "FRO.OL",
+   "lastClose": 496.1,
+   "lastDate": "2026-12-23",
+   "weekPct": 15.59,
+   "dayPct": 0.53,
+   "trigger": "vecka"
+  },
+  {
+   "symbol": "DOM.ST",
+   "lastClose": 25.92,
+   "lastDate": "2026-12-23",
+   "weekPct": 12.21,
+   "dayPct": -0.31,
+   "trigger": "vecka"
+  },
+  {
+   "symbol": "BOOZT.ST",
+   "lastClose": 189,
+   "lastDate": "2026-12-23",
+   "weekPct": 11.9,
+   "dayPct": 0.37,
    "trigger": "vecka"
   },
   {
    "symbol": "NOKIA.HE",
-   "lastClose": 7.696,
-   "lastDate": "2026-12-18",
-   "weekPct": 9.41,
-   "dayPct": 1.58,
+   "lastClose": 7.746,
+   "lastDate": "2026-12-23",
+   "weekPct": 9.69,
+   "dayPct": 1.76,
    "trigger": "vecka"
   },
   {
-   "symbol": "TRUE-B.ST",
-   "lastClose": 31.31,
-   "lastDate": "2026-12-18",
-   "weekPct": 8.53,
-   "dayPct": 2.59,
+   "symbol": "MAERSK-B.CO",
+   "lastClose": 21780,
+   "lastDate": "2026-12-23",
+   "weekPct": 8.14,
+   "dayPct": 0.74,
    "trigger": "vecka"
   },
   {
-   "symbol": "DEMANT.CO",
-   "lastClose": 405.4,
-   "lastDate": "2026-12-18",
-   "weekPct": 8.11,
-   "dayPct": 2.48,
+   "symbol": "AKRBP.OL",
+   "lastClose": 311.1,
+   "lastDate": "2026-12-23",
+   "weekPct": 8.02,
+   "dayPct": -0.83,
    "trigger": "vecka"
   }
  ]
