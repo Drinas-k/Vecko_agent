@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T00:33:57.681Z",
+  "generatedAt": "2026-12-28T14:08:07.155Z",
   "schemaVersion": "2026-08-04-earnings",
   "source": "Yahoo Finance quoteSummary/calendarEvents",
   "horizonDays": 10,
@@ -22,7 +22,7 @@
       "epsLow": 0.79629,
       "epsHigh": 0.94,
       "revenueConsensus": 2126489700,
-      "tradingDaysAway": 8
+      "tradingDaysAway": 7
     },
     {
       "symbol": "APLD",
@@ -32,7 +32,7 @@
       "epsLow": -0.4,
       "epsHigh": -0.14,
       "revenueConsensus": 165194460,
-      "tradingDaysAway": 9
+      "tradingDaysAway": 8
     }
   ],
   "all": [
@@ -244,15 +244,6 @@
       "revenueConsensus": 471664000
     },
     {
-      "symbol": "BKR",
-      "date": "2027-01-25",
-      "isEstimate": true,
-      "epsConsensus": 0.67364,
-      "epsLow": 0.59911,
-      "epsHigh": 0.77,
-      "revenueConsensus": 8297021409
-    },
-    {
       "symbol": "BA",
       "date": "2027-01-26",
       "isEstimate": true,
@@ -296,6 +287,15 @@
       "epsLow": 5.79,
       "epsHigh": 6.05,
       "revenueConsensus": 2191405610
+    },
+    {
+      "symbol": "BKR",
+      "date": "2027-01-27",
+      "isEstimate": false,
+      "epsConsensus": 0.67364,
+      "epsLow": 0.59911,
+      "epsHigh": 0.77,
+      "revenueConsensus": 8297021409
     },
     {
       "symbol": "DHR",

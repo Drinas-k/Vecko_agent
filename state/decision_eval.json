@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T20:38:10.106Z",
+ "generatedAt": "2026-12-28T14:10:21.256Z",
  "horizons": [
   5,
   20
@@ -217,11 +217,11 @@
   },
   "20": {
    "all": {
-    "n": 1238,
-    "meanAlphaPct": 1.07,
+    "n": 1241,
+    "meanAlphaPct": 1.04,
     "medianAlphaPct": 1.07,
-    "meanPct": 0.44,
-    "beatIndexPct": 54.52
+    "meanPct": 0.43,
+    "beatIndexPct": 54.55
    },
    "byAction": {
     "KÖP": {
@@ -239,11 +239,11 @@
      "beatIndexPct": 78.57
     },
     "BEHÅLL": {
-     "n": 80,
-     "meanAlphaPct": -0.79,
-     "medianAlphaPct": 1.35,
-     "meanPct": -1.11,
-     "beatIndexPct": 57.5
+     "n": 83,
+     "meanAlphaPct": -1.07,
+     "medianAlphaPct": 1.58,
+     "meanPct": -1.25,
+     "beatIndexPct": 57.83
     },
     "AVVAKTA": {
      "n": 1120,
@@ -255,11 +255,11 @@
    },
    "byBook": {
     "nordic": {
-     "n": 640,
-     "meanAlphaPct": 1.16,
-     "medianAlphaPct": 1.1,
-     "meanPct": 1.23,
-     "beatIndexPct": 56.25
+     "n": 643,
+     "meanAlphaPct": 1.11,
+     "medianAlphaPct": 1.12,
+     "meanPct": 1.2,
+     "beatIndexPct": 56.3
     },
     "us": {
      "n": 598,
@@ -271,11 +271,11 @@
    },
    "byCatalyst": {
     "earnings": {
-     "n": 413,
-     "meanAlphaPct": 1.94,
-     "medianAlphaPct": 1.85,
-     "meanPct": 0.81,
-     "beatIndexPct": 58.11
+     "n": 416,
+     "meanAlphaPct": 1.86,
+     "medianAlphaPct": 1.87,
+     "meanPct": 0.77,
+     "beatIndexPct": 58.17
     },
     "macro": {
      "n": 63,
@@ -363,44 +363,44 @@
     "clusterCaveat": "vilar på 4 oberoende mätfönster av 8 — behandla som riktning, inte som svar"
    },
    "clustered": {
-    "n": 1238,
-    "nDates": 86,
+    "n": 1241,
+    "nDates": 87,
     "effectiveN": 5,
-    "meanAlphaPct": 1.07,
-    "clusterMeanAlphaPct": 1.65,
+    "meanAlphaPct": 1.04,
+    "clusterMeanAlphaPct": 1.53,
     "medianAlphaPct": 1.07,
-    "beatIndexPct": 54.52,
+    "beatIndexPct": 54.55,
     "insufficient": true,
     "need": 3,
-    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1238 är inte oberoende observationer"
+    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1241 är inte oberoende observationer"
    },
    "poolAlpha": {
     "horizon": 20,
-    "n": 1238,
-    "nDates": 86,
+    "n": 1241,
+    "nDates": 87,
     "effectiveN": 5,
-    "meanAlphaPct": 1.07,
-    "clusterMeanAlphaPct": 1.65,
+    "meanAlphaPct": 1.04,
+    "clusterMeanAlphaPct": 1.53,
     "medianAlphaPct": 1.07,
-    "beatIndexPct": 54.52,
+    "beatIndexPct": 54.55,
     "insufficient": true,
     "need": 3,
-    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1238 är inte oberoende observationer",
+    "reason": "för få oberoende mätfönster (5 av 8); radantalet 1241 är inte oberoende observationer",
     "verdict": "för tidigt att uttala sig"
    },
    "holdRule": {
     "horizon": 20,
     "held": {
-     "n": 80,
-     "nDates": 46,
+     "n": 83,
+     "nDates": 47,
      "effectiveN": 4,
-     "meanAlphaPct": -0.79,
-     "clusterMeanAlphaPct": -0.33,
-     "medianAlphaPct": 1.35,
-     "beatIndexPct": 57.5,
+     "meanAlphaPct": -1.07,
+     "clusterMeanAlphaPct": -0.51,
+     "medianAlphaPct": 1.58,
+     "beatIndexPct": 57.83,
      "insufficient": true,
      "need": 4,
-     "reason": "för få oberoende mätfönster (4 av 8); radantalet 80 är inte oberoende observationer"
+     "reason": "för få oberoende mätfönster (4 av 8); radantalet 83 är inte oberoende observationer"
     },
     "pool": {
      "n": 1120,
@@ -29026,6 +29026,12 @@
      "benchPct": 3.42,
      "alphaPct": 4.66,
      "toDate": "2026-12-03"
+    },
+    "20": {
+     "pct": 13.43,
+     "benchPct": 3.55,
+     "alphaPct": 9.88,
+     "toDate": "2026-12-28"
     }
    }
   },
@@ -29043,6 +29049,12 @@
      "benchPct": 3.42,
      "alphaPct": -3.07,
      "toDate": "2026-12-03"
+    },
+    "20": {
+     "pct": 12.59,
+     "benchPct": 3.55,
+     "alphaPct": 9.04,
+     "toDate": "2026-12-28"
     }
    }
   },
@@ -29060,6 +29072,12 @@
      "benchPct": 3.42,
      "alphaPct": 4.02,
      "toDate": "2026-12-03"
+    },
+    "20": {
+     "pct": -41.14,
+     "benchPct": 3.55,
+     "alphaPct": -44.69,
+     "toDate": "2026-12-28"
     }
    }
   },
