@@ -1,14 +1,14 @@
 {
- "generatedAt": "2026-12-29T00:13:20.125Z",
+ "generatedAt": "2026-12-29T13:38:05.988Z",
  "feeds": {
-  "globenewswire": "HTTP 403 – båda försöken (0.1 s)",
+  "globenewswire": "HTTP 403 – båda försöken (0.0 s)",
   "globenewswire-earnings": "HTTP 403 – båda försöken (0.0 s)",
   "prnewswire": "20 poster",
   "mfn": "48 poster",
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 746,
+ "count": 810,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-12-15",
@@ -17,7 +17,7 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2026-12-29": 1,
+   "2026-12-29": 69,
    "2026-12-28": 90,
    "2026-12-25": 16,
    "2026-12-24": 60,
@@ -27,23 +27,437 @@
    "2026-12-18": 90,
    "2026-12-17": 93,
    "2026-12-16": 119,
-   "2026-12-15": 6
+   "2026-12-15": 2
   },
   "perSource": {
-   "prnewswire": 255,
-   "mfn": 246,
-   "sec-8k": 210,
+   "mfn": 274,
+   "prnewswire": 275,
+   "sec-8k": 228,
    "fed-press": 4,
-   "globenewswire": 25,
+   "globenewswire": 23,
    "globenewswire-earnings": 6
   }
  },
  "items": [
   {
+   "t": "Børsmeddelelse nr. 23 2026, Finanskalender 2027",
+   "u": "https://mfn.se/nir/a/ennogie-solar-group/borsmeddelelse-nr-23-2026-finanskalender-2027-ab5b649a",
+   "d": "2026-12-29T13:37:09.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Supply Maverick Launches Exclusive Discount Program for Military and First Responders",
+   "u": "https://www.prnewswire.com/news-releases/supply-maverick-launches-exclusive-discount-program-for-military-and-first-responders-302975339.html",
+   "d": "2026-12-29T13:37:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Climate Change Data Published for 4.3 Million Vineyards: Here Is How Much Temperatures Will Rise by 2050",
+   "u": "https://www.prnewswire.com/news-releases/climate-change-data-published-for-4-3-million-vineyards-here-is-how-much-temperatures-will-rise-by-2050--302975577.html",
+   "d": "2026-12-29T13:37:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "3M to showcase the materials science driving advances in AI infrastructure, vehicles, devices and space technology at CES 2027",
+   "u": "https://www.prnewswire.com/news-releases/3m-to-showcase-the-materials-science-driving-advances-in-ai-infrastructure-vehicles-devices-and-space-technology-at-ces-2027-302975806.html",
+   "d": "2026-12-29T13:35:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Beyond Gastric Cancer: Signet's SIGX1094, First Clinical Candidate from Its Organoid+AI Collaboration with XtalPi, Shows Early Ovarian Cancer Activity as Lung Cancer Combination Trial Gains Phase 2/3 Clearance",
+   "u": "https://www.prnewswire.com/news-releases/beyond-gastric-cancer-signets-sigx1094-first-clinical-candidate-from-its-organoidai-collaboration-with-xtalpi-shows-early-ovarian-cancer-activity-as-lung-cancer-combination-trial-gains-phase-23-clearance-302975838.html",
+   "d": "2026-12-29T13:35:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Scana ASA: Notice of Extraordinary General Meeting 2027",
+   "u": "https://mfn.se/ob/a/scana/scana-asa-notice-of-extraordinary-general-meeting-2027-709e8e9c",
+   "d": "2026-12-29T13:34:24.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Scana ASA: Innkalling til ekstraordinær generalforsamling 2027",
+   "u": "https://mfn.se/ob/a/scana/scana-asa-innkalling-til-ekstraordinaer-generalforsamling-2027-4545a094",
+   "d": "2026-12-29T13:34:24.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "EMEET Debuts PIXY Cameraman, the World's First Omnidirectional Mobile Robotic AI Cameraman, at CES 2027",
+   "u": "https://www.prnewswire.com/news-releases/emeet-debuts-pixy-cameraman-the-worlds-first-omnidirectional-mobile-robotic-ai-cameraman-at-ces-2027-302975335.html",
+   "d": "2026-12-29T13:34:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Simo Redefines the AI Experience by Combining Artificial Intelligence, Productivity, Communication and Digital Security",
+   "u": "https://www.prnewswire.com/news-releases/simo-redefines-the-ai-experience-by-combining-artificial-intelligence-productivity-communication-and-digital-security-302975357.html",
+   "d": "2026-12-29T13:34:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "POL: Finansiell kalender",
+   "u": "https://mfn.se/ob/a/polaris-media/pol-finansiell-kalender-106064fb",
+   "d": "2026-12-29T13:33:50.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "GoodRefresh Wins $75,166 in ACR Poker's Mini OSS Main Event",
+   "u": "https://www.prnewswire.com/news-releases/goodrefresh-wins-75-166-in-acr-pokers-mini-oss-main-event-302975562.html",
+   "d": "2026-12-29T13:33:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Naples, FL, Pak Mail Location Continues Serving Community Under New Ownership",
+   "u": "https://www.prnewswire.com/news-releases/naples-fl-pak-mail-location-continues-serving-community-under-new-ownership-302975493.html",
+   "d": "2026-12-29T13:33:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Health Insurer CEOs and Medicaid Directors Urged to Measure Whether Women are Receiving High-Quality Maternity Care",
+   "u": "https://www.prnewswire.com/news-releases/health-insurer-ceos-and-medicaid-directors-urged-to-measure-whether-women-are-receiving-high-quality-maternity-care-302975524.html",
+   "d": "2026-12-29T13:33:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Jeonbuk National University Researchers Achieve High EMI Shielding and Joule Heating by Optimizing Fabrication of Nickel-Plated Carbon-Fiber Composites",
+   "u": "https://www.prnewswire.com/news-releases/jeonbuk-national-university-researchers-achieve-high-emi-shielding-and-joule-heating-by-optimizing-fabrication-of-nickel-plated-carbon-fiber-composites-302975344.html",
+   "d": "2026-12-29T13:31:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Healthy Smart Mart™ Honors Late Mentor Brian Tracy's Legacy of Entrepreneurial Self-Reliance",
+   "u": "https://www.prnewswire.com/news-releases/healthy-smart-mart-honors-late-mentor-brian-tracys-legacy-of-entrepreneurial-self-reliance-302975490.html",
+   "d": "2026-12-29T13:31:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Parks Associates Announces Its Annual 2026 Top Leaders In Technology",
+   "u": "https://www.prnewswire.com/news-releases/parks-associates-announces-its-annual-2026-top-leaders-in-technology-302975369.html",
+   "d": "2026-12-29T13:31:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "FDA Approves BIOTRONIK Neuro's Prospera® RM+, a Spinal Cord Stimulator (SCS) with Automatic Daily Activity Monitoring",
+   "u": "https://www.prnewswire.com/news-releases/fda-approves-biotronik-neuros-prospera-rm-a-spinal-cord-stimulator-scs-with-automatic-daily-activity-monitoring-302975541.html",
+   "d": "2026-12-29T13:31:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "8-K - CARLSMED, INC. (0001794546) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1794546/000179454626000028/0001794546-26-000028-index.htm",
+   "d": "2026-12-29T13:30:18.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "Finansinspektionen: Flaggningsmeddelande i Keo Capital AB",
+   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-keo-capital-ab-b8004491",
+   "d": "2026-12-29T13:30:08.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "EQS-News: Shelly Group SE: Alle Verwaltungsratsmitglieder mit Aktienbesitz nehmen Übernahmeangebot von Schneider Electric an",
+   "u": "https://mfn.se/eqs/a/shelly-group/eqs-news-shelly-group-se-alle-verwaltungsratsmitglieder-mit-aktienbesitz-nehmen-ubernahmeangebot-von-schneider-electric-an-1614771a",
+   "d": "2026-12-29T13:30:03.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "EQS-News: Shelly Group SE: All shareholding members of the Board of Directors tender their shares into Schneider Electric offer",
+   "u": "https://mfn.se/eqs/a/shelly-group/eqs-news-shelly-group-se-all-shareholding-members-of-the-board-of-directors-tender-their-shares-into-schneider-electric-offer-18600dd4",
+   "d": "2026-12-29T13:30:03.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Cellebrite Announces Participation in the 29th Annual Needham Growth Conference",
+   "u": "https://www.prnewswire.com/news-releases/cellebrite-announces-participation-in-the-29th-annual-needham-growth-conference-302975453.html",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Expert.ai: Five Global Information Leaders Renew Multi-Year Agreements in North America Worth Approximately €1.6 Million",
+   "u": "https://www.prnewswire.com/news-releases/expertai-five-global-information-leaders-renew-multi-year-agreements-in-north-america-worth-approximately-1-6-million-302975754.html",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Jinxin Technology (NASDAQ: NAMI) Huixue AI Cloud: 100+ Clients, 5,000+ Books in 3 Months; Replicable AI Platform Sparks Global Ed's Second Growth Curve, Targeting 2027 Tens of Millions RMB Incremental Revenue",
+   "u": "https://www.prnewswire.com/news-releases/jinxin-technology-nasdaq-nami-huixue-ai-cloud-100-clients-5-000-books-in-3-months-replicable-ai-platform-sparks-global-eds-second-growth-curve-targeting-2027-tens-of-millions-rmb-incremental-revenue-302975764.html",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Tropical Smoothie Cafe® Reaches 1,800-Cafe Milestone, Capping a Transformative Year",
+   "u": "https://www.prnewswire.com/news-releases/tropical-smoothie-cafe-reaches-1-800-cafe-milestone-capping-a-transformative-year-302975515.html",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "FF EAI Robotics (FFR) Advances K-12 Physical AI Education in El Segundo as City Media Spotlights Its Work with the Local School District",
+   "u": "https://www.prnewswire.com/news-releases/ff-eai-robotics-ffr-advances-k12-physical-ai-education-in-el-segundo-as-city-media-spotlights-its-work-with-the-local-school-district-302975617.html",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "FibroBiologics Announces Voluntary Transition of Common Stock to OTC Market",
+   "u": "https://www.prnewswire.com/news-releases/fibrobiologics-announces-voluntary-transition-of-common-stock-to-otc-market-302975583.html",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Mauro Pessi appointed Senior Vice President, Passenger Car Tyres, Central and Southern Europe at Nokian Tyres",
+   "u": "https://mfn.se/cis/a/nokian-tyres/mauro-pessi-appointed-senior-vice-president-passenger-car-tyres-central-and-southern-europe-at-nokian-tyres-0a25f642",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Nokian Tyres: Mauro Pessi nimitetty Nokian Renkaiden Henkilöautonrenkaat-liiketoimintayksikön Keski- ja Etelä-Euroopan johtajaksi",
+   "u": "https://mfn.se/cis/a/nokian-tyres/nokian-tyres-mauro-pessi-nimitetty-nokian-renkaiden-henkiloautonrenkaat-liiketoimintayksikon-keski-ja-etela-euroopan-johtajaksi-7b34eb96",
+   "d": "2026-12-29T13:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Beyond Weight Loss: Rocket One's Subsidiary Hoth Therapeutics Reports GDNF Significantly Reduces Both Body Weight and Liver Fat in Humanized-Liver Preclinical Study",
+   "u": "https://www.prnewswire.com/news-releases/beyond-weight-loss-rocket-ones-subsidiary-hoth-therapeutics-reports-gdnf-significantly-reduces-both-body-weight-and-liver-fat-in-humanized-liver-preclinical-study-302975628.html",
+   "d": "2026-12-29T13:28:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Valberedningen utsedd inför årsstämma 2027 i Gullberg & Jansson AB",
+   "u": "https://mfn.se/cis/a/gullberg-and-jansson/valberedningen-utsedd-infor-arsstamma-2027-i-gullberg-and-jansson-ab-841facb7",
+   "d": "2026-12-29T13:25:10.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - Teucrium Commodity Trust (0001471824) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1471824/000199937126028663/0001999371-26-028663-index.htm",
+   "d": "2026-12-29T13:10:54.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Rigetti Computing, Inc. (0001838359) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1838359/000110465926141165/0001104659-26-141165-index.htm",
+   "d": "2026-12-29T13:10:31.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Criteo S.A. (0001576427) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1576427/000162828026081354/0001628280-26-081354-index.htm",
+   "d": "2026-12-29T13:04:43.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "Inhalation Sciences meddelar sista dag för handel med BTU samt första dag för handel med teckningsoptioner av serie TO4",
+   "u": "https://mfn.se/cis/a/inhalation-sciences-sweden/inhalation-sciences-meddelar-sista-dag-for-handel-med-btu-samt-forsta-dag-for-handel-med-teckningsoptioner-av-serie-to4-8d850fe8",
+   "d": "2026-12-29T13:04:24.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - BGC Group, Inc. (0001094831) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1094831/000162828026081353/0001628280-26-081353-index.htm",
+   "d": "2026-12-29T13:03:41.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - AIR INDUSTRIES GROUP (0001009891) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1009891/000121390026133339/0001213900-26-133339-index.htm",
+   "d": "2026-12-29T13:00:20.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Burford Capital Ltd (0001714174) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1714174/000171417426000130/0001714174-26-000130-index.htm",
+   "d": "2026-12-29T13:00:08.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "SoFi Announces Monthly Distributions on $SFYI (2.00%)",
+   "u": "https://mfn.se/one/a/sofi-technologies/sofi-announces-monthly-distributions-on-sfyi-2-00-f69b5c4e",
+   "d": "2026-12-29T13:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Rigetti Deploys India's Largest Operational Quantum Computer: 108-Qubit System Accepted by C-DAC",
+   "u": "https://mfn.se/one/a/rigetti-computing/rigetti-deploys-indias-largest-operational-quantum-computer-108-qubit-system-accepted-by-c-dac-5562ccde",
+   "d": "2026-12-29T13:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Alm. Brand A/S – Weekly report on share buybacks",
+   "u": "https://mfn.se/one/a/alm-brand/alm-brand-a-s-weekly-report-on-share-buybacks-6cbfc3e4",
+   "d": "2026-12-29T13:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/a/invesco-bond-income-plus/net-asset-value-s-180",
+   "d": "2026-12-29T12:43:57.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "RING: SpareBank 1 Ringerike Hadeland avslutter ratingavtalen med Moody's",
+   "u": "https://mfn.se/ob/a/sparebank-1-ringerike-hadeland/ring-sparebank-1-ringerike-hadeland-avslutter-ratingavtalen-med-moodys-1210448f",
+   "d": "2026-12-29T12:43:35.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/a/invesco-asia-dragon-trust/net-asset-value-s-180",
+   "d": "2026-12-29T12:42:08.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Net Asset Value(s)",
+   "u": "https://mfn.se/a/invesco-global-equity-income-trust/net-asset-value-s-180",
+   "d": "2026-12-29T12:41:06.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Detection Technology on mitätöinyt takaisinostetut omat osakkeensa",
+   "u": "https://mfn.se/ind/a/detection-technology/detection-technology-on-mitatoinyt-takaisinostetut-omat-osakkeensa-ee5279c6",
+   "d": "2026-12-29T12:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Detection Technology has cancelled its repurchased own shares",
+   "u": "https://mfn.se/ind/a/detection-technology/detection-technology-has-cancelled-its-repurchased-own-shares-2ca158a1",
+   "d": "2026-12-29T12:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "MING: Rentefastsettelse",
+   "u": "https://mfn.se/ob/a/sparebank-1-smn/ming-rentefastsettelse-30823133",
+   "d": "2026-12-29T12:04:48.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "B2I: Rentefastsettelse",
+   "u": "https://mfn.se/ob/a/b2-impact/b2i-rentefastsettelse-a4174427",
+   "d": "2026-12-29T12:04:42.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Finansinspektionen: Flaggningsmeddelande i Hansa Biopharma AB",
+   "u": "https://mfn.se/cis/a/fi-se/finansinspektionen-flaggningsmeddelande-i-hansa-biopharma-ab-5c34db15",
+   "d": "2026-12-29T12:01:10.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - GlobalTech Corp (0001938338) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1938338/000147793226007781/0001477932-26-007781-index.htm",
+   "d": "2026-12-29T12:00:23.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "Liberty Global Announces Sale of Stake in Wyre",
+   "u": "https://mfn.se/one/a/liberty-global/liberty-global-announces-sale-of-stake-in-wyre-2eb752cd",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Lesaka Commences Share Repurchase Program",
+   "u": "https://mfn.se/one/a/lesaka-technologies/lesaka-commences-share-repurchase-program-37e734b7",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Exel Composites Oyj jatkaa pitkän aikavälin kannustinjärjestelmäänsä LTI 2025–2027 ja käynnistää kolmannen vuoden ohjelman",
+   "u": "https://mfn.se/ind/a/exel-composites/exel-composites-oyj-jatkaa-pitkan-aikavalin-kannustinjarjestelmaansa-lti-2025-2027-ja-kaynnistaa-kolmannen-vuoden-ohjelman-0ad53b32",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Exel Composites Plc continues its long-term incentive program LTI 2025-2027 and launches third-year plan under the program",
+   "u": "https://mfn.se/ind/a/exel-composites/exel-composites-plc-continues-its-long-term-incentive-program-lti-2025-2027-and-launches-third-year-plan-under-the-program-3c3d3a6f",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Incap Oyj: Incap mitätöi takaisinostettuja osakkeita",
+   "u": "https://mfn.se/a/incap/incap-oyj-incap-mitatoi-takaisinostettuja-osakkeita-3",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Incap Corporation: Incap cancels repurchased shares",
+   "u": "https://mfn.se/a/incap/incap-corporation-incap-cancels-repurchased-shares-3",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Annexin reports promising signals of effect regarding microvascular reperfusion by vanexin in RVO following sequential anti-VEGF treatment in the NEXUS study",
+   "u": "https://mfn.se/a/annexin-pharmaceuticals/annexin-reports-promising-signals-of-effect-regarding-microvascular-reperfusion-by-vanexin-in-rvo-following-sequential-anti-vegf-treatment-in-the-nexus-study",
+   "d": "2026-12-29T12:00:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "8-K - Atlantic Union Bankshares Corp (0000883948) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/883948/000088394826000097/0000883948-26-000097-index.htm",
+   "d": "2026-12-29T11:47:18.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - American Resources Corp (0001590715) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1590715/000165495426010848/0001654954-26-010848-index.htm",
+   "d": "2026-12-29T11:34:41.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Cytosorbents Corp (0001175151) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926141132/0001104659-26-141132-index.htm",
+   "d": "2026-12-29T11:30:34.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Spark I Acquisition Corp (0001884046) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926141098/0001104659-26-141098-index.htm",
+   "d": "2026-12-29T11:01:31.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - Lunai Bioworks Inc. (0001527728) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1527728/000173112226001567/0001731122-26-001567-index.htm",
+   "d": "2026-12-29T02:44:03.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - NEWS CORP (0001564708) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000290/0001564708-26-000290-index.htm",
+   "d": "2026-12-29T01:42:21.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K/A - Sable Offshore Corp. (0001831481) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1831481/000183148126000137/0001831481-26-000137-index.htm",
+   "d": "2026-12-29T01:33:50.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - TRANSUITE.ORG INC. (0001758699) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1758699/000164033426001936/0001640334-26-001936-index.htm",
+   "d": "2026-12-29T01:24:59.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - TOFUTTI BRANDS INC (0000730349) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/730349/000149315226058524/0001493152-26-058524-index.htm",
+   "d": "2026-12-29T00:23:16.000Z",
+   "src": "sec-8k"
+  },
+  {
    "t": "My Plates Reveals Its Best-Selling Texas Specialty Plates of 2026",
    "u": "https://www.prnewswire.com/news-releases/my-plates-reveals-its-best-selling-texas-specialty-plates-of-2026-302975531.html",
    "d": "2026-12-29T00:05:00.000Z",
    "src": "prnewswire"
+  },
+  {
+   "t": "8-K - EigenQ Holdings, Inc (0002085659) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133246/0001213900-26-133246-index.htm",
+   "d": "2026-12-29T00:00:33.000Z",
+   "src": "sec-8k"
+  },
+  {
+   "t": "8-K - KIORA PHARMACEUTICALS INC (0001372514) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1372514/000137251426000095/0001372514-26-000095-index.htm",
+   "d": "2026-12-28T23:58:12.000Z",
+   "src": "sec-8k"
   },
   {
    "t": "What's Next for Nuscale Power Corporation Shareholders After 15.67% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
@@ -82,10 +496,22 @@
    "src": "mfn"
   },
   {
+   "t": "8-K - Airsculpt Technologies, Inc. (0001870940) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1870940/000187094026000068/0001870940-26-000068-index.htm",
+   "d": "2026-12-28T23:10:47.000Z",
+   "src": "sec-8k"
+  },
+  {
    "t": "What's Next for Medline, Inc. Shareholders After 17.9% Stock Drop? Glancy Prongay Wolke & Rotter LLP Explains Securities Fraud Class Action Lead Plaintiff Deadline",
    "u": "https://www.prnewswire.com/news-releases/whats-next-for-medline-inc-shareholders-after-17-9-stock-drop-glancy-prongay-wolke--rotter-llp-explains-securities-fraud-class-action-lead-plaintiff-deadline-302975513.html",
    "d": "2026-12-28T23:00:00.000Z",
    "src": "prnewswire"
+  },
+  {
+   "t": "8-K - Goldman Sachs Private Credit Corp. (0001920145) (Filer)",
+   "u": "https://www.sec.gov/Archives/edgar/data/1920145/000119312526510936/0001193125-26-510936-index.htm",
+   "d": "2026-12-28T22:45:30.000Z",
+   "src": "sec-8k"
   },
   {
    "t": "What Does Innodata Inc.'s 25.32% Stock Drop Mean for Investors? The Law Offices of Howard G. Smith Outlines Securities Fraud Class Action Lead Plaintiff Deadline",
@@ -316,22 +742,10 @@
    "src": "mfn"
   },
   {
-   "t": "8-K - Journey Medical Corp (0001867066) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1867066/000110465926141034/0001104659-26-141034-index.htm",
-   "d": "2026-12-28T21:59:50.000Z",
-   "src": "sec-8k"
-  },
-  {
    "t": "If You Lost Money Investing in Simulations Plus, Inc. Contact Robbins LLP for Information About Our Investigation on Behalf of Shareholders",
    "u": "https://www.prnewswire.com/news-releases/if-you-lost-money-investing-in-simulations-plus-inc-contact-robbins-llp-for-information-about-our-investigation-on-behalf-of-shareholders-302975459.html",
    "d": "2026-12-28T21:59:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "8-K - Infleqtion, Inc. (0002007825) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/2007825/000162828026081325/0001628280-26-081325-index.htm",
-   "d": "2026-12-28T21:56:45.000Z",
-   "src": "sec-8k"
   },
   {
    "t": "American Water Charitable Foundation Announces Final Wave of 2026 State Strategic Impact Grants in Maryland Totaling $50,000",
@@ -344,12 +758,6 @@
    "u": "https://www.prnewswire.com/news-releases/american-water-charitable-foundation-announces-final-wave-of-2026-state-strategic-impact-grants-in-virginia-totaling-28-000--302975543.html",
    "d": "2026-12-28T21:55:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "8-K - MPT Operating Partnership, L.P. (0001524607) (Filer)",
-   "u": "https://www.sec.gov/Archives/edgar/data/1524607/000119312526510861/0001193125-26-510861-index.htm",
-   "d": "2026-12-28T21:54:02.000Z",
-   "src": "sec-8k"
   },
   {
    "t": "Are CBNK, TRMK, RRC Obtaining Fair Deals for their Shareholders?",
@@ -4490,30 +4898,6 @@
    "u": "https://www.prnewswire.com/news-releases/phemex-feiert-sein-siebenjahriges-jubilaum-mit-vorbereitungen-fur-postquantene-sicherheit-302968511.html",
    "d": "2026-12-15T23:56:00.000Z",
    "src": "prnewswire"
-  },
-  {
-   "t": "Svea Mining AB: SVEA MINING AB (PUBL) ANNOUNCES THE EXERCISE OF WARRANTS OF SERIES 2026:1",
-   "u": "https://mfn.se/cis/a/svea-mining/svea-mining-ab-svea-mining-ab-publ-announces-the-exercise-of-warrants-of-series-2026-1-97e22879",
-   "d": "2026-12-15T23:33:01.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Otovo ASA - updated company presentation",
-   "u": "https://mfn.se/ob/a/otovo/otovo-asa-updated-company-presentation-8583d1b4",
-   "d": "2026-12-15T23:32:01.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "ASH2026 | Ascentage Pharma Reports Rapid, Deep, and Durable Responses with Olverembatinib Combination Regimen in Advanced Ph+ BCP ALL and CML-LBP",
-   "u": "https://www.globenewswire.com/news-release/2026/12/15/3422259/0/en/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-olverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html",
-   "d": "2026-12-15T23:30:00.000Z",
-   "src": "globenewswire"
-  },
-  {
-   "t": "Osisko Gold Provides Update on the Cariboo Gold Project",
-   "u": "https://www.globenewswire.com/news-release/2026/12/15/3422244/0/en/osisko-gold-provides-update-on-the-cariboo-gold-project.html",
-   "d": "2026-12-15T23:15:00.000Z",
-   "src": "globenewswire"
   }
  ]
 }
