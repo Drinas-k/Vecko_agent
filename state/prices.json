@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T01:48:50.287Z",
+  "generatedAt": "2026-12-29T03:41:42.534Z",
   "source": "Yahoo Finance chart API via GitHub Actions",
   "schemaVersion": "2026-08-02-prevclose",
   "wideAt": "2026-12-29T00:51:02.536Z",
@@ -716,15 +716,15 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 48980.43,
+      "price": 49036.71,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-29T01:47:32.000Z",
+      "marketTime": "2026-12-29T03:40:24.000Z",
       "marketState": null,
       "previousClose": 49236.98828125,
       "dayHigh": 49062.47,
-      "dayLow": 48838.37,
-      "volume": 21437167616,
+      "dayLow": 48678.3,
+      "volume": 20252725248,
       "source": "Yahoo Finance (chart API)"
     },
     "BWE.OL": {
@@ -1366,15 +1366,15 @@
     },
     "ETH-USD": {
       "symbol": "ETH-USD",
-      "price": 1572.9,
+      "price": 1580.52,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2026-12-29T01:47:46.000Z",
+      "marketTime": "2026-12-29T03:40:41.000Z",
       "marketState": null,
       "previousClose": 1577.5526123046875,
-      "dayHigh": 1576.8538,
-      "dayLow": 1567.7881,
-      "volume": 7294101504,
+      "dayHigh": 1580.1838,
+      "dayLow": 1564.8225,
+      "volume": 6965743104,
       "source": "Yahoo Finance (chart API)"
     },
     "EVCM": {
@@ -3515,13 +3515,13 @@
     },
     "USDSEK=X": {
       "symbol": "USDSEK=X",
-      "price": 10.4986,
+      "price": 10.5185,
       "currency": "SEK",
       "exchange": "CCY",
-      "marketTime": "2026-12-29T01:48:39.000Z",
+      "marketTime": "2026-12-29T03:41:32.000Z",
       "marketState": null,
       "previousClose": 10.488630294799805,
-      "dayHigh": 10.5104,
+      "dayHigh": 10.5212,
       "dayLow": 10.4923,
       "volume": 0,
       "source": "Yahoo Finance (chart API)"
@@ -3846,8 +3846,8 @@
       "marketTime": "2026-12-28T16:35:00.000Z",
       "marketState": null,
       "previousClose": 3364.909912109375,
-      "dayHigh": 3379.0757,
-      "dayLow": 3362.0708,
+      "dayHigh": 0,
+      "dayLow": 0,
       "volume": 0,
       "source": "Yahoo Finance (chart API)"
     }
