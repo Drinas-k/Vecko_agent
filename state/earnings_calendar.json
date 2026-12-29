@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:08:07.155Z",
+  "generatedAt": "2026-12-29T00:49:12.646Z",
   "schemaVersion": "2026-08-04-earnings",
   "source": "Yahoo Finance quoteSummary/calendarEvents",
   "horizonDays": 10,
@@ -11,7 +11,7 @@
     "failed": 0,
     "notApplicable": 1,
     "noCoverage": 18,
-    "upcoming": 2
+    "upcoming": 3
   },
   "upcoming": [
     {
@@ -22,7 +22,7 @@
       "epsLow": 0.79629,
       "epsHigh": 0.94,
       "revenueConsensus": 2126489700,
-      "tradingDaysAway": 7
+      "tradingDaysAway": 6
     },
     {
       "symbol": "APLD",
@@ -32,7 +32,17 @@
       "epsLow": -0.4,
       "epsHigh": -0.14,
       "revenueConsensus": 165194460,
-      "tradingDaysAway": 8
+      "tradingDaysAway": 7
+    },
+    {
+      "symbol": "DAL",
+      "date": "2027-01-12",
+      "isEstimate": false,
+      "epsConsensus": 1.393,
+      "epsLow": 1.15,
+      "epsHigh": 1.55526,
+      "revenueConsensus": 19607743800,
+      "tradingDaysAway": 10
     }
   ],
   "all": [
@@ -300,7 +310,7 @@
     {
       "symbol": "DHR",
       "date": "2027-01-27",
-      "isEstimate": true,
+      "isEstimate": false,
       "epsConsensus": 2.4768,
       "epsLow": 2.46566,
       "epsHigh": 2.5,
