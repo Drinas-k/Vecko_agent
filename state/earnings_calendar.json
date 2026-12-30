@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:49:12.646Z",
+  "generatedAt": "2026-12-30T01:52:39.135Z",
   "schemaVersion": "2026-08-04-earnings",
   "source": "Yahoo Finance quoteSummary/calendarEvents",
   "horizonDays": 10,
@@ -22,7 +22,7 @@
       "epsLow": 0.79629,
       "epsHigh": 0.94,
       "revenueConsensus": 2126489700,
-      "tradingDaysAway": 6
+      "tradingDaysAway": 5
     },
     {
       "symbol": "APLD",
@@ -32,7 +32,7 @@
       "epsLow": -0.4,
       "epsHigh": -0.14,
       "revenueConsensus": 165194460,
-      "tradingDaysAway": 7
+      "tradingDaysAway": 6
     },
     {
       "symbol": "DAL",
@@ -42,7 +42,7 @@
       "epsLow": 1.15,
       "epsHigh": 1.55526,
       "revenueConsensus": 19607743800,
-      "tradingDaysAway": 10
+      "tradingDaysAway": 9
     }
   ],
   "all": [
@@ -338,10 +338,10 @@
       "symbol": "MSFT",
       "date": "2027-01-27",
       "isEstimate": true,
-      "epsConsensus": 4.85089,
-      "epsLow": 4.78,
+      "epsConsensus": 4.84797,
+      "epsLow": 4.76,
       "epsHigh": 4.97,
-      "revenueConsensus": 96665390130
+      "revenueConsensus": 96641584920
     },
     {
       "symbol": "NUE",
@@ -554,7 +554,7 @@
       "symbol": "XOM",
       "date": "2027-01-29",
       "isEstimate": true,
-      "epsConsensus": 3.96464,
+      "epsConsensus": 3.93242,
       "epsLow": 3.13883,
       "epsHigh": 4.581,
       "revenueConsensus": 122268186720
@@ -608,10 +608,10 @@
       "symbol": "CHEMM.CO",
       "date": "2027-02-02",
       "isEstimate": true,
-      "epsConsensus": 4.87,
-      "epsLow": 4.87,
-      "epsHigh": 4.87,
-      "revenueConsensus": 147000000
+      "epsConsensus": 5.44,
+      "epsLow": 5.44,
+      "epsHigh": 5.44,
+      "revenueConsensus": 161000000
     },
     {
       "symbol": "DSV.CO",
@@ -941,10 +941,10 @@
       "symbol": "SYNA",
       "date": "2027-02-04",
       "isEstimate": true,
-      "epsConsensus": 1.296,
+      "epsConsensus": 1.29444,
       "epsLow": 1.08,
       "epsHigh": 1.44,
-      "revenueConsensus": 313442860
+      "revenueConsensus": 310700000
     },
     {
       "symbol": "TEAM",
@@ -1022,9 +1022,9 @@
       "symbol": "TSN",
       "date": "2027-02-08",
       "isEstimate": true,
-      "epsConsensus": 0.82487,
+      "epsConsensus": 0.85767,
       "epsLow": 0.59,
-      "epsHigh": 0.96899,
+      "epsHigh": 1.12,
       "revenueConsensus": 13465071250
     },
     {
@@ -1238,9 +1238,9 @@
       "symbol": "PEP",
       "date": "2027-02-10",
       "isEstimate": false,
-      "epsConsensus": 2.2383,
+      "epsConsensus": 2.23356,
       "epsLow": 2.19,
-      "epsHigh": 2.32,
+      "epsHigh": 2.29,
       "revenueConsensus": 30389738070
     },
     {
@@ -1274,10 +1274,10 @@
       "symbol": "THULE.ST",
       "date": "2027-02-10",
       "isEstimate": false,
-      "epsConsensus": 0.43275,
+      "epsConsensus": 0.42275,
       "epsLow": 0.24,
-      "epsHigh": 0.66,
-      "revenueConsensus": 1916720780
+      "epsHigh": 0.61,
+      "revenueConsensus": 1913520780
     },
     {
       "symbol": "U",
@@ -1337,10 +1337,10 @@
       "symbol": "COIN",
       "date": "2027-02-11",
       "isEstimate": true,
-      "epsConsensus": -0.10704,
+      "epsConsensus": -0.09809,
       "epsLow": -0.41,
       "epsHigh": 0.24,
-      "revenueConsensus": 1276962560
+      "revenueConsensus": 1277930060
     },
     {
       "symbol": "DE",
@@ -1421,7 +1421,7 @@
       "epsConsensus": 1.094,
       "epsLow": 1.094,
       "epsHigh": 1.094,
-      "revenueConsensus": 7382240770
+      "revenueConsensus": 7389579200
     },
     {
       "symbol": "VWS.CO",
@@ -1634,10 +1634,10 @@
       "symbol": "RIG",
       "date": "2027-02-18",
       "isEstimate": true,
-      "epsConsensus": 0.04226,
-      "epsLow": 0.03,
-      "epsHigh": 0.06501,
-      "revenueConsensus": 1165866290
+      "epsConsensus": 0.03258,
+      "epsLow": 0.01888,
+      "epsHigh": 0.04404,
+      "revenueConsensus": 1175899720
     },
     {
       "symbol": "WMT",
@@ -2111,7 +2111,7 @@
       "symbol": "CBRL",
       "date": "2027-03-03",
       "isEstimate": true,
-      "epsConsensus": 1.17708,
+      "epsConsensus": 1.15208,
       "epsLow": 0.46,
       "epsHigh": 1.61,
       "revenueConsensus": 907825420
