@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T13:35:45.962Z",
+  "generatedAt": "2027-01-01T14:52:14.027Z",
   "source": "Yahoo Finance chart API via GitHub Actions",
   "schemaVersion": "2026-08-02-prevclose",
   "wideAt": "2027-01-01T01:56:26.180Z",
@@ -716,15 +716,15 @@
     },
     "BTC-USD": {
       "symbol": "BTC-USD",
-      "price": 49484.64,
+      "price": 48838.96,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2027-01-01T13:34:22.000Z",
+      "marketTime": "2027-01-01T14:50:51.000Z",
       "marketState": null,
       "previousClose": 49323.1875,
       "dayHigh": 49581.598,
-      "dayLow": 49060.934,
-      "volume": 19319881728,
+      "dayLow": 48735.49,
+      "volume": 18808797184,
       "source": "Yahoo Finance (chart API)"
     },
     "BWE.OL": {
@@ -1366,15 +1366,15 @@
     },
     "ETH-USD": {
       "symbol": "ETH-USD",
-      "price": 1623.38,
+      "price": 1606.31,
       "currency": "USD",
       "exchange": "CCC",
-      "marketTime": "2027-01-01T13:34:38.000Z",
+      "marketTime": "2027-01-01T14:51:07.000Z",
       "marketState": null,
       "previousClose": 1597.609375,
-      "dayHigh": 1624.1165,
+      "dayHigh": 1623.4216,
       "dayLow": 1584.8401,
-      "volume": 7070937088,
+      "volume": 6909609472,
       "source": "Yahoo Finance (chart API)"
     },
     "EVCM": {
@@ -3518,7 +3518,7 @@
       "price": 10.6584,
       "currency": "SEK",
       "exchange": "CCY",
-      "marketTime": "2027-01-01T13:00:30.000Z",
+      "marketTime": "2027-01-01T14:00:30.000Z",
       "marketState": null,
       "previousClose": 10.587699890136719,
       "dayHigh": 10.6584,
