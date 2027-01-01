@@ -1,14 +1,14 @@
 {
- "generatedAt": "2027-01-01T01:56:49.833Z",
+ "generatedAt": "2027-01-01T13:44:35.315Z",
  "feeds": {
-  "globenewswire": "HTTP 403 – båda försöken (0.1 s)",
-  "globenewswire-earnings": "HTTP 403 – båda försöken (0.1 s)",
+  "globenewswire": "20 poster",
+  "globenewswire-earnings": "20 poster",
   "prnewswire": "20 poster",
   "mfn": "48 poster",
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 753,
+ "count": 793,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-12-21",
@@ -17,8 +17,8 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2027-01-01": 4,
-   "2026-12-31": 111,
+   "2027-01-01": 34,
+   "2026-12-31": 121,
    "2026-12-30": 96,
    "2026-12-29": 96,
    "2026-12-28": 92,
@@ -29,15 +29,195 @@
    "2026-12-21": 91
   },
   "perSource": {
-   "prnewswire": 256,
+   "prnewswire": 276,
+   "mfn": 249,
+   "globenewswire": 35,
    "sec-8k": 210,
-   "mfn": 244,
-   "globenewswire": 20,
    "globenewswire-earnings": 20,
    "fed-press": 3
   }
  },
  "items": [
+  {
+   "t": "New Year, New Goals: Planet Fitness Helps Everyone Prioritize Fitness in 2027",
+   "u": "https://www.prnewswire.com/news-releases/new-year-new-goals-planet-fitness-helps-everyone-prioritize-fitness-in-2027-302976710.html",
+   "d": "2027-01-01T13:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Medicare payment rate for DiviTum TKa increases 32% to USD 426.31 per test from 1 January 2027",
+   "u": "https://mfn.se/a/biovica-international/medicare-payment-rate-for-divitum-tka-increases-32-to-usd-426-31-per-test-from-1-january-2027",
+   "d": "2027-01-01T13:21:10.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "LEAPWATT to Showcase Vesper L1 AI Camera Robot at CES 2027",
+   "u": "https://www.prnewswire.com/news-releases/leapwatt-to-showcase-vesper-l1-ai-camera-robot-at-ces-2027-302976768.html",
+   "d": "2027-01-01T13:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Golden Helix Names Gabe Rudy President and CEO; Dr. Andreas Scherer Concludes Tenure",
+   "u": "https://www.prnewswire.com/news-releases/golden-helix-names-gabe-rudy-president-and-ceo-dr-andreas-scherer-concludes-tenure-302977101.html",
+   "d": "2027-01-01T13:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Ecer.com Integrates AdsClaw with Google OCI to Optimize B2B Advertising Through Full-Funnel Lead Intelligence",
+   "u": "https://www.prnewswire.com/news-releases/ecercom-integrates-adsclaw-with-google-oci-to-optimize-b2b-advertising-through-full-funnel-lead-intelligence-302977232.html",
+   "d": "2027-01-01T12:38:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Aberdeen Announces Management Change",
+   "u": "https://www.globenewswire.com/news-release/2027/01/01/3428999/0/en/aberdeen-announces-management-change.html",
+   "d": "2027-01-01T12:30:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Future Mineral Announces Management Change",
+   "u": "https://www.globenewswire.com/news-release/2027/01/01/3429000/0/en/future-mineral-announces-management-change.html",
+   "d": "2027-01-01T12:30:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Das eVTOL der 2-Tonnen-Klasse von AutoFlight stellt mit einem Flug über 905,6 km einen neuen Weltrekord in Sachen Reichweite auf",
+   "u": "https://www.prnewswire.com/news-releases/das-evtol-der-2-tonnen-klasse-von-autoflight-stellt-mit-einem-flug-uber-905-6-km-einen-neuen-weltrekord-in-sachen-reichweite-auf-302977231.html",
+   "d": "2027-01-01T12:08:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "LAS VEGAS RINGS IN 2027 WITH \"LUCKY SEVENS\" ROOFTOP FIREWORKS SPECTACULAR AND CITYWIDE NEW YEAR'S EVE CELEBRATIONS",
+   "u": "https://www.prnewswire.com/news-releases/las-vegas-rings-in-2027-with-lucky-sevens-rooftop-fireworks-spectacular-and-citywide-new-years-eve-celebrations-302977230.html",
+   "d": "2027-01-01T11:06:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "IDEAYA Biosciences Announces Inducement Grants under Nasdaq Listing Rule 5635(c)(4)",
+   "u": "https://www.prnewswire.com/news-releases/ideaya-biosciences-announces-inducement-grants-under-nasdaq-listing-rule-5635c4-302977163.html",
+   "d": "2027-01-01T11:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "The West Coast Welcomes 2027: New Year's at the Needle",
+   "u": "https://www.prnewswire.com/news-releases/the-west-coast-welcomes-2027-new-years-at-the-needle-302977228.html",
+   "d": "2027-01-01T10:44:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "SMR Deadline: SMR Investors Have Opportunity to Lead NuScale Power Corporation Securities Fraud Lawsuit",
+   "u": "https://www.prnewswire.com/news-releases/smr-deadline-smr-investors-have-opportunity-to-lead-nuscale-power-corporation-securities-fraud-lawsuit-302976418.html",
+   "d": "2027-01-01T10:18:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "MNTN, Inc. Deadline: MNTN Investors Have Opportunity to Lead MNTN, Inc. Securities Fraud Lawsuit Filed by The Rosen Law Firm",
+   "u": "https://www.prnewswire.com/news-releases/mntn-inc-deadline-mntn-investors-have-opportunity-to-lead-mntn-inc-securities-fraud-lawsuit-filed-by-the-rosen-law-firm-302976410.html",
+   "d": "2027-01-01T10:14:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit",
+   "u": "https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302976408.html",
+   "d": "2027-01-01T10:08:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "SEA1: Acquisition of vessels",
+   "u": "https://mfn.se/ob/a/sea1-offshore/sea1-acquisition-of-vessels-8fc9774e",
+   "d": "2027-01-01T09:53:01.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "AutoFlight's 2-Ton-Class eVTOL Sets New World Range Record with 905.6 km Flight",
+   "u": "https://www.prnewswire.com/news-releases/autoflights-2-ton-class-evtol-sets-new-world-range-record-with-905-6-km-flight-302977225.html",
+   "d": "2027-01-01T09:20:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "AutoFlight's 2-Ton-Class eVTOL Sets New World Range Record with 905.6 km Flight",
+   "u": "https://www.prnewswire.com/news-releases/autoflights-2-ton-class-evtol-sets-new-world-range-record-with-905-6-km-flight-302977223.html",
+   "d": "2027-01-01T09:02:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "New Year, New Stories: Planet Classroom Kicks Off 2027 with 10 Must-Watch Films on AI, Climate Change, Creativity and Human Courage",
+   "u": "https://www.prnewswire.com/news-releases/new-year-new-stories-planet-classroom-kicks-off-2027-with-10-must-watch-films-on-ai-climate-change-creativity-and-human-courage-302977214.html",
+   "d": "2027-01-01T09:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Introducing Sykka: Borderless Spending for a Digital World",
+   "u": "https://www.prnewswire.com/news-releases/introducing-sykka-borderless-spending-for-a-digital-world-302976840.html",
+   "d": "2027-01-01T08:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Nel ASA: Morten Holum starts as new CEO of Nel today, and receives RSUs",
+   "u": "https://mfn.se/ob/a/nel/nel-asa-morten-holum-starts-as-new-ceo-of-nel-today-and-receives-rsus-aa5d66a8",
+   "d": "2027-01-01T08:11:17.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Nel ASA: Morten Holum starts as new CEO of Nel today, and receives RSUs",
+   "u": "https://mfn.se/cis/a/nel/nel-asa-morten-holum-starts-as-new-ceo-of-nel-today-and-receives-rsus-4c36bd3d",
+   "d": "2027-01-01T08:10:57.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery",
+   "u": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
+   "d": "2027-01-01T08:01:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "CAT HEAVEN: Two Cat Sisters Take on Robots in a Hilarious New Animated Adventure Premiering January 1",
+   "u": "https://www.prnewswire.com/news-releases/cat-heaven-two-cat-sisters-take-on-robots-in-a-hilarious-new-animated-adventure-premiering-january-1-302977203.html",
+   "d": "2027-01-01T08:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt",
+   "u": "https://mfn.se/cis/a/nordnet/nordnets-kunder-okte-aksjeeksponeringen-i-desember-nvidia-mest-kjopt-og-frontline-mest-solgt-9c03595c",
+   "d": "2027-01-01T06:30:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Huawei, Tüm Senaryolarda Aşırı Testler Yaparak Enerji Güvenilirliğini Güçlendiren Saha Güç Laboratuvarını Tanıttı",
+   "u": "https://www.prnewswire.com/news-releases/huawei-tum-senaryolarda-ar-testler-yaparak-enerji-guvenilirliini-guclendiren-saha-guc-laboratuvarn-tantt-302977219.html",
+   "d": "2027-01-01T06:25:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Huawei открывает лабораторию электроснабжения объектов связи, повышая надежность энергоснабжения за счет испытаний в экстремальных условиях по всем сценариям эксплуатации",
+   "u": "https://www.prnewswire.com/news-releases/huawei-------------------302977217.html",
+   "d": "2027-01-01T05:44:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Kavalan ilumina el TAIPEI 101 para dar la bienvenida al 2027",
+   "u": "https://www.prnewswire.com/news-releases/kavalan-ilumina-el-taipei-101-para-dar-la-bienvenida-al-2027-302977213.html",
+   "d": "2027-01-01T05:16:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update",
+   "u": "https://www.globenewswire.com/news-release/2027/01/01/3428966/0/en/nio-inc-provides-december-fourth-quarter-and-full-year-2026-delivery-update.html",
+   "d": "2027-01-01T04:30:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Li Auto Inc. December 2026 Delivery Update",
+   "u": "https://www.globenewswire.com/news-release/2027/01/01/3428964/0/en/li-auto-inc-december-2026-delivery-update.html",
+   "d": "2027-01-01T02:10:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "XPENG Announces Vehicle Delivery Results for December and Full Year 2026",
+   "u": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html",
+   "d": "2027-01-01T02:07:00.000Z",
+   "src": "globenewswire"
+  },
   {
    "t": "CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
    "u": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302977153.html",
@@ -61,6 +241,12 @@
    "u": "https://www.prnewswire.com/news-releases/baylor-scott--white-health-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-of-approximately-8-7-million-people-are-exposed-302977168.html",
    "d": "2027-01-01T00:00:00.000Z",
    "src": "prnewswire"
+  },
+  {
+   "t": "Total Metals gibt den Abschluss der dritten und letzten Tranche einer Privatplatzierung bekannt",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428959/0/de/total-metals-gibt-den-abschluss-der-dritten-und-letzten-tranche-einer-privatplatzierung-bekannt.html",
+   "d": "2026-12-31T23:53:00.000Z",
+   "src": "globenewswire"
   },
   {
    "t": "In Parting Gift to State Farm, Lara Lets Insurer Review Its Own Wildfire Claims Handling, Says Consumer Watchdog",
@@ -178,6 +364,12 @@
   },
   {
    "t": "Gran Tierra Energy Inc. Announces Appointment of New Director",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
+   "d": "2026-12-31T22:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Gran Tierra Energy Inc. Announces Appointment of New Director",
    "u": "https://mfn.se/one/a/gran-tierra-energy/gran-tierra-energy-inc-announces-appointment-of-new-director-251733d3",
    "d": "2026-12-31T22:05:00.000Z",
    "src": "mfn"
@@ -225,18 +417,6 @@
    "src": "sec-8k"
   },
   {
-   "t": "GFL Environmental Inc. Announces Resignation of Director",
-   "u": "https://www.prnewswire.com/news-releases/gfl-environmental-inc-announces-resignation-of-director-302977148.html",
-   "d": "2026-12-31T22:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "A2Z Extends Share Repurchase Program",
-   "u": "https://www.prnewswire.com/news-releases/a2z-extends-share-repurchase-program-302976977.html",
-   "d": "2026-12-31T22:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
    "t": "Lundin Mining Corporation: Lundin Mining Announces Updated Share Capital and Provides Update on Share Buybacks",
    "u": "https://mfn.se/cis/a/lundin-mining/lundin-mining-corporation-lundin-mining-announces-updated-share-capital-and-provides-update-on-share-buybacks-41d077a6",
    "d": "2026-12-31T22:00:00.000Z",
@@ -247,6 +427,18 @@
    "u": "https://mfn.se/cis/a/lundin-gold/lundin-gold-inc-lundin-gold-share-capital-and-voting-rights-update-9a878de4",
    "d": "2026-12-31T22:00:00.000Z",
    "src": "mfn"
+  },
+  {
+   "t": "GFL Environmental Inc. Announces Resignation of Director",
+   "u": "https://www.prnewswire.com/news-releases/gfl-environmental-inc-announces-resignation-of-director-302977148.html",
+   "d": "2026-12-31T22:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "A2Z Extends Share Repurchase Program",
+   "u": "https://www.prnewswire.com/news-releases/a2z-extends-share-repurchase-program-302976977.html",
+   "d": "2026-12-31T22:00:00.000Z",
+   "src": "prnewswire"
   },
   {
    "t": "ServiceNow, Inc. (NOW) Investors: February 11, 2027, Filing Deadline in Securities Fraud Class Action - Contact Kessler Topaz Meltzer & Check, LLP",
@@ -309,6 +501,12 @@
    "src": "sec-8k"
   },
   {
+   "t": "Arbor Realty Trust Receives NYSE Continued Listing Standards Notice",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428951/0/en/arbor-realty-trust-receives-nyse-continued-listing-standards-notice.html",
+   "d": "2026-12-31T21:45:00.000Z",
+   "src": "globenewswire"
+  },
+  {
    "t": "OpenGov Accelerates Enterprise Asset Management Momentum with 117 Customer Go-Lives in 2026",
    "u": "https://www.prnewswire.com/news-releases/opengov-accelerates-enterprise-asset-management-momentum-with-117-customer-go-lives-in-2026-302977144.html",
    "d": "2026-12-31T21:45:00.000Z",
@@ -357,6 +555,48 @@
    "src": "prnewswire"
   },
   {
+   "t": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Seer, Inc. Announces Final Results of Modified Dutch Auction Tender Offer",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428944/0/en/seer-inc-announces-final-results-of-modified-dutch-auction-tender-offer.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Pool Corporation Completes Team Horner Acquisition",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428945/10055/en/pool-corporation-completes-team-horner-acquisition.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "Global Crossing Airlines Announces Annual Meeting Results",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428946/0/en/global-crossing-airlines-announces-annual-meeting-results.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "America's Car-Mart Announces Intention to Complete Delisting of Common Stock from Nasdaq",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428947/9718/en/america-s-car-mart-announces-intention-to-complete-delisting-of-common-stock-from-nasdaq.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "EuroDry Ltd. Announces Publication of 2025 Environmental, Social and Governance (ESG) Report",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428948/0/en/eurodry-ltd-announces-publication-of-2025-environmental-social-and-governance-esg-report.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "SunScout Provides Response to Unusual Market Action",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428949/0/en/sunscout-provides-response-to-unusual-market-action.html",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "globenewswire"
+  },
+  {
    "t": "Pool Corporation Completes Team Horner Acquisition",
    "u": "https://mfn.se/one/a/pool-corporation/pool-corporation-completes-team-horner-acquisition-0fb68998",
    "d": "2026-12-31T21:05:00.000Z",
@@ -367,6 +607,18 @@
    "u": "https://mfn.se/one/a/oculis-holding/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease-5404458b",
    "d": "2026-12-31T21:05:00.000Z",
    "src": "mfn"
+  },
+  {
+   "t": "IPG Photonics Completes Acquisition of Lumibird Medical, Creating a Scaled IPG Medical Business",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428940/0/en/ipg-photonics-completes-acquisition-of-lumibird-medical-creating-a-scaled-ipg-medical-business.html",
+   "d": "2026-12-31T21:00:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "AIBotics and Empulser Amend Acquisition Agreement, Extending Contractual Closing Deadline",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428941/0/en/aibotics-and-empulser-amend-acquisition-agreement-extending-contractual-closing-deadline.html",
+   "d": "2026-12-31T21:00:00.000Z",
+   "src": "globenewswire"
   },
   {
    "t": "CORRECTION – JPMorgan Asset Management (Canada) Inc.",
@@ -400,6 +652,12 @@
   },
   {
    "t": "International Petroleum Corporation Updated Share Capital",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428932/0/en/international-petroleum-corporation-updated-share-capital.html",
+   "d": "2026-12-31T19:30:00.000Z",
+   "src": "globenewswire"
+  },
+  {
+   "t": "International Petroleum Corporation Updated Share Capital",
    "u": "https://mfn.se/one/a/international-petroleum/international-petroleum-corporation-updated-share-capital-50bede07",
    "d": "2026-12-31T19:30:00.000Z",
    "src": "mfn"
@@ -409,12 +667,6 @@
    "u": "https://mfn.se/one/a/international-petroleum/international-petroleum-corporation-updated-share-capital-361f48f6",
    "d": "2026-12-31T19:30:00.000Z",
    "src": "mfn"
-  },
-  {
-   "t": "International Petroleum Corporation Updated Share Capital",
-   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428932/0/en/international-petroleum-corporation-updated-share-capital.html",
-   "d": "2026-12-31T19:30:00.000Z",
-   "src": "globenewswire"
   },
   {
    "t": "International Petroleum Corporation Updated Share Capital",
@@ -708,18 +960,6 @@
    "t": "Pharma Equity Group A/S revises its financial guidance for 2026 – negotiations continue",
    "u": "https://www.globenewswire.com/news-release/2026/12/31/3428902/0/en/pharma-equity-group-a-s-revises-its-financial-guidance-for-2026-negotiations-continue.html",
    "d": "2026-12-31T16:18:00.000Z",
-   "src": "globenewswire"
-  },
-  {
-   "t": "Pharma Equity Group A/S justerer de finansielle forventninger til 2026 – forhandlinger fortsætter",
-   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428902/0/da/pharma-equity-group-a-s-justerer-de-finansielle-forventninger-til-2026-forhandlinger-forts%C3%A6tter.html",
-   "d": "2026-12-31T16:18:00.000Z",
-   "src": "globenewswire"
-  },
-  {
-   "t": "OSB GROUP PLC - Total Voting Rights",
-   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428898/0/en/osb-group-plc-total-voting-rights.html",
-   "d": "2026-12-31T16:03:00.000Z",
    "src": "globenewswire"
   },
   {
