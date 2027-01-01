@@ -1,14 +1,14 @@
 {
- "generatedAt": "2027-01-01T13:44:35.315Z",
+ "generatedAt": "2027-01-01T21:42:42.911Z",
  "feeds": {
-  "globenewswire": "20 poster",
-  "globenewswire-earnings": "20 poster",
+  "globenewswire": "HTTP 403 – båda försöken (0.0 s)",
+  "globenewswire-earnings": "HTTP 403 – båda försöken (0.0 s)",
   "prnewswire": "20 poster",
   "mfn": "48 poster",
   "sec-8k": "40 poster",
   "fed-press": "20 poster"
  },
- "count": 793,
+ "count": 804,
  "window": {
   "tradingDays": 10,
   "oldest": "2026-12-21",
@@ -17,7 +17,7 @@
   "tradingDaysCovered": 10,
   "missingDays": [],
   "perDay": {
-   "2027-01-01": 34,
+   "2027-01-01": 45,
    "2026-12-31": 121,
    "2026-12-30": 96,
    "2026-12-29": 96,
@@ -29,8 +29,8 @@
    "2026-12-21": 91
   },
   "perSource": {
-   "prnewswire": 276,
-   "mfn": 249,
+   "prnewswire": 282,
+   "mfn": 254,
    "globenewswire": 35,
    "sec-8k": 210,
    "globenewswire-earnings": 20,
@@ -38,6 +38,156 @@
   }
  },
  "items": [
+  {
+   "t": "STATEMENT FROM BRENDAN DASSEY'S ATTORNEYS FROM AND JUSTICE FOR ALL",
+   "u": "https://www.prnewswire.com/news-releases/statement-from-brendan-dasseys-attorneys-from-and-justice-for-all-302977253.html",
+   "d": "2027-01-01T20:51:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "RxWellness Spine & Health Begins National Expansion With Acquisition of Olympia Chiropractic & Physical Therapy, Adding Four Chicago Clinics",
+   "u": "https://www.prnewswire.com/news-releases/rxwellness-spine--health-begins-national-expansion-with-acquisition-of-olympia-chiropractic--physical-therapy-adding-four-chicago-clinics-302975779.html",
+   "d": "2027-01-01T20:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "WorldOS's annualized revenue estimated at $20 million or more",
+   "u": "https://www.prnewswire.com/news-releases/worldoss-annualized-revenue-estimated-at-20-million-or-more-302977248.html",
+   "d": "2027-01-01T19:48:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Dagens Börs intervjuar Henrik Bjelkow, affärsutvecklingschef på Precision Technic Defence – ny distributionspartner till Wyld Networks i fyra nordiska länder",
+   "u": "https://mfn.se/a/dagensbors/dagens-bors-intervjuar-henrik-bjelkow-affarsutvecklingschef-pa-precision-technic-defence-ny-distributionspartner-till-wyld-networks-i-fyra-nordiska-lander",
+   "d": "2027-01-01T17:58:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Implementering af incitaments- og fastholdelsesprogram",
+   "u": "https://mfn.se/nir/a/fom-technologies/implementering-af-incitaments-og-fastholdelsesprogram-9d18ccdc",
+   "d": "2027-01-01T16:33:11.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Implementation of incentive and retention program",
+   "u": "https://mfn.se/nir/a/fom-technologies/implementation-of-incentive-and-retention-program-f127d273",
+   "d": "2027-01-01T16:33:11.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Alec H. King Begins Tenure as President and CEO of Memorial Hermann Health System",
+   "u": "https://www.prnewswire.com/news-releases/alec-h-king-begins-tenure-as-president-and-ceo-of-memorial-hermann-health-system-302977235.html",
+   "d": "2027-01-01T15:30:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Florastor®, a Leader in Probiotic Science, Champions Wellness That's Built to Last This New Year in Collaboration with ClassPass",
+   "u": "https://www.prnewswire.com/news-releases/florastor-a-leader-in-probiotic-science-champions-wellness-thats-built-to-last-this-new-year-in-collaboration-with-classpass-302976661.html",
+   "d": "2027-01-01T15:14:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Synavelle to Unveil Brainwave-Adaptive Earbuds for Restorative Sleep at CES 2027",
+   "u": "https://www.prnewswire.com/news-releases/synavelle-to-unveil-brainwave-adaptive-earbuds-for-restorative-sleep-at-ces-2027-302976923.html",
+   "d": "2027-01-01T15:08:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Labor & Employment Attorneys, at Blumenthal Nordrehaug Bhowmik De Blouw LLP, File Suit Against Arthur J. Gallagher Service Company, LLC for Alleged Failure to Pay Accurate Wages",
+   "u": "https://www.prnewswire.com/news-releases/labor--employment-attorneys-at-blumenthal-nordrehaug-bhowmik-de-blouw-llp-file-suit-against-arthur-j-gallagher-service-company-llc-for-alleged-failure-to-pay-accurate-wages-302972522.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "TCL CSOT and MSI Unveil World's First 27-Inch 4K 120Hz IJP OLED Monitor",
+   "u": "https://www.prnewswire.com/news-releases/tcl-csot-and-msi-unveil-worlds-first-27-inch-4k-120hz-ijp-oled-monitor-302976959.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "ServiceNow (NOW) Faces Securities Class Action Amid Surprise cRPO Sequential Growth Slowdown, $42 Billion Market Value Erased - Hagens Berman",
+   "u": "https://www.prnewswire.com/news-releases/servicenow-now-faces-securities-class-action-amid-surprise-crpo-sequential-growth-slowdown-42-billion-market-value-erased--hagens-berman-302976789.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Medline Inc. (NASDAQ: MDLN) Securities Class Action: Hagens Berman Alerts Investors in $MDLN Stock Fraud Lawsuit Ahead of January 25, 2027 Lead Plaintiff Deadline",
+   "u": "https://www.prnewswire.com/news-releases/medline-inc-nasdaq-mdln-securities-class-action-hagens-berman-alerts-investors-in-mdln-stock-fraud-lawsuit-ahead-of-january-25-2027-lead-plaintiff-deadline-302976790.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Alibaba Group Holding (BABA) Scrutinized Over Reported Links to Megaspeed, Hagens Berman Invites Investors Who Suffered Over $1 Million in Losses to Contact its Attorneys Regarding the Case and January 19, 2027 Lead Plaintiff Deadline",
+   "u": "https://www.prnewswire.com/news-releases/alibaba-group-holding-baba-scrutinized-over-reported-links-to-megaspeed-hagens-berman-invites-investors-who-suffered-over-1-million-in-losses-to-contact-its-attorneys-regarding-the-case-and-january-19-2027-lead-plaintiff-dead-302976781.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Stryker Corporation (SYK) Faces Securities Class Action Amid Questions About Inari Being \"Fully Operational\"",
+   "u": "https://www.prnewswire.com/news-releases/stryker-corporation-syk-faces-securities-class-action-amid-questions-about-inari-being-fully-operational-302976775.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "ALHC INVESTOR ALERT: Hagens Berman Urges Alignment Healthcare (NASDAQ: ALHC) Investors with Substantial Losses to Contact Firm Ahead of Feb. 19, 2027 Lead Plaintiff Deadline",
+   "u": "https://www.prnewswire.com/news-releases/alhc-investor-alert-hagens-berman-urges-alignment-healthcare-nasdaq-alhc-investors-with-substantial-losses-to-contact-firm-ahead-of-feb-19-2027-lead-plaintiff-deadline-302976782.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Intel (INTC) Faces Expanded Class Period in Pending Securities Lawsuit - Hagens Berman",
+   "u": "https://www.prnewswire.com/news-releases/intel-intc-faces-expanded-class-period-in-pending-securities-lawsuit--hagens-berman-302976785.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Fervo Energy Company (NASDAQ: FRVO) Securities Class Action: Hagens Berman Alerts FRVO IPO Investors of Jan. 19, 2027 Lead Plaintiff Deadline Following Q3 2026 Losses and Technology Disclosures",
+   "u": "https://www.prnewswire.com/news-releases/fervo-energy-company-nasdaq-frvo-securities-class-action-hagens-berman-alerts-frvo-ipo-investors-of-jan-19-2027-lead-plaintiff-deadline-following-q3-2026-losses-and-technology-disclosures-302976786.html",
+   "d": "2027-01-01T15:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Crunch Franchise Brings Premier Fitness Destination to West Knoxville, TN",
+   "u": "https://www.prnewswire.com/news-releases/crunch-franchise-brings-premier-fitness-destination-to-west-knoxville-tn-302977237.html",
+   "d": "2027-01-01T14:12:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "NCOD: Financial calendar",
+   "u": "https://mfn.se/ob/a/norcod/ncod-financial-calendar-955d2475",
+   "d": "2027-01-01T14:00:07.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "STEMREGEN® Announces RESET, Expanding Its Scientific Approach to Cellular Health and Renewal",
+   "u": "https://www.prnewswire.com/news-releases/stemregen-announces-reset-expanding-its-scientific-approach-to-cellular-health-and-renewal-302976524.html",
+   "d": "2027-01-01T14:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "Regal Serves Up Blockbuster Bites with a $5 Popcorn Day Combo on January 19",
+   "u": "https://www.prnewswire.com/news-releases/regal-serves-up-blockbuster-bites-with-a-5-popcorn-day-combo-on-january-19-302977175.html",
+   "d": "2027-01-01T14:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "MasterClass Launches Build a Superhuman Memory, Taught by 2 Leading Neuroscientists and a 6-Time USA Memory Champion",
+   "u": "https://www.prnewswire.com/news-releases/masterclass-launches-build-a-superhuman-memory-taught-by-2-leading-neuroscientists-and-a-6-time-usa-memory-champion-302974131.html",
+   "d": "2027-01-01T14:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "NVDA 8-DAY DEADLINE ALERT: Hagens Berman Updates NVIDIA Corporation (NASDAQ: NVDA) Investors on New Reporting Regarding Extended Payment Terms Amid Securities Class Action and Regulatory Scrutiny",
+   "u": "https://www.prnewswire.com/news-releases/nvda-8-day-deadline-alert-hagens-berman-updates-nvidia-corporation-nasdaq-nvda-investors-on-new-reporting-regarding-extended-payment-terms-amid-securities-class-action-and-regulatory-scrutiny-302976726.html",
+   "d": "2027-01-01T14:00:00.000Z",
+   "src": "prnewswire"
+  },
+  {
+   "t": "SB68: Finansiell kalender",
+   "u": "https://mfn.se/ob/a/sparebank-68-grader-nord/sb68-finansiell-kalender-68c6ca13",
+   "d": "2027-01-01T13:46:48.000Z",
+   "src": "mfn"
+  },
   {
    "t": "New Year, New Goals: Planet Fitness Helps Everyone Prioritize Fitness in 2027",
    "u": "https://www.prnewswire.com/news-releases/new-year-new-goals-planet-fitness-helps-everyone-prioritize-fitness-in-2027-302976710.html",
@@ -117,40 +267,10 @@
    "src": "prnewswire"
   },
   {
-   "t": "LULU Deadline: LULU Investors Have Opportunity to Lead lululemon athletica inc. Securities Fraud Lawsuit",
-   "u": "https://www.prnewswire.com/news-releases/lulu-deadline-lulu-investors-have-opportunity-to-lead-lululemon-athletica-inc-securities-fraud-lawsuit-302976408.html",
-   "d": "2027-01-01T10:08:00.000Z",
-   "src": "prnewswire"
-  },
-  {
    "t": "SEA1: Acquisition of vessels",
    "u": "https://mfn.se/ob/a/sea1-offshore/sea1-acquisition-of-vessels-8fc9774e",
    "d": "2027-01-01T09:53:01.000Z",
    "src": "mfn"
-  },
-  {
-   "t": "AutoFlight's 2-Ton-Class eVTOL Sets New World Range Record with 905.6 km Flight",
-   "u": "https://www.prnewswire.com/news-releases/autoflights-2-ton-class-evtol-sets-new-world-range-record-with-905-6-km-flight-302977225.html",
-   "d": "2027-01-01T09:20:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "AutoFlight's 2-Ton-Class eVTOL Sets New World Range Record with 905.6 km Flight",
-   "u": "https://www.prnewswire.com/news-releases/autoflights-2-ton-class-evtol-sets-new-world-range-record-with-905-6-km-flight-302977223.html",
-   "d": "2027-01-01T09:02:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "New Year, New Stories: Planet Classroom Kicks Off 2027 with 10 Must-Watch Films on AI, Climate Change, Creativity and Human Courage",
-   "u": "https://www.prnewswire.com/news-releases/new-year-new-stories-planet-classroom-kicks-off-2027-with-10-must-watch-films-on-ai-climate-change-creativity-and-human-courage-302977214.html",
-   "d": "2027-01-01T09:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Introducing Sykka: Borderless Spending for a Digital World",
-   "u": "https://www.prnewswire.com/news-releases/introducing-sykka-borderless-spending-for-a-digital-world-302976840.html",
-   "d": "2027-01-01T08:30:00.000Z",
-   "src": "prnewswire"
   },
   {
    "t": "Nel ASA: Morten Holum starts as new CEO of Nel today, and receives RSUs",
@@ -165,40 +285,10 @@
    "src": "mfn"
   },
   {
-   "t": "Introducing Apodex Flash 1.0, the first foundation model of 2027 -- born in Silicon Valley and built for scientific discovery",
-   "u": "https://www.prnewswire.com/news-releases/introducing-apodex-flash-1-0--the-first-foundation-model-of-2027--born-in-silicon-valley-and-built-for-scientific-discovery-302977212.html",
-   "d": "2027-01-01T08:01:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "CAT HEAVEN: Two Cat Sisters Take on Robots in a Hilarious New Animated Adventure Premiering January 1",
-   "u": "https://www.prnewswire.com/news-releases/cat-heaven-two-cat-sisters-take-on-robots-in-a-hilarious-new-animated-adventure-premiering-january-1-302977203.html",
-   "d": "2027-01-01T08:00:00.000Z",
-   "src": "prnewswire"
-  },
-  {
    "t": "Nordnets kunder økte aksjeeksponeringen i desember - Nvidia mest kjøpt og Frontline mest solgt",
    "u": "https://mfn.se/cis/a/nordnet/nordnets-kunder-okte-aksjeeksponeringen-i-desember-nvidia-mest-kjopt-og-frontline-mest-solgt-9c03595c",
    "d": "2027-01-01T06:30:00.000Z",
    "src": "mfn"
-  },
-  {
-   "t": "Huawei, Tüm Senaryolarda Aşırı Testler Yaparak Enerji Güvenilirliğini Güçlendiren Saha Güç Laboratuvarını Tanıttı",
-   "u": "https://www.prnewswire.com/news-releases/huawei-tum-senaryolarda-ar-testler-yaparak-enerji-guvenilirliini-guclendiren-saha-guc-laboratuvarn-tantt-302977219.html",
-   "d": "2027-01-01T06:25:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Huawei открывает лабораторию электроснабжения объектов связи, повышая надежность энергоснабжения за счет испытаний в экстремальных условиях по всем сценариям эксплуатации",
-   "u": "https://www.prnewswire.com/news-releases/huawei-------------------302977217.html",
-   "d": "2027-01-01T05:44:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Kavalan ilumina el TAIPEI 101 para dar la bienvenida al 2027",
-   "u": "https://www.prnewswire.com/news-releases/kavalan-ilumina-el-taipei-101-para-dar-la-bienvenida-al-2027-302977213.html",
-   "d": "2027-01-01T05:16:00.000Z",
-   "src": "prnewswire"
   },
   {
    "t": "NIO Inc. Provides December, Fourth Quarter and Full Year 2026 Delivery Update",
@@ -217,30 +307,6 @@
    "u": "https://www.globenewswire.com/news-release/2027/01/01/3428963/0/en/xpeng-announces-vehicle-delivery-results-for-december-and-full-year-2026.html",
    "d": "2027-01-01T02:07:00.000Z",
    "src": "globenewswire"
-  },
-  {
-   "t": "CVRX Deadline: CVRX Investors Have Opportunity to Lead CVRx, Inc. Securities Fraud Lawsuit",
-   "u": "https://www.prnewswire.com/news-releases/cvrx-deadline-cvrx-investors-have-opportunity-to-lead-cvrx-inc-securities-fraud-lawsuit-302977153.html",
-   "d": "2027-01-01T01:42:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Creative analytics platform Motion changes its name to Runneth",
-   "u": "https://www.prnewswire.com/news-releases/creative-analytics-platform-motion-changes-its-name-to-runneth-302977183.html",
-   "d": "2027-01-01T01:39:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Chalio's Celebrates National Restaurant Association's 2027 What's Hot Culinary Forecast Highlighting Birria as a Dish Focused on \"Comfort, Reimagined\"",
-   "u": "https://www.prnewswire.com/news-releases/chalios-celebrates-national-restaurant-associations-2027-whats-hot-culinary-forecast-highlighting-birria-as-a-dish-focused-on-comfort-reimagined-302977155.html",
-   "d": "2027-01-01T01:10:00.000Z",
-   "src": "prnewswire"
-  },
-  {
-   "t": "Baylor Scott & White Health Data Breach Investigation: Edelson Lechtzin LLP Probes Class Action Claims After Social Security Numbers of Approximately 8.7 Million People Are Exposed",
-   "u": "https://www.prnewswire.com/news-releases/baylor-scott--white-health-data-breach-investigation-edelson-lechtzin-llp-probes-class-action-claims-after-social-security-numbers-of-approximately-8-7-million-people-are-exposed-302977168.html",
-   "d": "2027-01-01T00:00:00.000Z",
-   "src": "prnewswire"
   },
   {
    "t": "Total Metals gibt den Abschluss der dritten und letzten Tranche einer Privatplatzierung bekannt",
@@ -364,15 +430,15 @@
   },
   {
    "t": "Gran Tierra Energy Inc. Announces Appointment of New Director",
-   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
-   "d": "2026-12-31T22:05:00.000Z",
-   "src": "globenewswire"
-  },
-  {
-   "t": "Gran Tierra Energy Inc. Announces Appointment of New Director",
    "u": "https://mfn.se/one/a/gran-tierra-energy/gran-tierra-energy-inc-announces-appointment-of-new-director-251733d3",
    "d": "2026-12-31T22:05:00.000Z",
    "src": "mfn"
+  },
+  {
+   "t": "Gran Tierra Energy Inc. Announces Appointment of New Director",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428955/0/en/gran-tierra-energy-inc-announces-appointment-of-new-director.html",
+   "d": "2026-12-31T22:05:00.000Z",
+   "src": "globenewswire"
   },
   {
    "t": "8-K - RMX INDUSTRIES, INC. (0001970743) (Filer)",
@@ -555,6 +621,18 @@
    "src": "prnewswire"
   },
   {
+   "t": "Pool Corporation Completes Team Horner Acquisition",
+   "u": "https://mfn.se/one/a/pool-corporation/pool-corporation-completes-team-horner-acquisition-0fb68998",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "mfn"
+  },
+  {
+   "t": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
+   "u": "https://mfn.se/one/a/oculis-holding/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease-5404458b",
+   "d": "2026-12-31T21:05:00.000Z",
+   "src": "mfn"
+  },
+  {
    "t": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
    "u": "https://www.globenewswire.com/news-release/2026/12/31/3428943/0/en/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease.html",
    "d": "2026-12-31T21:05:00.000Z",
@@ -595,18 +673,6 @@
    "u": "https://www.globenewswire.com/news-release/2026/12/31/3428949/0/en/sunscout-provides-response-to-unusual-market-action.html",
    "d": "2026-12-31T21:05:00.000Z",
    "src": "globenewswire"
-  },
-  {
-   "t": "Pool Corporation Completes Team Horner Acquisition",
-   "u": "https://mfn.se/one/a/pool-corporation/pool-corporation-completes-team-horner-acquisition-0fb68998",
-   "d": "2026-12-31T21:05:00.000Z",
-   "src": "mfn"
-  },
-  {
-   "t": "Oculis Announces Topline Results from PREDICT-1 Trial of Licaminlimab in Dry Eye Disease",
-   "u": "https://mfn.se/one/a/oculis-holding/oculis-announces-topline-results-from-predict-1-trial-of-licaminlimab-in-dry-eye-disease-5404458b",
-   "d": "2026-12-31T21:05:00.000Z",
-   "src": "mfn"
   },
   {
    "t": "IPG Photonics Completes Acquisition of Lumibird Medical, Creating a Scaled IPG Medical Business",
@@ -652,12 +718,6 @@
   },
   {
    "t": "International Petroleum Corporation Updated Share Capital",
-   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428932/0/en/international-petroleum-corporation-updated-share-capital.html",
-   "d": "2026-12-31T19:30:00.000Z",
-   "src": "globenewswire"
-  },
-  {
-   "t": "International Petroleum Corporation Updated Share Capital",
    "u": "https://mfn.se/one/a/international-petroleum/international-petroleum-corporation-updated-share-capital-50bede07",
    "d": "2026-12-31T19:30:00.000Z",
    "src": "mfn"
@@ -667,6 +727,12 @@
    "u": "https://mfn.se/one/a/international-petroleum/international-petroleum-corporation-updated-share-capital-361f48f6",
    "d": "2026-12-31T19:30:00.000Z",
    "src": "mfn"
+  },
+  {
+   "t": "International Petroleum Corporation Updated Share Capital",
+   "u": "https://www.globenewswire.com/news-release/2026/12/31/3428932/0/en/international-petroleum-corporation-updated-share-capital.html",
+   "d": "2026-12-31T19:30:00.000Z",
+   "src": "globenewswire"
   },
   {
    "t": "International Petroleum Corporation Updated Share Capital",
