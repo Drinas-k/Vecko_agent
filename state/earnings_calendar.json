@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T01:54:33.687Z",
+  "generatedAt": "2027-01-02T01:58:51.050Z",
   "schemaVersion": "2026-08-04-earnings",
   "source": "Yahoo Finance quoteSummary/calendarEvents",
   "horizonDays": 10,
@@ -88,10 +88,10 @@
       "symbol": "TSM",
       "date": "2027-01-14",
       "isEstimate": false,
-      "epsConsensus": 5.1641,
+      "epsConsensus": 5.16754,
       "epsLow": 5.102,
       "epsHigh": 5.28,
-      "revenueConsensus": 1711868195920,
+      "revenueConsensus": 1710430617840,
       "tradingDaysAway": 9
     },
     {
@@ -108,7 +108,7 @@
       "symbol": "BAC",
       "date": "2027-01-15",
       "isEstimate": false,
-      "epsConsensus": 1.10121,
+      "epsConsensus": 1.10097,
       "epsLow": 1.05,
       "epsHigh": 1.13,
       "revenueConsensus": 30088961020,
@@ -241,10 +241,10 @@
       "symbol": "TSM",
       "date": "2027-01-14",
       "isEstimate": false,
-      "epsConsensus": 5.1641,
+      "epsConsensus": 5.16754,
       "epsLow": 5.102,
       "epsHigh": 5.28,
-      "revenueConsensus": 1711868195920
+      "revenueConsensus": 1710430617840
     },
     {
       "symbol": "WFC",
@@ -259,7 +259,7 @@
       "symbol": "BAC",
       "date": "2027-01-15",
       "isEstimate": false,
-      "epsConsensus": 1.10121,
+      "epsConsensus": 1.10097,
       "epsLow": 1.05,
       "epsHigh": 1.13,
       "revenueConsensus": 30088961020
@@ -556,10 +556,10 @@
       "symbol": "INTC",
       "date": "2027-01-28",
       "isEstimate": true,
-      "epsConsensus": 0.24892,
+      "epsConsensus": 0.24889,
       "epsLow": 0.21,
       "epsHigh": 0.27,
-      "revenueConsensus": 15617278600
+      "revenueConsensus": 15619348560
     },
     {
       "symbol": "NOKIA.HE",
